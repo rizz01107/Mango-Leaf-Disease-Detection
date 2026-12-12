@@ -1,0 +1,555 @@
+{% extends "base.html" %}
+{% block title %}Admin Panel | Advanced Live Control{% endblock %}
+
+{% block content %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+
+<style>
+    :root {
+        --admin-bg: #f8f9fa;
+        --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        --terminal-bg: #121212;
+        --accent-blue: #00d2ff;
+    }
+
+    body {
+        background-color: var(--admin-bg);
+    }
+
+    /* Live UI Animations */
+    .live-dot {
+        height: 12px;
+        width: 12px;
+        background-color: #28a745;
+        border-radius: 50%;
+        display: inline-block;
+        animation: pulse-green 2s infinite;
+        margin-right: 8px;
+    }
+
+    @keyframes pulse-green {
+        0% {
+            transform: scale(0.95);
+            box-shadow: 0 0 0 0 rgba(40, 167, 69, 0.7);
+        }
+
+        70% {
+            transform: scale(1);
+            box-shadow: 0 0 0 10px rgba(40, 167, 69, 0);
+        }
+
+        100% {
+            transform: scale(0.95);
+            box-shadow: 0 0 0 0 rgba(40, 167, 69, 0);
+        }
+    }
+
+    .admin-card {
+        border: none;
+        border-radius: 20px;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        background: #fff;
+    }
+
+    .admin-card:hover {
+        transform: translateY(-10px);
+        box-shadow: var(--card-shadow) !important;
+    }
+
+    /* Terminal Style */
+    .terminal-window {
+        background: var(--terminal-bg);
+        color: #00ff41;
+        font-family: 'Fira Code', 'Courier New', monospace;
+        border-radius: 0 0 15px 15px;
+        padding: 20px;
+        height: 350px;
+        overflow-y: auto;
+        box-shadow: inset 0 0 10px #000;
+        font-size: 0.85rem;
+        line-height: 1.5;
+    }
+
+    .terminal-header {
+        background: #333;
+        padding: 10px 15px;
+        border-radius: 15px 15px 0 0;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .dot {
+        height: 12px;
+        width: 12px;
+        border-radius: 50%;
+    }
+
+    .dot-red {
+        background: #ff5f56;
+    }
+
+    .dot-yellow {
+        background: #ffbd2e;
+    }
+
+    .dot-green {
+        background: #27c93f;
+    }
+
+    .nav-pills .nav-link.active {
+        background: linear-gradient(45deg, #0d6efd, #00d2ff);
+        box-shadow: 0 4px 15px rgba(13, 110, 253, 0.3);
+        color: white;
+    }
+
+    .progress {
+        height: 8px;
+        border-radius: 10px;
+    }
+
+    .search-box {
+        border-radius: 30px;
+        padding-left: 20px;
+    }
+
+    #live-clock {
+        font-family: 'Courier New', Courier, monospace;
+        font-weight: bold;
+    }
+
+    /* Styles for Profile Pics & Admin Pinning */
+    .admin-row {
+        background-color: rgba(13, 110, 253, 0.04);
+    }
+
+    .profile-img {
+        width: 45px;
+        height: 45px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 2px solid #fff;
+    }
+</style>
+
+<div class="container-fluid px-4 py-5">
+    <div class="row align-items-center mb-5">
+        <div class="col-lg-6">
+            <h1 class="fw-bold text-dark d-flex align-items-center">
+                <i class="bi bi-cpu-fill text-primary me-3"></i> Core Engine V4.0
+            </h1>
+            <div class="d-flex align-items-center gap-3">
+                <p class="text-muted mb-0"><span class="live-dot"></span> System Operational</p>
+                <div class="vr"></div>
+                <p class="text-primary mb-0" id="live-clock">00:00:00</p>
+                <div class="vr"></div>
+                <p class="text-muted mb-0"><span id="sync-scans-header">{{ total_scans }}</span> Global Records</p>
+            </div>
+        </div>
+        <div class="col-lg-6 text-lg-end mt-3 mt-lg-0">
+            <div class="btn-group shadow-sm">
+                <button class="btn btn-white border px-4 py-2" data-bs-toggle="modal" data-bs-target="#emailModal">
+                    <i class="bi bi-send-fill me-2 text-primary"></i> Broadcast NLP
+                </button>
+                <a href="{{ url_for('export_full_csv') }}" class="btn btn-dark px-4 py-2">
+                    <i class="bi bi-file-earmark-spreadsheet me-2"></i> Data Dump
+                </a>
+                <a href="{{ url_for('manual_backup_db') }}" class="btn btn-outline-dark px-4 py-2">
+                    <i class="bi bi-hdd-network me-2"></i> Backup DB
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4 mb-5">
+        <div class="col-xl-3 col-md-6">
+            <div class="card admin-card p-4 shadow-sm border-start border-primary border-5">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div>
+                        <p class="mb-0 text-muted fw-bold text-uppercase small">Total Scans</p>
+                        <h2 class="fw-bold mb-0 mt-2 display-6" id="total_scans_card">{{ total_scans }}</h2>
+                    </div>
+                    <div class="bg-primary bg-opacity-10 p-3 rounded-circle text-primary">
+                        <i class="bi bi-camera-fill fs-3"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-xl-3 col-md-6">
+            <div class="card admin-card p-4 shadow-sm border-start border-success border-5">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div>
+                        <p class="mb-0 text-muted fw-bold text-uppercase small">Healthy Leaves</p>
+                        <h2 class="fw-bold mb-0 mt-2 display-6" id="healthy_scans_card">{{ healthy }}</h2>
+                    </div>
+                    <div class="bg-success bg-opacity-10 p-3 rounded-circle text-success">
+                        <i class="bi bi-heart-pulse-fill fs-3"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-xl-3 col-md-6">
+            <div class="card admin-card p-4 shadow-sm border-start border-danger border-5">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div>
+                        <p class="mb-0 text-muted fw-bold text-uppercase small">Diseased Detected</p>
+                        <h2 class="fw-bold mb-0 mt-2 display-6" id="diseased_scans_card">{{ diseased }}</h2>
+                    </div>
+                    <div class="bg-danger bg-opacity-10 p-3 rounded-circle text-danger">
+                        <i class="bi bi-exclamation-triangle-fill fs-3"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-xl-3 col-md-6">
+            <div class="card admin-card p-4 shadow-sm border-start border-warning border-5">
+                <div class="mb-2 d-flex justify-content-between">
+                    <p class="mb-0 text-muted fw-bold text-uppercase small">Server CPU Load</p>
+                    <span class="badge bg-warning text-dark"><span id="cpu_val">0</span>%</span>
+                </div>
+                <div class="progress mb-3">
+                    <div id="cpu_bar" class="progress-bar bg-warning" role="progressbar" style="width: 0%"></div>
+                </div>
+                <div class="mb-1 d-flex justify-content-between">
+                    <p class="mb-0 text-muted fw-bold text-uppercase small">RAM Usage</p>
+                    <span class="badge bg-info text-dark"><span id="ram_val">0</span>%</span>
+                </div>
+                <div class="progress">
+                    <div id="ram_bar" class="progress-bar bg-info" role="progressbar" style="width: 0%"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4 mb-5">
+        <div class="col-lg-7">
+            <div class="card shadow-sm border-0 rounded-4 h-100 p-4">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h5 class="fw-bold mb-0">Disease Distribution Analytics</h5>
+                    <button class="btn btn-sm btn-outline-secondary" onclick="location.reload()"><i
+                            class="bi bi-arrow-clockwise"></i></button>
+                </div>
+                <div style="max-height: 300px;">
+                    <canvas id="diseaseChart"></canvas>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-5">
+            <div class="terminal-header">
+                <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+                <small class="text-white ms-2 opacity-50">root@mangoleaf-server:~</small>
+            </div>
+            <div class="terminal-window" id="terminalLog">
+                <div class="mb-1 text-info">> System Initialized... OK</div>
+                <div class="mb-1">> Connected to SQLite Database... OK</div>
+                <div class="mb-1">> Loading AI Model (v2.2.4)... OK</div>
+                <div class="mb-1 text-warning">> Waiting for incoming scans...</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-3">
+        <ul class="nav nav-pills gap-2" id="adminTabs" role="tablist">
+            <li class="nav-item"><a class="nav-link active rounded-pill" data-bs-toggle="tab" href="#tab-users">User
+                    Management</a></li>
+            <li class="nav-item"><a class="nav-link rounded-pill" data-bs-toggle="tab" href="#tab-tickets">Support
+                    Tickets</a></li>
+            <li class="nav-item"><a class="nav-link rounded-pill" data-bs-toggle="tab" href="#tab-history">Global
+                    History</a></li>
+            <li class="nav-item"><a class="nav-link rounded-pill" data-bs-toggle="tab" href="#tab-subs">Subscribers</a>
+            </li>
+        </ul>
+        <div class="search-wrapper">
+            <input type="text" id="userSearch" class="form-control search-box" placeholder="Search users or emails...">
+        </div>
+    </div>
+
+    <div class="tab-content" id="adminTabContent">
+        <div class="tab-pane fade show active" id="tab-users">
+            <div class="card shadow-sm border-0 rounded-4 overflow-hidden">
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle mb-0" id="userTable">
+                        <thead class="bg-light">
+                            <tr>
+                                <th class="py-3 ps-4">User</th>
+                                <th>Contact</th>
+                                <th>Role</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for u in users|sort(attribute='is_admin', reverse=True) %}
+                            <tr class="{% if u.is_admin %}admin-row{% endif %}">
+                                <td class="ps-4">
+                                    <div class="d-flex align-items-center">
+                                        {# FIXED IMAGE LOGIC #}
+                                        {% if u.profile_image and u.profile_image != 'profiles/default.png' %}
+                                        <img src="{{ url_for('static', filename=u.profile_image) }}"
+                                            class="profile-img me-3 shadow-sm" alt="Profile">
+                                        {% else %}
+                                        <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3 shadow-sm"
+                                            style="width: 45px; height: 45px; font-weight: bold; font-size: 1.2rem;">
+                                            {{ u.username[0] | upper }}
+                                        </div>
+                                        {% endif %}
+                                        <div>
+                                            <h6 class="mb-0 fw-bold">{{ u.username }}</h6>
+                                            <small class="text-muted">ID: #{{ u.id }}</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div>{{ u.email or 'No Email' }}</div>
+                                    <small class="text-muted">{{ u.phone or 'No Phone' }}</small>
+                                </td>
+                                <td>
+                                    {% if u.is_admin %}<span class="badge bg-primary">Admin</span>{% else %}<span
+                                        class="badge bg-secondary">User</span>{% endif %}
+                                    {% if u.is_blocked %}<span class="badge bg-danger">Blocked</span>{% endif %}
+                                </td>
+                                <td>
+                                    <div class="d-flex gap-2">
+                                        {% if not u.is_admin %}
+                                        <form action="{{ url_for('block_user', user_id=u.id) }}" method="POST">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                                            <button class="btn btn-sm btn-outline-warning rounded-pill">{{ 'Unblock' if
+                                                u.is_blocked else 'Block' }}</button>
+                                        </form>
+                                        <form action="{{ url_for('delete_user', user_id=u.id) }}" method="POST"
+                                            onsubmit="return confirm('Delete this user?');">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                                            <button class="btn btn-sm btn-outline-danger rounded-pill"><i
+                                                    class="bi bi-trash"></i></button>
+                                        </form>
+                                        {% endif %}
+                                    </div>
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-pane fade" id="tab-tickets">
+            <div class="row g-4">
+                {% for t in tickets %}
+                <div class="col-md-6 col-lg-4">
+                    <div class="card admin-card p-4 shadow-sm border-top border-warning border-4 h-100">
+                        <div class="d-flex justify-content-between mb-3">
+                            <span class="badge bg-light text-dark border">TK-{{ t.id }}</span>
+                            <small class="text-muted">{{ t.created_at.strftime('%d %b') }}</small>
+                        </div>
+                        <h6 class="fw-bold">{{ t.subject }}</h6>
+                        <p class="small text-muted mb-3">{{ t.message[:100] }}...</p>
+                        <div class="mt-auto d-flex gap-2">
+                            <button class="btn btn-sm btn-primary rounded-pill px-3" data-bs-toggle="modal"
+                                data-bs-target="#replyModal{{t.id}}">Reply</button>
+                            <form action="{{ url_for('delete_ticket', id=t.id) }}" method="POST">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                                <button type="submit"
+                                    class="btn btn-sm btn-outline-danger rounded-pill">Resolve</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal fade" id="replyModal{{t.id}}" tabindex="-1" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered">
+                        <div class="modal-content border-0 shadow rounded-4">
+                            <div class="modal-header bg-primary text-white">
+                                <h5 class="modal-title">Reply to {{ t.name }}</h5>
+                                <button type="button" class="btn-close btn-close-white"
+                                    data-bs-dismiss="modal"></button>
+                            </div>
+                            <form action="{{ url_for('reply_ticket', id=t.id) }}" method="POST">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                                <div class="modal-body">
+                                    <p class="small text-muted mb-2"><strong>Message:</strong> {{ t.message }}</p>
+                                    <textarea name="reply_message" class="form-control" rows="5"
+                                        placeholder="Type your reply here..." required></textarea>
+                                </div>
+                                <div class="modal-footer border-0">
+                                    <button type="submit" class="btn btn-success rounded-pill w-100">Send Email & Close
+                                        Ticket</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                {% else %}
+                <div class="col-12 text-center py-5">
+                    <i class="bi bi-check-circle fs-1 text-muted"></i>
+                    <p class="text-muted mt-2">No pending tickets.</p>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+
+        <div class="tab-pane fade" id="tab-history">
+            <div class="card shadow-sm border-0 rounded-4">
+                <div class="card-header bg-white d-flex justify-content-between align-items-center py-3">
+                    <h6 class="mb-0 fw-bold">Recent Scans</h6>
+                    <form action="{{ url_for('purge_old_logs') }}" method="POST"
+                        onsubmit="return confirm('Delete logs older than 30 days?');">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                        <button class="btn btn-sm btn-danger rounded-pill">Purge Old Logs</button>
+                    </form>
+                </div>
+                <div class="table-responsive">
+                    <table class="table table-hover mb-0">
+                        <thead class="bg-light">
+                            <tr>
+                                <th>ID</th>
+                                <th>User</th>
+                                <th>Result</th>
+                                <th>Confidence</th>
+                                <th>Date</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for p in predictions %}
+                            <tr>
+                                <td>{{ p.id }}</td>
+                                <td>User #{{ p.user_id }}</td>
+                                <td>
+                                    <span
+                                        class="badge {% if p.prediction_result == 'Healthy' %}bg-success{% else %}bg-danger{% endif %} rounded-pill">
+                                        {{ p.prediction_result }}
+                                    </span>
+                                </td>
+                                <td>{{ "%.1f"|format(p.confidence * 100) }}%</td>
+                                <td>{{ p.created_at.strftime('%Y-%m-%d %H:%M') }}</td>
+                                <td>
+                                    <form action="{{ url_for('delete_prediction_admin', id=p.id) }}" method="POST">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                                        <button class="btn btn-sm btn-link text-danger p-0"><i
+                                                class="bi bi-trash"></i></button>
+                                    </form>
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-pane fade" id="tab-subs">
+            <div class="card shadow-sm p-4 rounded-4 border-0">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h5 class="fw-bold">Newsletter Subscribers</h5>
+                    <span class="badge bg-primary rounded-pill">{{ subscribers|length }} Users</span>
+                </div>
+                <ul class="list-group list-group-flush">
+                    {% for sub in subscribers %}
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        <div><i class="bi bi-envelope me-2 text-muted"></i>{{ sub.email }}</div>
+                        <span class="text-muted small">{{ sub.date_subscribed.strftime('%Y-%m-%d') }}</span>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="emailModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 shadow-lg rounded-4">
+            <div class="modal-header bg-dark text-white">
+                <h5 class="modal-title">Send Broadcast Email</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <form action="{{ url_for('email_subscribers') }}" method="POST">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label class="form-label small fw-bold">Subject</label>
+                        <input type="text" name="subject" class="form-control" placeholder="Email Subject" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label small fw-bold">Message Content</label>
+                        <textarea name="message" class="form-control" rows="5" placeholder="Write your update..."
+                            required></textarea>
+                    </div>
+                    <div class="alert alert-info py-2 small">
+                        <i class="bi bi-info-circle me-1"></i> This will be sent to all <strong>{{ subscribers|length
+                            }}</strong> subscribers.
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-light" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-primary px-4">Send to All</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script>
+    function updateClock() {
+        const now = new Date();
+        document.getElementById('live-clock').innerText = now.toLocaleTimeString('en-GB');
+    }
+    setInterval(updateClock, 1000);
+    updateClock();
+
+    document.getElementById('userSearch').addEventListener('keyup', function () {
+        let value = this.value.toLowerCase();
+        let rows = document.querySelectorAll("#userTable tbody tr");
+        rows.forEach(row => {
+            row.style.display = (row.innerText.toLowerCase().indexOf(value) > -1) ? "" : "none";
+        });
+    });
+
+    function updateDashboard() {
+        fetch('/admin/api/stats')
+            .then(response => response.json())
+            .then(data => {
+                document.getElementById('total_scans_card').innerText = data.total;
+                document.getElementById('sync-scans-header').innerText = data.total;
+                document.getElementById('healthy_scans_card').innerText = data.healthy;
+                document.getElementById('diseased_scans_card').innerText = data.diseased;
+                document.getElementById('cpu_val').innerText = data.cpu;
+                document.getElementById('cpu_bar').style.width = data.cpu + '%';
+                document.getElementById('ram_val').innerText = data.ram;
+                document.getElementById('ram_bar').style.width = data.ram + '%';
+
+                const term = document.getElementById('terminalLog');
+                const log = document.createElement('div');
+                log.className = "mb-1 small";
+                const timestamp = new Date().toLocaleTimeString();
+                log.innerHTML = `<span class="text-muted">[${timestamp}]</span> <span class="text-success">SYNC:</span> CPU ${data.cpu}% | Records: ${data.total}`;
+                term.appendChild(log);
+                if (term.children.length > 15) term.removeChild(term.children[0]);
+                term.scrollTop = term.scrollHeight;
+            })
+            .catch(err => console.error("Sync Error:", err));
+    }
+    setInterval(updateDashboard, 5000);
+
+    const ctx = document.getElementById('diseaseChart').getContext('2d');
+    new Chart(ctx, {
+        type: 'doughnut',
+        data: {
+            labels: {{ labels | tojson }},
+        datasets: [{
+            data: {{ counts | tojson }},
+        backgroundColor: ['#28a745', '#dc3545', '#ffc107', '#17a2b8', '#6c757d'],
+        borderWidth: 0,
+        hoverOffset: 15
+            }]
+        },
+        options: {
+        maintainAspectRatio: false,
+        plugins: {
+            legend: { position: 'right', labels: { usePointStyle: true, padding: 20 } }
+        },
+        cutout: '70%'
+    }
+    });
+</script>
+{% endblock %}

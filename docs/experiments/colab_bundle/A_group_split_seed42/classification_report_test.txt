@@ -1,0 +1,14 @@
+                  precision    recall  f1-score   support
+
+     Anthracnose     1.0000    0.9231    0.9600        78
+Bacterial Canker     0.9341    1.0000    0.9659        85
+  Cutting Weevil     1.0000    1.0000    1.0000        80
+        Die Back     1.0000    1.0000    1.0000        81
+      Gall Midge     1.0000    1.0000    1.0000        77
+         Healthy     1.0000    1.0000    1.0000        86
+  Powdery Mildew     1.0000    1.0000    1.0000        78
+     Sooty Mould     1.0000    1.0000    1.0000        83
+
+        accuracy                         0.9907       648
+       macro avg     0.9918    0.9904    0.9907       648
+    weighted avg     0.9914    0.9907    0.9907       648

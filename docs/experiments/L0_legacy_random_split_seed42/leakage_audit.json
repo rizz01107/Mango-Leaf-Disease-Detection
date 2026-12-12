@@ -1,0 +1,73 @@
+{
+  "exact_duplicate_files_removed_before_split": 21,
+  "n_test": 597,
+  "pixel_near_duplicates": {
+    "cos>=0.99": {
+      "test_images_with_train_twin": 67,
+      "share": 0.1122,
+      "accuracy_on_those": 1.0,
+      "accuracy_on_rest": {
+        "n": 530,
+        "accuracy": 0.9867924528301887,
+        "errors": 7
+      }
+    },
+    "cos>=0.97": {
+      "test_images_with_train_twin": 78,
+      "share": 0.1307,
+      "accuracy_on_those": 1.0,
+      "accuracy_on_rest": {
+        "n": 519,
+        "accuracy": 0.9865125240847784,
+        "errors": 7
+      }
+    },
+    "cos>=0.95": {
+      "test_images_with_train_twin": 107,
+      "share": 0.1792,
+      "accuracy_on_those": 0.9906542056074766,
+      "accuracy_on_rest": {
+        "n": 490,
+        "accuracy": 0.9877551020408163,
+        "errors": 6
+      }
+    }
+  },
+  "embedding": {
+    "max_cosine_to_train": {
+      "min": 0.6188,
+      "median": 0.8214,
+      "max": 0.999
+    },
+    "accuracy_by_novelty": {
+      "least similar third": {
+        "n": 199,
+        "accuracy": 0.9849246231155779,
+        "errors": 3,
+        "similarity_range": [
+          0.6188,
+          0.7916
+        ]
+      },
+      "middle third": {
+        "n": 199,
+        "accuracy": 0.9949748743718593,
+        "errors": 1,
+        "similarity_range": [
+          0.7917,
+          0.8558
+        ]
+      },
+      "most similar third": {
+        "n": 199,
+        "accuracy": 0.9849246231155779,
+        "errors": 3,
+        "similarity_range": [
+          0.8559,
+          0.999
+        ]
+      }
+    }
+  },
+  "note": "Diagnostics only. Similar images are not proof of the same leaf, and few errors (7 on 597) make the per-group accuracies statistically weak."
+}

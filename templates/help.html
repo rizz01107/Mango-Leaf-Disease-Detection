@@ -1,0 +1,224 @@
+{% extends "base.html" %}
+
+{% block title %}Help & Support - MangoLeafScan AI{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center py-4">
+    <div class="col-md-8">
+        <div class="card shadow-sm mb-4 border-0" style="border-radius: 20px;">
+            <div class="card-header bg-success text-white py-3" style="border-radius: 20px 20px 0 0;">
+                <h4 class="mb-0"><i class="bi bi-question-circle-fill me-2"></i> Help and Contact</h4>
+            </div>
+            <div class="card-body p-4">
+                <p class="lead">
+                    MangoLeafScan AI is a research prototype developed by Muhammad Rizwan. If you find a problem or have a
+                    question, write to the email address or phone number below, or submit a ticket at the end of this
+                    page. This is not an expert agricultural helpline.
+                </p>
+                <hr class="my-4">
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <h5 class="fw-bold text-success"><i class="bi bi-envelope-fill me-2"></i> Email</h5>
+                        <p><a href="mailto:rizwan01107@gmail.com"
+                                class="text-decoration-none text-primary fw-bold">rizwan01107@gmail.com</a></p>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <h5 class="fw-bold text-success"><i class="bi bi-telephone-fill me-2"></i> Phone</h5>
+                        <p><a href="tel:+923137033662" class="text-decoration-none text-dark fw-bold">+92 3137033662</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card shadow-sm mb-4 border-0" style="border-radius: 20px;">
+            <div class="card-header bg-info text-white py-3" style="border-radius: 20px 20px 0 0;">
+                <h4 class="mb-0"><i class="bi bi-info-circle-fill me-2"></i> Frequently Asked Questions (FAQ)</h4>
+            </div>
+            <div class="card-body p-4">
+                <div class="accordion accordion-flush" id="faqAccordion">
+
+                    <div class="accordion-item border-bottom">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold text-dark" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#faq1">
+                                How does the AI diagnostic system work?
+                            </button>
+                        </h2>
+                        <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-muted">
+                                Our AI model scans mango leaf images to identify specific disease patterns. It uses
+                                a MobileNetV2 model to suggest a likely class for the leaf in the photo.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item border-bottom">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold text-dark" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#faq2">
+                                What is the best way to upload a leaf image?
+                            </button>
+                        </h2>
+                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-muted">
+                                Ensure the leaf is clean, well-lit, and placed directly in front of the camera. Avoid
+                                blurry images and try to capture one leaf at a time for the best results.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item border-bottom">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold text-dark" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#faq3">
+                                Is my data and image history secure?
+                            </button>
+                        </h2>
+                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-muted">
+                                Yes, your privacy is our priority. Uploaded images are encrypted and used strictly for
+                                analysis and system improvement. We do not share your data with third parties.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item border-bottom">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold text-dark" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#faq4">
+                                What should I do if the AI result seems incorrect?
+                            </button>
+                        </h2>
+                        <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-muted">
+                                The model scored 99.07% on its test set of one public dataset, but it can be wrong on other photos and orchards, so it is only a supporting tool. We recommend
+                                consulting a certified agronomist before applying any large-scale chemical treatments or
+                                pesticides.
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="card shadow-sm border-0" style="border-radius: 20px;">
+            <div class="card-header bg-dark text-white py-3" style="border-radius: 20px 20px 0 0;">
+                <h4 class="mb-0"><i class="bi bi-pencil-square me-2"></i> Formalize Support Ticket</h4>
+            </div>
+            <div class="card-body p-4">
+
+                <div id="successMessage" class="text-center py-5" style="display:none;">
+                    <div class="mb-3">
+                        <i class="bi bi-check-circle-fill text-success" style="font-size: 4rem;"></i>
+                    </div>
+                    <h3 class="fw-bold text-dark" id="successTitle">Inquiry Dispatched!</h3>
+                    <p class="text-muted" id="successText">Your message has been saved. There is no
+                        guaranteed reply time.</p>
+                    <button class="btn btn-outline-success rounded-pill px-4 mt-2" onclick="location.reload()">
+                        Submit Another Ticket
+                    </button>
+                </div>
+
+                <form id="ticketForm" method="POST" action="{{ url_for('submit_ticket') }}">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="name" class="form-label fw-bold small text-uppercase">Legal Full Name</label>
+                            <input type="text" class="form-control" id="name" name="name"
+                                placeholder="Enter identification name" required style="border-radius: 10px;">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="email" class="form-label fw-bold small text-uppercase">Registered Email
+                                Address</label>
+                            <input type="email" class="form-control" id="email" name="email"
+                                placeholder="Verification email" required style="border-radius: 10px;">
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="subject" class="form-label fw-bold small text-uppercase">Technical Subject /
+                            Category</label>
+                        <input type="text" class="form-control" id="subject" name="subject"
+                            placeholder="Define the nature of inquiry" required style="border-radius: 10px;">
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label fw-bold small text-uppercase">Detailed Technical
+                            Briefing</label>
+                        <textarea class="form-control" id="message" name="message" rows="5"
+                            placeholder="Please provide a comprehensive description of the issue encountered..."
+                            required style="border-radius: 15px;"></textarea>
+                    </div>
+
+                    <div id="errorAlert" class="alert alert-danger py-2" style="display:none; border-radius: 10px;">
+                        <i class="bi bi-exclamation-triangle me-2"></i> <span id="errorText"></span>
+                    </div>
+
+                    <button type="submit" id="submitBtn"
+                        class="btn btn-success w-100 py-3 fw-bold rounded-pill shadow-sm">
+                        <i class="bi bi-send-fill me-2"></i> DISPATCH FORMAL TICKET
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <p class="text-center text-muted mt-4 small">
+            © 2026 MangoLeafScan AI (research prototype)
+            <br>
+            Secure Support Node: AUTH-TICKET-{{ range(100000, 999999) | random }}
+            <br>
+            <span class="opacity-50">System Status: All Nodes Operational</span>
+        </p>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script>
+    $(document).ready(function () {
+        console.log("Technical Support System: Core Integrity Check Passed.");
+
+        $('#ticketForm').on('submit', function (e) {
+            e.preventDefault();
+
+            const btn = $('#submitBtn');
+            const form = $(this);
+            const successArea = $('#successMessage');
+            const errorAlert = $('#errorAlert');
+
+            // UI Feedback State
+            errorAlert.hide();
+            btn.prop('disabled', true).html('<span class="spinner-border spinner-border-sm me-2"></span> Dispatching Technical Briefing...');
+
+            $.ajax({
+                url: form.attr('action'),
+                type: "POST",
+                data: form.serialize(),
+                dataType: 'json',
+                success: function (response) {
+                    if (response.success) {
+                        form.fadeOut(400, function () {
+                            $('#successText').text("Your ticket has been saved. The author reads tickets when possible; there is no guaranteed reply time.");
+                            successArea.fadeIn();
+                        });
+                    } else {
+                        btn.prop('disabled', false).html('<i class="bi bi-send-fill me-2"></i> DISPATCH FORMAL TICKET');
+                        $('#errorText').text(response.message);
+                        errorAlert.fadeIn();
+                    }
+                },
+                error: function (xhr) {
+                    console.error("Critical System Interruption:", xhr.responseText);
+                    btn.prop('disabled', false).html('<i class="bi bi-send-fill me-2"></i> DISPATCH FORMAL TICKET');
+                    $('#errorText').text("Server communication failure. Verification of data stream unsuccessful.");
+                    errorAlert.fadeIn();
+                }
+            });
+
+            return false;
+        });
+    });
+</script>
+{% endblock %}

@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="csrf-token" content="{{ csrf_token() }}">
+    <meta name="google" content="notranslate">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Mango Detection By Leaf AI{% endblock %}</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <style>
+        :root {
+            --mango-dark: #1a531b;
+            --mango-light: #f8f9fa;
+            --nav-bg: #1a531b;
+            --body-bg: #f8f9fa;
+            --card-bg: #ffffff;
+            --text-color: #212529;
+            --mango-green: #198754;
+        }
+
+        [data-bs-theme="dark"] {
+            --body-bg: #121212;
+            --card-bg: #1e1e1e;
+            --text-color: #f8f9fa;
+            --mango-dark: #0f3610;
+        }
+
+        body {
+            background: var(--body-bg);
+            color: var(--text-color);
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            transition: background 0.3s ease;
+            /* Force body to stay at top when banner is hidden */
+            top: 0px !important;
+        }
+
+        .navbar {
+            background: var(--nav-bg) !important;
+            padding: 12px 0;
+            transition: all 0.3s ease;
+        }
+
+        .navbar-brand {
+            font-size: 1.5rem;
+            letter-spacing: 0.5px;
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-link {
+            font-weight: 500;
+            transition: 0.3s;
+            margin: 0 5px;
+        }
+
+        .nav-link:hover {
+            color: #ffc107 !important;
+        }
+
+        .nav-user-img {
+            width: 32px;
+            height: 32px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .theme-toggle {
+            cursor: pointer;
+            padding: 8px;
+            border-radius: 50%;
+            border: none;
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            margin-right: 15px;
+            transition: 0.3s;
+        }
+
+        .main-content {
+            flex: 1;
+        }
+
+        footer {
+            background: var(--card-bg);
+            border-top: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        .footer-link {
+            color: var(--text-color);
+            text-decoration: none;
+            transition: 0.3s;
+            opacity: 0.7;
+        }
+
+        .footer-link:hover {
+            color: var(--mango-green) !important;
+            opacity: 1;
+            padding-left: 5px;
+        }
+
+        .social-icon {
+            font-size: 1.2rem;
+            color: var(--mango-green);
+            transition: 0.3s;
+        }
+
+        .social-icon:hover {
+            transform: translateY(-3px);
+            color: #ffc107;
+        }
+
+        .newsletter-input {
+            border-radius: 50px 0 0 50px !important;
+            border: 1px solid #dee2e6;
+            padding-left: 20px;
+        }
+
+        .newsletter-btn {
+            border-radius: 0 50px 50px 0 !important;
+        }
+
+        .main-content {
+            animation: fadeIn 0.8s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* --- LANGUAGE SELECTOR STYLES --- */
+        .lang-selector {
+            display: flex;
+            justify-content: flex-end;
+            padding: 10px 0;
+            gap: 10px;
+        }
+
+        .btn-lang {
+            border: 1px solid var(--mango-green);
+            background: white;
+            color: var(--mango-green);
+            padding: 3px 15px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-lang:hover {
+            background: var(--mango-green);
+            color: white;
+        }
+
+        /* --- HIDING GOOGLE TOP BAR AND LOGO COMPLETELY --- */
+        /* This hides all possible Google Translate UI elements */
+        .goog-te-banner-frame.skiptranslate,
+        .goog-te-banner-frame,
+        .goog-te-gadget-icon,
+        .goog-logo-link,
+        .goog-te-gadget span,
+        #goog-gt-tt,
+        .goog-te-balloon-frame,
+        .skiptranslate {
+            display: none !important;
+            visibility: hidden !important;
+        }
+
+        .goog-te-gadget {
+            color: transparent !important;
+            font-size: 0 !important;
+        }
+
+        iframe.goog-te-banner-frame {
+            display: none !important;
+        }
+
+        /* ------------------------------------- */
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm mb-4">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-white d-flex align-items-center" href="{{ url_for('home') }}">
+                <span class="me-2 fs-3" style="filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));">🥭</span>
+                MangoLeafScan AI
+            </a>
+
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <button class="theme-toggle" id="themeSwitcher" title="Toggle Dark/Light Mode">
+                            <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+                        </button>
+                    </li>
+
+                    {% if current_user.is_authenticated %}
+                    <li class="nav-item"><a class="nav-link" href="{{ url_for('about') }}"><i
+                                class="bi bi-info-circle"></i> About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="{{ url_for('dashboard') }}"><i
+                                class="bi bi-search"></i> Scan</a></li>
+                    <li class="nav-item"><a class="nav-link" href="{{ url_for('history') }}"><i
+                                class="bi bi-clock-history"></i> History</a></li>
+                    <li class="nav-item"><a class="nav-link" href="{{ url_for('help_page') }}"><i
+                                class="bi bi-headset"></i> Support</a></li>
+
+                    <li class="nav-item dropdown ms-lg-3">
+                        <a class="nav-link dropdown-toggle btn btn-success btn-sm text-white px-3 rounded-pill d-flex align-items-center"
+                            href="#" id="userDropdown" role="button" data-bs-toggle="dropdown">
+                            <img src="{{ url_for('static', filename=current_user.profile_image) }}"
+                                class="nav-user-img me-2">
+                            {{ current_user.username }}
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end shadow border-0 mt-2">
+                            <li><a class="dropdown-item" href="{{ url_for('profile') }}"><i
+                                        class="bi bi-person-gear me-2"></i>Profile Settings</a></li>
+                            {% if current_user.is_admin %}
+                            <li><a class="dropdown-item" href="{{ url_for('admin') }}"><i
+                                        class="bi bi-shield-lock me-2"></i>Admin Panel</a></li>
+                            {% endif %}
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item text-danger" href="{{ url_for('logout') }}"><i
+                                        class="bi bi-box-arrow-right me-2"></i>Logout</a></li>
+                        </ul>
+                    </li>
+                    {% else %}
+                    <li class="nav-item"><a class="nav-link text-white" href="{{ url_for('about') }}">About AI</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="{{ url_for('login') }}">Login</a></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-warning rounded-pill px-4 fw-bold shadow-sm"
+                            href="{{ url_for('register') }}">Join Free</a></li>
+                    {% endif %}
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="lang-selector">
+            <button onclick="changeLanguage('en')" class="btn-lang">English</button>
+            <button onclick="changeLanguage('ur')" class="btn-lang">اردو</button>
+        </div>
+        <div id="google_translate_element" style="display:none;"></div>
+    </div>
+
+    <div class="container main-content">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+        {% for category, message in messages %}
+        <div class="alert alert-{{ category if category != 'message' else 'info' }} alert-dismissible fade show"
+            role="alert">
+            <i class="bi bi-info-circle me-2"></i> {{ message }}
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+        {% endfor %}
+        {% endif %}
+        {% endwith %}
+
+        {% block content %}{% endblock %}
+    </div>
+
+    <footer class="pt-5 mt-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="fw-bold mb-3">🥭 MangoLeafScan AI</h5>
+                    <p class="text-muted small">
+                        A research prototype that suggests a likely mango leaf condition from a photo. It gives general
+                        information only and is not a replacement for an agricultural expert.
+                    </p>
+                    <div class="d-flex gap-3 mt-4">
+                        <a href="https://www.linkedin.com/in/rizz01107" class="social-icon" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a>
+                        <a href="https://github.com/rizz01107" class="social-icon" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><i class="bi bi-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="{{ url_for('home') }}" class="footer-link small d-block mb-2">Home</a></li>
+                        <li><a href="{{ url_for('dashboard') }}" class="footer-link small d-block mb-2">Scan Now</a>
+                        </li>
+                        <li><a href="{{ url_for('about') }}" class="footer-link small d-block mb-2">About AI Model</a>
+                        </li>
+                        <li><a href="{{ url_for('history') }}" class="footer-link small d-block mb-2">Past Scans</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-bold mb-3">Support</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="{{ url_for('help_page') }}" class="footer-link small d-block mb-2">Support
+                                Center</a></li>
+                        <li><a href="{{ url_for('terms') }}" class="footer-link small d-block mb-2">Privacy Policy</a>
+                        </li>
+                        <li><a href="{{ url_for('help_page') }}" class="footer-link small d-block mb-2">Contact Us</a>
+                        </li>
+                        <li><a href="{{ url_for('help_page') }}" class="footer-link small d-block mb-2">FAQ Section</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <h6 class="fw-bold mb-3">Stay Updated</h6>
+                    <p class="text-muted small">Subscribe to our monthly newsletter for farming tips.</p>
+                    <div class="input-group mb-3">
+                        <input type="email" id="newsletterEmail" class="form-control newsletter-input"
+                            placeholder="Your Email Address">
+                        <button class="btn btn-success newsletter-btn" id="subscribeBtn">Join</button>
+                    </div>
+                    <div id="newsletterMessage" class="small mt-2" style="display: none;"></div>
+                </div>
+            </div>
+
+            <div class="py-4 mt-4 border-top text-center">
+                <p class="text-muted small mb-0">
+                    &copy; 2026 MangoLeafScan AI (research prototype). Not a substitute for advice from an agricultural expert.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+    // Send the CSRF token with every same-origin fetch() that changes data.
+    (function () {
+        var meta = document.querySelector('meta[name="csrf-token"]');
+        if (!meta) return;
+        var token = meta.content, nativeFetch = window.fetch;
+        window.fetch = function (url, opts) {
+            opts = opts || {};
+            var method = (opts.method || 'GET').toUpperCase();
+            var sameOrigin = typeof url === 'string' && (url.charAt(0) === '/' || url.indexOf(location.origin) === 0);
+            if (sameOrigin && method !== 'GET' && method !== 'HEAD') {
+                opts.headers = new Headers(opts.headers || {});
+                opts.headers.set('X-CSRFToken', token);
+            }
+            return nativeFetch.call(this, url, opts);
+        };
+    })();
+    </script>
+
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'en',
+                includedLanguages: 'en,ur',
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+
+        function changeLanguage(lang) {
+            var selectField = document.querySelector("select.goog-te-combo");
+            if (selectField) {
+                selectField.value = lang;
+                selectField.dispatchEvent(new Event('change'));
+            } else {
+                setTimeout(function () { changeLanguage(lang); }, 500);
+            }
+        }
+    </script>
+    <script type="text/javascript"
+        src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <script>
+        // Theme Toggle Logic
+        const themeBtn = document.getElementById('themeSwitcher');
+        const themeIcon = document.getElementById('themeIcon');
+        const htmlRoot = document.documentElement;
+
+        const savedTheme = localStorage.getItem('theme') || 'light';
+        htmlRoot.setAttribute('data-bs-theme', savedTheme);
+        updateIcon(savedTheme);
+
+        themeBtn.addEventListener('click', () => {
+            let currentTheme = htmlRoot.getAttribute('data-bs-theme');
+            let newTheme = currentTheme === 'light' ? 'dark' : 'light';
+            htmlRoot.setAttribute('data-bs-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+            updateIcon(newTheme);
+        });
+
+        function updateIcon(theme) {
+            if (theme === 'dark') {
+                themeIcon.classList.replace('bi-moon-stars-fill', 'bi-sun-fill');
+            } else {
+                themeIcon.classList.replace('bi-sun-fill', 'bi-moon-stars-fill');
+            }
+        }
+
+        // Newsletter Logic
+        const subBtn = document.getElementById('subscribeBtn');
+        if (subBtn) {
+            subBtn.addEventListener('click', function () {
+                const emailInput = document.getElementById('newsletterEmail');
+                const messageDiv = document.getElementById('newsletterMessage');
+                const email = emailInput.value;
+
+                if (!email || !email.includes('@')) {
+                    messageDiv.style.display = 'block';
+                    messageDiv.className = 'text-danger small mt-2';
+                    messageDiv.innerText = 'Please enter a valid email address.';
+                    return;
+                }
+
+                const formData = new FormData();
+                formData.append('email', email);
+
+                fetch('/subscribe', { method: 'POST', body: formData })
+                    .then(response => response.json())
+                    .then(data => {
+                        messageDiv.style.display = 'block';
+                        if (data.success) {
+                            messageDiv.className = 'text-success small mt-2';
+                            emailInput.value = '';
+                        } else {
+                            messageDiv.className = 'text-warning small mt-2';
+                        }
+                        messageDiv.innerText = data.message;
+                    })
+                    .catch(error => {
+                        messageDiv.style.display = 'block';
+                        messageDiv.className = 'text-danger small mt-2';
+                        messageDiv.innerText = 'Something went wrong.';
+                    });
+            });
+        }
+    </script>
+{% block extra_js %}{% endblock %}
+</body>
+
+</html>

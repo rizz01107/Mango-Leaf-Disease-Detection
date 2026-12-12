@@ -1,0 +1,17 @@
+# MangoLeafScan AI - dependencies
+# Python 3.11 or 3.12 recommended (3.10 works, but Pillow 13 with further security fixes needs 3.11+). The model was saved with Keras 3 (TensorFlow >= 2.16).
+
+flask>=3.1
+flask-sqlalchemy>=3.1
+flask-migrate>=4.0
+flask-login>=0.6
+flask-mail>=0.10
+flask-wtf>=1.2
+flask-limiter>=3.5
+python-dotenv>=1.0
+werkzeug>=3.1.9
+itsdangerous>=2.1
+tensorflow>=2.16,<3
+numpy>=1.26
+Pillow>=12.3
+psutil>=5.9

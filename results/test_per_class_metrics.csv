@@ -1,0 +1,9 @@
+class,precision,recall,f1,support
+Anthracnose,1.0000,0.9231,0.9600,78
+Bacterial Canker,0.9341,1.0000,0.9659,85
+Cutting Weevil,1.0000,1.0000,1.0000,80
+Die Back,1.0000,1.0000,1.0000,81
+Gall Midge,1.0000,1.0000,1.0000,77
+Healthy,1.0000,1.0000,1.0000,86
+Powdery Mildew,1.0000,1.0000,1.0000,78
+Sooty Mould,1.0000,1.0000,1.0000,83

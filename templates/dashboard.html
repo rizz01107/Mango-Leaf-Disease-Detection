@@ -1,0 +1,485 @@
+{% extends "base.html" %}
+{% block title %}MangoLeafScan AI - Analyze{% endblock %}
+
+{% block content %}
+<style>
+    /* Professional Green Theme Variables */
+    :root {
+        --mango-dark: #064e3b;
+        --mango-green: #198754;
+    }
+
+    .scan-card {
+        border: none;
+        border-radius: 25px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08) !important;
+    }
+
+    /* Professional Upload Area */
+    .upload-area {
+        background-color: #f8fafc;
+        border: 2px dashed #cbd5e1;
+        cursor: pointer;
+        position: relative;
+        transition: all 0.3s ease;
+        border-radius: 20px;
+    }
+
+    .upload-area:hover {
+        background-color: #f1f5f9;
+        border-color: var(--mango-green);
+        transform: scale(1.01);
+    }
+
+    .btn-analyze {
+        background-color: var(--mango-green) !important;
+        border: none;
+        border-radius: 50px;
+        transition: 0.3s;
+    }
+
+    .btn-analyze:hover {
+        background-color: var(--mango-dark) !important;
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(25, 135, 84, 0.3);
+    }
+
+    /* Professional Guidelines Styling */
+    .guideline-box {
+        font-size: 0.8rem;
+        color: #64748b;
+        padding: 10px;
+        border-radius: 12px;
+        background: rgba(25, 135, 84, 0.05);
+        transition: 0.3s;
+    }
+
+    .guideline-box i {
+        font-size: 1.2rem;
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    /* Progress Bar for Scanning */
+    .scan-progress {
+        height: 8px;
+        border-radius: 10px;
+        background-color: #e2e8f0;
+        overflow: hidden;
+        display: none;
+        width: 80%;
+        margin: 15px auto;
+    }
+
+    /* Result Card animations */
+    #resultArea {
+        transition: all 0.5s ease;
+        border-radius: 20px;
+    }
+
+    .advice-box {
+        border-radius: 15px;
+        background: #ffffff;
+    }
+
+    .engine-tag {
+        font-size: 0.75rem;
+        color: #64748b;
+        text-align: center;
+        margin-top: 15px;
+        font-style: italic;
+    }
+
+    /* --- CHATBOT CUSTOM STYLES --- */
+    #chat-circle {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        background: var(--mango-green);
+        color: white;
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        z-index: 1000;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    #chat-box {
+        display: none;
+        position: fixed;
+        bottom: 100px;
+        right: 30px;
+        width: 320px;
+        height: 480px;
+        /* Adjusted for better visibility */
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+        flex-direction: column;
+        z-index: 1100;
+        /* Increased z-index */
+        overflow: hidden;
+        border: 1px solid #eee;
+    }
+
+    .chat-header {
+        background: var(--mango-green);
+        color: white;
+        padding: 15px 20px;
+        /* More padding */
+        font-weight: bold;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    #chat-content {
+        flex: 1;
+        padding: 15px;
+        overflow-y: auto;
+        font-size: 14px;
+        background: #fdfdfd;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .user-msg {
+        background: var(--mango-green);
+        color: white;
+        padding: 10px 15px;
+        border-radius: 15px 15px 0 15px;
+        align-self: flex-end;
+        max-width: 85%;
+    }
+
+    .ai-msg {
+        background: #e9ecef;
+        color: #333;
+        padding: 10px 15px;
+        border-radius: 15px 15px 15px 0;
+        align-self: flex-start;
+        max-width: 85%;
+    }
+</style>
+
+<div class="row justify-content-center py-4">
+    <div class="col-lg-8">
+        <div class="card scan-card p-4">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold" style="color: var(--mango-dark);">Scan Mango Leaf</h2>
+                <p class="text-muted">Upload a photo or take a live picture to get a suggested class.</p>
+            </div>
+
+            <div class="card-body">
+                <form id="uploadForm" enctype="multipart/form-data">
+                    <div class="upload-area p-5 text-center" onclick="document.getElementById('fileInput').click()">
+                        <i class="bi bi-camera text-success display-2"></i>
+                        <h5 class="mt-3 fw-bold">Click to Take Photo or Upload</h5>
+                        <p class="text-muted small">Back camera will open automatically on mobile devices</p>
+
+                        <input type="file" name="file" id="fileInput" class="d-none" accept="image/*"
+                            capture="environment" onchange="previewFile()">
+                    </div>
+
+                    <div class="row mt-4 text-center g-2">
+                        <div class="col-4">
+                            <div class="guideline-box">
+                                <i class="bi bi-lightbulb text-warning"></i>
+                                <span>Clear Light</span>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="guideline-box">
+                                <i class="bi bi-fullscreen-exit text-primary"></i>
+                                <span>Flat Leaf</span>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="guideline-box">
+                                <i class="bi bi-upc-scan text-success"></i>
+                                <span>Focus Well</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="previewContainer" class="text-center mt-4" style="display:none;">
+                        <div class="position-relative d-inline-block">
+                            <img id="previewImg" class="rounded shadow-sm border"
+                                style="max-height: 250px; max-width: 100%; object-fit: cover; border: 4px solid white !important;">
+                            <span
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-circle bg-danger p-2"
+                                style="cursor:pointer;" onclick="clearPreview(event)">
+                                <i class="bi bi-x-lg"></i>
+                            </span>
+                        </div>
+                        <p class="text-muted small mt-2">Selected Image Preview</p>
+                    </div>
+
+                    <button type="submit" class="btn btn-success btn-analyze w-100 btn-lg mt-4 shadow-sm fw-bold py-3">
+                        <i class="bi bi-magic me-2"></i> ANALYZE LEAF
+                    </button>
+                </form>
+
+                <div id="loading" class="text-center mt-5" style="display:none;">
+                    <div class="spinner-grow text-success" role="status" style="width: 3.5rem; height: 3.5rem;"></div>
+                    <p id="loadingText" class="mt-3 text-success fw-bold">AI is scanning the leaf structure...</p>
+
+                    <div class="progress scan-progress" id="scanProgressCont">
+                        <div id="scanProgressBar"
+                            class="progress-bar progress-bar-striped progress-bar-animated bg-success"
+                            role="progressbar" style="width: 0%"></div>
+                    </div>
+                </div>
+
+                <div id="resultArea" class="mt-5 p-4 text-center shadow-sm" style="display:none;">
+                    <h5 class="text-muted text-uppercase small fw-bold mb-3" style="letter-spacing: 2px;">Model prediction
+                        (research prototype)</h5>
+
+                    <h2 id="resTitle" class="fw-bold mb-2 display-5"></h2>
+                    <span id="resConf" class="badge rounded-pill fs-6 px-4 py-2 mb-3"></span>
+                    <p class="small text-muted mb-4">The score is the model's own confidence on this photo. It is not a calibrated probability or a guarantee.</p>
+
+                    <div id="nlpAdvice" class="mt-4 text-start advice-box p-4 shadow-sm" style="display:none;">
+                        <div class="mb-3 pb-3 border-bottom">
+                            <h6 class="fw-bold text-primary d-flex align-items-center">
+                                <i class="bi bi-cpu-fill me-2 fs-5"></i> General information about this class
+                            </h6>
+                            <p id="resInfo" class="text-muted mb-0 mt-2 ms-4"></p>
+                        </div>
+                        <div class="mb-0">
+                            <h6 class="fw-bold text-success d-flex align-items-center">
+                                <i class="bi bi-patch-check-fill me-2 fs-5"></i> General guidance (not expert advice):
+                            </h6>
+                            <p id="resCure" class="text-dark fw-medium mb-0 mt-2 ms-4"></p>
+                        </div>
+                    </div>
+
+                    <p id="resDisclaimer" class="small text-muted mt-3 mb-0"></p>
+
+                    <div class="mt-4 d-flex justify-content-center gap-2">
+                        <button class="btn btn-outline-success btn-sm rounded-pill px-4" onclick="window.print()">
+                            <i class="bi bi-printer me-1"></i> Print Report
+                        </button>
+                        <button class="btn btn-success btn-sm rounded-pill px-4" onclick="location.reload()">
+                            <i class="bi bi-arrow-repeat me-1"></i> Scan Another
+                        </button>
+                    </div>
+
+                    <p class="engine-tag">Powered by MangoLeafScan NLP Logic Engine v2.1</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="chat-circle">
+    <i class="bi bi-chat-dots-fill" style="font-size: 24px;"></i>
+</div>
+
+<div id="chat-box">
+    <div class="chat-header">
+        <span><i class="bi bi-robot me-2"></i>Mango Assistant</span>
+        <span id="close-chat"
+            style="cursor: pointer; font-size: 32px; font-weight: bold; line-height: 1;">&times;</span>
+    </div>
+    <div id="chat-content">
+        <div class="ai-msg">
+            Greetings! I am the MangoLeafScan AI Assistant. You can ask me about mango diseases or click the microphone
+            icon to speak with me.
+        </div>
+    </div>
+    <div
+        style="padding: 15px; border-top: 1px solid #eee; display: flex; background: white; align-items: center; gap: 8px;">
+        <input type="text" id="chat-input" placeholder="Type message..."
+            style="flex: 1; border: 1px solid #ddd; border-radius: 20px; padding: 8px 15px; outline: none; font-size: 14px;">
+
+        <button id="voice-btn" class="btn btn-danger rounded-circle p-0" style="width: 38px; height: 38px;">
+            <i class="bi bi-mic-fill" id="mic-icon"></i>
+        </button>
+
+        <button id="send-chat" class="btn btn-success rounded-circle p-0" style="width: 38px; height: 38px;">
+            <i class="bi bi-send-fill"></i>
+        </button>
+    </div>
+</div>
+
+<script>
+        function escapeHtml(s) { return String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c])); }
+    // --- ORIGINAL DASHBOARD LOGIC (UNTOUCHED) ---
+    function previewFile() {
+        const preview = document.getElementById('previewImg');
+        const file = document.getElementById('fileInput').files[0];
+        const container = document.getElementById('previewContainer');
+        if (file) {
+            preview.src = URL.createObjectURL(file);
+            container.style.display = 'block';
+            container.scrollIntoView({ behavior: 'smooth' });
+        }
+    }
+
+    function clearPreview(e) {
+        e.stopPropagation();
+        document.getElementById('fileInput').value = "";
+        document.getElementById('previewContainer').style.display = 'none';
+        document.getElementById('resultArea').style.display = 'none';
+    }
+
+    document.getElementById('uploadForm').onsubmit = async (e) => {
+        e.preventDefault();
+        const formData = new FormData(e.target);
+        const loading = document.getElementById('loading');
+        const loadingText = document.getElementById('loadingText');
+        const progressCont = document.getElementById('scanProgressCont');
+        const progressBar = document.getElementById('scanProgressBar');
+        const resultArea = document.getElementById('resultArea');
+        const resTitle = document.getElementById('resTitle');
+        const resConf = document.getElementById('resConf');
+        const nlpAdvice = document.getElementById('nlpAdvice');
+        const resInfo = document.getElementById('resInfo');
+        const resCure = document.getElementById('resCure');
+
+        if (!document.getElementById('fileInput').files[0]) {
+            alert("Please select or take an image first!");
+            return;
+        }
+
+        loading.style.display = 'block';
+        progressCont.style.display = 'flex';
+        resultArea.style.display = 'none';
+        nlpAdvice.style.display = 'none';
+        loading.scrollIntoView({ behavior: 'smooth' });
+
+        let width = 0;
+        let labels = ["Uploading...", "Processing Image...", "AI Analyzing...", "Finalizing Result..."];
+        let labelIndex = 0;
+
+        const moveProgress = setInterval(() => {
+            if (width >= 90) { clearInterval(moveProgress); }
+            else {
+                width += 15;
+                progressBar.style.width = width + '%';
+                loadingText.innerText = labels[labelIndex];
+                if (labelIndex < labels.length - 1) labelIndex++;
+            }
+        }, 400);
+
+        try {
+            const response = await fetch('/predict_ajax', { method: 'POST', body: formData });
+            const data = await response.json();
+            clearInterval(moveProgress);
+            progressBar.style.width = '100%';
+
+            setTimeout(() => {
+                loading.style.display = 'none';
+                if (data.success) {
+                    resultArea.style.display = 'block';
+                    resTitle.innerText = data.prediction;
+                    resConf.innerText = "Model confidence (not a probability): " + data.confidence;
+                    document.getElementById("resDisclaimer").innerText = data.disclaimer || "";
+                    if (data.info && data.cure) {
+                        resInfo.innerText = data.info;
+                        resCure.innerText = data.cure;
+                        nlpAdvice.style.display = 'block';
+                    }
+                    if (data.prediction === "Healthy") {
+                        resultArea.style.backgroundColor = "#f0fdf4";
+                        resultArea.style.border = "2px solid #bbf7d0";
+                        resTitle.className = "fw-bold text-success mb-2 display-5";
+                        resConf.className = "badge bg-success rounded-pill fs-6 px-4";
+                    } else if (data.prediction.includes("Invalid") || data.prediction === "Other") {
+                        resultArea.style.backgroundColor = "#fffbeb";
+                        resultArea.style.border = "2px solid #fef3c7";
+                        resTitle.className = "fw-bold text-warning mb-2 display-6";
+                        resConf.className = "badge bg-warning text-dark rounded-pill fs-6 px-4";
+                    } else {
+                        resultArea.style.backgroundColor = "#fef2f2";
+                        resultArea.style.border = "2px solid #fee2e2";
+                        resTitle.className = "fw-bold text-danger mb-2 display-5";
+                        resConf.className = "badge bg-danger rounded-pill fs-6 px-4";
+                    }
+                    resultArea.scrollIntoView({ behavior: 'smooth' });
+                } else { alert("Error: " + data.error); }
+            }, 500);
+        } catch (err) {
+            loading.style.display = 'none';
+            alert("An error occurred during scanning.");
+        }
+    };
+
+    // --- UPDATED CHATBOT & VOICE LOGIC ---
+    const chatCircle = document.getElementById('chat-circle');
+    const chatBox = document.getElementById('chat-box');
+    const closeChat = document.getElementById('close-chat');
+    const sendChat = document.getElementById('send-chat');
+    const chatInput = document.getElementById('chat-input');
+    const chatContent = document.getElementById('chat-content');
+    const voiceBtn = document.getElementById('voice-btn');
+    const micIcon = document.getElementById('mic-icon');
+
+    chatCircle.onclick = () => { chatBox.style.display = 'flex'; };
+    closeChat.onclick = (e) => {
+        e.stopPropagation();
+        chatBox.style.display = 'none';
+    };
+
+    async function handleChat() {
+        const msg = chatInput.value.trim();
+        if (!msg) return;
+
+        chatContent.innerHTML += `<div class="user-msg">${escapeHtml(msg)}</div>`;
+        chatInput.value = '';
+        chatContent.scrollTop = chatContent.scrollHeight;
+
+        try {
+            const resp = await fetch('/chatbot_query', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ message: msg })
+            });
+            const data = await resp.json();
+            if (data.success) {
+                chatContent.innerHTML += `<div class="ai-msg"><b>AI:</b> ${escapeHtml(data.reply)}</div>`;
+                chatContent.scrollTop = chatContent.scrollHeight;
+
+                const speech = new SpeechSynthesisUtterance(data.reply);
+                speech.lang = 'en-US';
+                window.speechSynthesis.speak(speech);
+            }
+        } catch (e) { console.error(e); }
+    }
+
+    sendChat.onclick = handleChat;
+    chatInput.onkeypress = (e) => { if (e.key === 'Enter') handleChat(); };
+
+    const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (SpeechRecognition) {
+        const recognition = new SpeechRecognition();
+        recognition.lang = 'en-US';
+
+        voiceBtn.onclick = () => {
+            recognition.start();
+            micIcon.className = "bi bi-record-circle-fill";
+            voiceBtn.classList.replace('btn-danger', 'btn-dark');
+        };
+
+        recognition.onresult = (event) => {
+            chatInput.value = event.results[0][0].transcript;
+            micIcon.className = "bi bi-mic-fill";
+            voiceBtn.classList.replace('btn-dark', 'btn-danger');
+            handleChat();
+        };
+
+        recognition.onerror = () => {
+            micIcon.className = "bi bi-mic-fill";
+            voiceBtn.classList.replace('btn-dark', 'btn-danger');
+        };
+    } else {
+        voiceBtn.style.display = 'none';
+    }
+</script>
+{% endblock %}

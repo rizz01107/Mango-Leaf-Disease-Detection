@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+instance/
+*.db
+static/uploads/*
+!static/uploads/.gitkeep
+static/profiles/*
+!static/profiles/default.png
+.env
+.pytest_cache/
+*.egg-info/
+logs/
+*.log

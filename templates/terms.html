@@ -1,0 +1,138 @@
+{% extends "base.html" %}
+{% block title %}Legal - MangoLeafScan AI{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-9">
+            <div class="card shadow border-0 overflow-hidden">
+                <div class="card-header bg-success text-white text-center py-4">
+                    <h2 class="fw-bold mb-0">Legal Information & Policies</h2>
+                    <p class="mb-0 opacity-75">Comprehensive Terms of Service, Global Privacy Policy & AI Diagnostic
+                        Disclaimer</p>
+                </div>
+
+                <div class="card-body p-4 p-md-5">
+
+                    <div class="mb-5">
+                        <h4 class="text-success fw-bold mb-3">
+                            <i class="bi bi-info-circle-fill me-2"></i>Section A: Terms of Use & Governance
+                        </h4>
+                        <div class="ps-4 border-start border-3 border-success">
+                            <p>By accessing, browsing, or interacting with the <strong>MangoLeafScan AI</strong>
+                                ecosystem, you hereby signify your irrevocable consent to comply with the following
+                                structural mandates and operational protocols:</p>
+                            <ul class="text-muted">
+                                <li class="mb-2"><strong>User Accountability & Credential Integrity:</strong> Users bear
+                                    the exclusive responsibility for safeguarding their unique authentication
+                                    credentials and account access points. MangoLeafScan AI maintains a strict policy
+                                    regarding user-end security; any compromise of data resulting from inadequate
+                                    password management or shared access is strictly the liability of the account
+                                    holder.</li>
+                                <li class="mb-2"><strong>Agricultural Diagnostic Framework:</strong> This infrastructure
+                                    is engineered specifically and exclusively for the diagnostic evaluation of mango
+                                    leaf pathologies. The utilization of this platform for uploading non-agricultural
+                                    data, malicious binaries, or executable scripts designed to probe our neural
+                                    architecture is strictly prohibited.</li>
+                                <li class="mb-2"><strong>Operational Continuity:</strong> The administration reserves
+                                    the absolute right to refine, modify, or temporarily suspend system modules to
+                                    facilitate critical AI weight updates, server migrations, or structural maintenance
+                                    without prior individual notification.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <hr class="my-5">
+
+                    <div class="mb-5">
+                        <h4 class="text-primary fw-bold mb-3">
+                            <i class="bi bi-shield-lock-fill me-2"></i>Section B: Global Privacy & Data Sovereignty
+                        </h4>
+                        <div class="ps-4 border-start border-3 border-primary">
+                            <p>Your digital privacy and biological data integrity are the foundational pillars of our
+                                operations. Here is our data handling protocol:</p>
+                            <ul class="text-muted">
+                                <li class="mb-2"><strong>Data Ingestion & Telemetry:</strong> Our system executes data
+                                    collection limited to essential metadata (e.g., email authentication) and
+                                    leaf images. This data is used to provide your scan history. In this research prototype
+                                    the uploaded images are not used to retrain the model.</li>
+                                <li class="mb-2"><strong>Non-Disclosure & Zero-Marketing Mandate:</strong> We do not
+                                    sell or lease your personal identifiers or scan results and do not share them with
+                                    marketing agencies or data brokers. Uploaded images are stored on the server and can be
+                                    opened by anyone who knows their web address, so do not upload photos that show people or
+                                    private places.
+                                </li>
+                                <li class="mb-2"><strong>Cryptographic Safeguards:</strong> Passwords are stored only as
+                                    <strong>salted scrypt hashes</strong> (Werkzeug library); the plain password is never
+                                    stored. Data in transit is encrypted only if the site is served over HTTPS by whoever
+                                    hosts it.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <hr class="my-5">
+
+                    <div class="mb-4">
+                        <h4 class="text-danger fw-bold mb-3">
+                            <i class="bi bi-exclamation-triangle-fill me-2"></i>Section C: AI Accuracy & Liability
+                            Disclaimer
+                        </h4>
+                        <div class="ps-4 border-start border-3 border-danger bg-light p-4 rounded shadow-sm">
+                            <p class="mb-3"><strong>CRITICAL ADVISORY NOTICE:</strong> MangoLeafScan AI utilizes
+                                Stochastic Deep Learning architectures for pathogen detection. While our system
+                                was tested only on one public dataset (no field validation), it is fundamental to acknowledge that Computer Vision
+                                systems can occasionally generate <strong>False Positives</strong> or <strong>False
+                                    Negatives</strong> due to environmental variables like lighting, focus, or leaf
+                                occlusion.</p>
+                            <ul class="mt-2 text-muted">
+                                <li class="mb-2"><strong>Advisory Intelligence Tool:</strong> This application is
+                                    categorized as an <strong>Auxiliary Diagnostic Tool</strong>. It is designed to
+                                    serve as a preliminary guidance system and must not be the sole determinant for
+                                    high-stakes agricultural investment or large-scale crop management.</li>
+                                <li class="mb-2"><strong>Human Expert Verification:</strong> It is a mandatory
+                                    requirement of use that any result suggesting the application of chemical
+                                    treatments, pesticides, or fertilizers must be verified by a <strong>Certified
+                                        Agronomist</strong> or a qualified agricultural expert.</li>
+                                <li class="mb-2"><strong>Limitation of Liability:</strong> MangoLeafScan AI, its
+                                    developers, and associated researchers are <strong>not liable</strong> for any total
+                                    or partial crop failure, financial losses, or ecological damages arising from the
+                                    interpretation or use of the AI-generated results.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="text-center mt-5 pt-3">
+                        <a href="{{ url_for('register') }}"
+                            class="btn btn-success btn-lg px-5 rounded-pill shadow fw-bold">I Accept These Professional
+                            Terms</a>
+                        <div class="mt-3">
+                            <a href="{{ url_for('home') }}"
+                                class="text-muted text-decoration-none small hover-link">Return to Research Homepage</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <p class="text-center text-muted mt-4 small">© 2026 MangoLeafScan AI Project - Precision Agriculture &
+                Intelligent Solutions
+                
+            </p>
+        </div>
+    </div>
+</div>
+
+<style>
+    .hover-link:hover {
+        color: #198754 !important;
+        text-decoration: underline !important;
+    }
+
+    .card {
+        transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+    }
+</style>
+{% endblock %}

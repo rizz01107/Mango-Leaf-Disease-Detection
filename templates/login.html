@@ -1,0 +1,171 @@
+{% extends "base.html" %}
+{% block title %}Login - MangoLeafScan AI{% endblock %}
+
+{% block content %}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.css" />
+
+<style>
+    :root {
+        --mango-dark: #064e3b;
+        --mango-green: #198754;
+    }
+
+    .auth-card {
+        border: none;
+        border-radius: 25px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1) !important;
+        background: #ffffff;
+    }
+
+    .form-control {
+        border-radius: 12px;
+        padding: 12px 15px;
+        border: 1.5px solid #edf2f7;
+        transition: 0.3s;
+    }
+
+    .form-control:focus {
+        border-color: var(--mango-green);
+        box-shadow: 0 0 0 3px rgba(25, 135, 84, 0.1);
+    }
+
+    .btn-auth {
+        background-color: var(--mango-green) !important;
+        border: none;
+        border-radius: 50px;
+        padding: 12px;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+        transition: 0.3s;
+    }
+
+    .btn-auth:hover {
+        background-color: var(--mango-dark) !important;
+        transform: translateY(-2px);
+    }
+
+    .auth-title {
+        color: var(--mango-dark);
+        font-weight: 800;
+    }
+
+    .input-group-text {
+        background-color: #f8fafc;
+        border: 1.5px solid #edf2f7;
+        border-right: none;
+        border-radius: 12px 0 0 12px;
+        color: var(--mango-green);
+    }
+
+    .form-control-with-icon {
+        border-left: none;
+        border-radius: 0 12px 12px 0;
+        background-color: #f8fafc !important;
+    }
+
+    /* Added style for the eye icon to keep it neat */
+    .password-toggle {
+        cursor: pointer;
+        background-color: #f8fafc;
+        border: 1.5px solid #edf2f7;
+        border-left: none;
+        border-radius: 0 12px 12px 0;
+        color: var(--mango-green);
+        display: flex;
+        align-items: center;
+        padding: 0 15px;
+    }
+
+    .form-control-password {
+        border-right: none;
+        border-radius: 0;
+    }
+
+    /* Ensuring the flag dropdown matches your style */
+    .iti {
+        width: 100%;
+    }
+
+    .iti__reveal {
+        border-radius: 0 12px 12px 0 !important;
+    }
+</style>
+
+<div class="row justify-content-center align-items-center" style="min-height: 75vh;">
+    <div class="col-md-5 col-lg-4">
+        <div class="card auth-card shadow-lg p-3">
+            <div class="card-body">
+                <div class="text-center mb-4">
+                    <div class="mb-2">
+                        <i class="bi bi-shield-lock-fill display-4 text-success"></i>
+                    </div>
+                    <h3 class="auth-title">Welcome Back</h3>
+                    <p class="text-muted">Login with Email or International Phone</p>
+                </div>
+
+                <form method="POST" id="loginForm">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <div class="mb-3">
+                        <label class="form-label fw-bold small text-muted text-uppercase">Email or Phone Number</label>
+                        <div class="input-group">
+                            <span class="input-group-text"><i class="bi bi-person-badge"></i></span>
+                            <input type="text" name="identifier" class="form-control form-control-with-icon"
+                                placeholder="Email or +Country Code Phone" required>
+                        </div>
+                    </div>
+
+                    <div class="mb-2">
+                        <label class="form-label fw-bold small text-muted text-uppercase">Password</label>
+                        <div class="input-group">
+                            <span class="input-group-text"><i class="bi bi-lock"></i></span>
+                            <input type="password" name="password" id="loginPassword"
+                                class="form-control form-control-password" placeholder="••••••••" required>
+                            <span class="password-toggle" id="toggleLoginPass">
+                                <i class="bi bi-eye-slash" id="loginEyeIcon"></i>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="text-end mb-4">
+                        <a href="{{ url_for('forgot_password') }}"
+                            class="text-success small text-decoration-none">Forgot Password?</a>
+                    </div>
+
+                    <button type="submit" class="btn btn-success btn-auth w-100 shadow-sm">
+                        LOGIN <i class="bi bi-box-arrow-in-right ms-2"></i>
+                    </button>
+                </form>
+
+                <div class="text-center mt-4">
+                    <p class="small text-muted mb-0">Don't have an account?
+                        <a href="{{ url_for('register') }}" class="text-success text-decoration-none fw-bold">Sign
+                            Up</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+<script>
+    // Password Visibility Toggle Logic
+    const toggleLoginPass = document.getElementById('toggleLoginPass');
+    const loginPassword = document.getElementById('loginPassword');
+    const loginEyeIcon = document.getElementById('loginEyeIcon');
+
+    toggleLoginPass.addEventListener('click', function () {
+        // Toggle the type attribute
+        const type = loginPassword.getAttribute('type') === 'password' ? 'text' : 'password';
+        loginPassword.setAttribute('type', type);
+
+        // Toggle the eye icon
+        loginEyeIcon.classList.toggle('bi-eye');
+        loginEyeIcon.classList.toggle('bi-eye-slash');
+    });
+
+    // Note: Since login uses a single 'identifier' field for both Email and Phone, 
+    // we allow the user to type it directly.
+    // The Python backend handles checking if the input is a phone or email.
+</script>
+{% endblock %}

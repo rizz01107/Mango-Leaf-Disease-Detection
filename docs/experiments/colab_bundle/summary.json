@@ -1,0 +1,2904 @@
+{
+  "config": {
+    "seed": 42,
+    "extra_seeds": [
+      1,
+      2
+    ],
+    "img_size": [
+      224,
+      224
+    ],
+    "batch_size": 32,
+    "split_fracs": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "group_gap_seconds": 10,
+    "head_epochs": 15,
+    "finetune_epochs": 25,
+    "unfreeze_last": 50,
+    "lr_head": 0.001,
+    "lr_finetune": 1e-05,
+    "dropout": 0.3,
+    "label_smoothing": 0.05,
+    "patience": 6,
+    "near_dup_threshold": 0.99,
+    "latency_runs": 50
+  },
+  "hardware": {
+    "tensorflow": "2.21.0",
+    "python": "3.13.16",
+    "cpu_count": 2,
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "ram_gb": 13.3,
+    "gpu": "Tesla T4, 15360 MiB"
+  },
+  "runs": {
+    "A_group_split_seed42": {
+      "name": "A_group_split_seed42",
+      "seed": 42,
+      "split_type": "group",
+      "split_sizes": {
+        "train": 2724,
+        "val": 607,
+        "test": 648
+      },
+      "metrics": {
+        "train": {
+          "n": 2724,
+          "correct": 2724,
+          "accuracy": 1.0,
+          "accuracy_ci95": [
+            0.9985917070844582,
+            0.9999999999999999
+          ],
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "ece": 0.046240742117297805,
+          "nll": 0.04820650443434715,
+          "per_class": {
+            "Anthracnose": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 335
+            },
+            "Bacterial Canker": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 341
+            },
+            "Cutting Weevil": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 344
+            },
+            "Die Back": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 338
+            },
+            "Gall Midge": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 341
+            },
+            "Healthy": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 341
+            },
+            "Powdery Mildew": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 347
+            },
+            "Sooty Mould": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 337
+            }
+          },
+          "confusion_matrix": [
+            [
+              335,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              341,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              344,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              338,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              341,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              341,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              347,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              337
+            ]
+          ]
+        },
+        "val": {
+          "n": 607,
+          "correct": 607,
+          "accuracy": 1.0,
+          "accuracy_ci95": [
+            0.9937109718787979,
+            0.9999999999999999
+          ],
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "ece": 0.051946871068567976,
+          "nll": 0.05495939403772354,
+          "per_class": {
+            "Anthracnose": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 73
+            },
+            "Bacterial Canker": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 74
+            },
+            "Cutting Weevil": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 76
+            },
+            "Die Back": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 74
+            },
+            "Gall Midge": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 82
+            },
+            "Healthy": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 73
+            },
+            "Powdery Mildew": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Sooty Mould": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 80
+            }
+          },
+          "confusion_matrix": [
+            [
+              73,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              74,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              76,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              74,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              82,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              73,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              75,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              80
+            ]
+          ]
+        },
+        "test": {
+          "n": 648,
+          "correct": 642,
+          "accuracy": 0.9907407407407407,
+          "accuracy_ci95": [
+            0.9799474199610437,
+            0.9957497432761598
+          ],
+          "macro_precision": 0.9917582417582418,
+          "macro_recall": 0.9903846153846154,
+          "macro_f1": 0.9907386363636363,
+          "weighted_f1": 0.9907133838383838,
+          "ece": 0.0641711006561915,
+          "nll": 0.08860111236572266,
+          "per_class": {
+            "Anthracnose": {
+              "precision": 1.0,
+              "recall": 0.9230769230769231,
+              "f1": 0.96,
+              "support": 78
+            },
+            "Bacterial Canker": {
+              "precision": 0.9340659340659341,
+              "recall": 1.0,
+              "f1": 0.9659090909090909,
+              "support": 85
+            },
+            "Cutting Weevil": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 80
+            },
+            "Die Back": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 81
+            },
+            "Gall Midge": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 77
+            },
+            "Healthy": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 86
+            },
+            "Powdery Mildew": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 78
+            },
+            "Sooty Mould": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 83
+            }
+          },
+          "confusion_matrix": [
+            [
+              72,
+              6,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              85,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              80,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              81,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              77,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              86,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              78,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              83
+            ]
+          ]
+        }
+      },
+      "calibration": {
+        "temperature": 0.2,
+        "test_ece_before": 0.0641711006561915,
+        "test_ece_after": 0.007180200038868748,
+        "test_nll_before": 0.08860111236572266,
+        "test_nll_after": 0.030006693676114082
+      },
+      "epochs_run": 40,
+      "stage2_start_epoch": 16,
+      "selected_epoch": 40,
+      "near_twin_share": 0.0,
+      "train_minutes": 6.3,
+      "fit_diagnosis": {
+        "train_acc": 1.0,
+        "val_acc": 1.0,
+        "test_acc": 0.9907407407407407,
+        "gap_train_val_points": 0.0,
+        "gap_val_test_points": 0.92592592592593,
+        "selected_epoch": 40,
+        "epochs_run": 40,
+        "val_loss_slope_last5_epochs": -0.0001427263021469338,
+        "flags": [
+          "epoch limit reached: validation loss was still improving slightly at the last epoch"
+        ],
+        "verdict": "no overfitting or underfitting signs"
+      }
+    },
+    "B_random_split_seed42": {
+      "name": "B_random_split_seed42",
+      "seed": 42,
+      "split_type": "random",
+      "split_sizes": {
+        "train": 2785,
+        "val": 597,
+        "test": 597
+      },
+      "metrics": {
+        "train": {
+          "n": 2785,
+          "correct": 2785,
+          "accuracy": 1.0,
+          "accuracy_ci95": [
+            0.9986225105075887,
+            1.0000000000000002
+          ],
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "ece": 0.044405077454003655,
+          "nll": 0.046199411153793335,
+          "per_class": {
+            "Anthracnose": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 340
+            },
+            "Bacterial Canker": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 350
+            },
+            "Cutting Weevil": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 350
+            },
+            "Die Back": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 345
+            },
+            "Gall Midge": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 350
+            },
+            "Healthy": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 350
+            },
+            "Powdery Mildew": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 350
+            },
+            "Sooty Mould": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 350
+            }
+          },
+          "confusion_matrix": [
+            [
+              340,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              350,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              350,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              345,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              350,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              350,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              350,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              350
+            ]
+          ]
+        },
+        "val": {
+          "n": 597,
+          "correct": 597,
+          "accuracy": 1.0,
+          "accuracy_ci95": [
+            0.9936063015610104,
+            1.0
+          ],
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "ece": 0.04977815225096403,
+          "nll": 0.05232517421245575,
+          "per_class": {
+            "Anthracnose": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 73
+            },
+            "Bacterial Canker": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Cutting Weevil": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Die Back": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 74
+            },
+            "Gall Midge": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Healthy": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Powdery Mildew": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Sooty Mould": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            }
+          },
+          "confusion_matrix": [
+            [
+              73,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              75,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              75,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              74,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              75,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              75,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              75,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              75
+            ]
+          ]
+        },
+        "test": {
+          "n": 597,
+          "correct": 597,
+          "accuracy": 1.0,
+          "accuracy_ci95": [
+            0.9936063015610104,
+            1.0
+          ],
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "ece": 0.054523191010732344,
+          "nll": 0.05859537422657013,
+          "per_class": {
+            "Anthracnose": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 73
+            },
+            "Bacterial Canker": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Cutting Weevil": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Die Back": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 74
+            },
+            "Gall Midge": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Healthy": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Powdery Mildew": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Sooty Mould": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            }
+          },
+          "confusion_matrix": [
+            [
+              73,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              75,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              75,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              74,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              75,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              75,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              75,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              75
+            ]
+          ]
+        }
+      },
+      "calibration": {
+        "temperature": 0.2,
+        "test_ece_before": 0.054523191010732344,
+        "test_ece_after": 0.0007058639622213853,
+        "test_nll_before": 0.05859537422657013,
+        "test_nll_after": 0.0007776346174068749
+      },
+      "epochs_run": 40,
+      "stage2_start_epoch": 16,
+      "selected_epoch": 38,
+      "near_twin_share": 0.11222780569514237,
+      "train_minutes": 6.6,
+      "fit_diagnosis": {
+        "train_acc": 1.0,
+        "val_acc": 1.0,
+        "test_acc": 1.0,
+        "gap_train_val_points": 0.0,
+        "gap_val_test_points": 0.0,
+        "selected_epoch": 38,
+        "epochs_run": 40,
+        "val_loss_slope_last5_epochs": 4.6107172965975965e-05,
+        "flags": [],
+        "verdict": "no overfitting or underfitting signs"
+      }
+    },
+    "A_group_split_seed1": {
+      "name": "A_group_split_seed1",
+      "seed": 1,
+      "split_type": "group",
+      "split_sizes": {
+        "train": 2743,
+        "val": 621,
+        "test": 615
+      },
+      "metrics": {
+        "train": {
+          "n": 2743,
+          "correct": 2742,
+          "accuracy": 0.999635435654393,
+          "accuracy_ci95": [
+            0.997937695131439,
+            0.9999356441976291
+          ],
+          "macro_precision": 0.9996458923512748,
+          "macro_recall": 0.9996438746438747,
+          "macro_f1": 0.9996443783450188,
+          "weighted_f1": 0.9996354341790362,
+          "ece": 0.04717835496039535,
+          "nll": 0.05008611083030701,
+          "per_class": {
+            "Anthracnose": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 336
+            },
+            "Bacterial Canker": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 334
+            },
+            "Cutting Weevil": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 344
+            },
+            "Die Back": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 339
+            },
+            "Gall Midge": {
+              "precision": 1.0,
+              "recall": 0.9971509971509972,
+              "f1": 0.9985734664764622,
+              "support": 351
+            },
+            "Healthy": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 340
+            },
+            "Powdery Mildew": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 347
+            },
+            "Sooty Mould": {
+              "precision": 0.9971671388101983,
+              "recall": 1.0,
+              "f1": 0.9985815602836879,
+              "support": 352
+            }
+          },
+          "confusion_matrix": [
+            [
+              336,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              334,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              344,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              339,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              350,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              340,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              347,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              352
+            ]
+          ]
+        },
+        "val": {
+          "n": 621,
+          "correct": 606,
+          "accuracy": 0.9758454106280193,
+          "accuracy_ci95": [
+            0.9605312712815144,
+            0.9853084423355047
+          ],
+          "macro_precision": 0.9770531400966184,
+          "macro_recall": 0.9746621621621622,
+          "macro_f1": 0.9751645413410119,
+          "weighted_f1": 0.975755985986165,
+          "ece": 0.07524083086833865,
+          "nll": 0.1371554732322693,
+          "per_class": {
+            "Anthracnose": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 77
+            },
+            "Bacterial Canker": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 80
+            },
+            "Cutting Weevil": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 78
+            },
+            "Die Back": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 80
+            },
+            "Gall Midge": {
+              "precision": 0.927536231884058,
+              "recall": 0.8648648648648649,
+              "f1": 0.8951048951048951,
+              "support": 74
+            },
+            "Healthy": {
+              "precision": 0.8888888888888888,
+              "recall": 1.0,
+              "f1": 0.9411764705882353,
+              "support": 80
+            },
+            "Powdery Mildew": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 78
+            },
+            "Sooty Mould": {
+              "precision": 1.0,
+              "recall": 0.9324324324324325,
+              "f1": 0.965034965034965,
+              "support": 74
+            }
+          },
+          "confusion_matrix": [
+            [
+              77,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              80,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              78,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              80,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              64,
+              10,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              80,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              78,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              5,
+              0,
+              0,
+              69
+            ]
+          ]
+        },
+        "test": {
+          "n": 615,
+          "correct": 615,
+          "accuracy": 1.0,
+          "accuracy_ci95": [
+            0.9937922725298366,
+            1.0000000000000002
+          ],
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "ece": 0.055955485793633186,
+          "nll": 0.05990707129240036,
+          "per_class": {
+            "Anthracnose": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 73
+            },
+            "Bacterial Canker": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 86
+            },
+            "Cutting Weevil": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 78
+            },
+            "Die Back": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 74
+            },
+            "Gall Midge": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Healthy": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 80
+            },
+            "Powdery Mildew": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Sooty Mould": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 74
+            }
+          },
+          "confusion_matrix": [
+            [
+              73,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              86,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              78,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              74,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              75,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              80,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              75,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              74
+            ]
+          ]
+        }
+      },
+      "calibration": {
+        "temperature": 0.52,
+        "test_ece_before": 0.055955485793633186,
+        "test_ece_after": 0.004061662860032989,
+        "test_nll_before": 0.05990707129240036,
+        "test_nll_after": 0.004263230599462986
+      },
+      "epochs_run": 40,
+      "stage2_start_epoch": 16,
+      "selected_epoch": 36,
+      "near_twin_share": 0.0,
+      "train_minutes": 6.2,
+      "fit_diagnosis": {
+        "train_acc": 0.999635435654393,
+        "val_acc": 0.9758454106280193,
+        "test_acc": 1.0,
+        "gap_train_val_points": 2.379002502637362,
+        "gap_val_test_points": -2.4154589371980673,
+        "selected_epoch": 36,
+        "epochs_run": 40,
+        "val_loss_slope_last5_epochs": 0.00010432302951809314,
+        "flags": [],
+        "verdict": "no overfitting or underfitting signs"
+      }
+    },
+    "B_random_split_seed1": {
+      "name": "B_random_split_seed1",
+      "seed": 1,
+      "split_type": "random",
+      "split_sizes": {
+        "train": 2785,
+        "val": 597,
+        "test": 597
+      },
+      "metrics": {
+        "train": {
+          "n": 2785,
+          "correct": 2785,
+          "accuracy": 1.0,
+          "accuracy_ci95": [
+            0.9986225105075887,
+            1.0000000000000002
+          ],
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "ece": 0.044031385930265086,
+          "nll": 0.04577784985303879,
+          "per_class": {
+            "Anthracnose": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 340
+            },
+            "Bacterial Canker": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 350
+            },
+            "Cutting Weevil": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 350
+            },
+            "Die Back": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 345
+            },
+            "Gall Midge": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 350
+            },
+            "Healthy": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 350
+            },
+            "Powdery Mildew": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 350
+            },
+            "Sooty Mould": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 350
+            }
+          },
+          "confusion_matrix": [
+            [
+              340,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              350,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              350,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              345,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              350,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              350,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              350,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              350
+            ]
+          ]
+        },
+        "val": {
+          "n": 597,
+          "correct": 597,
+          "accuracy": 1.0,
+          "accuracy_ci95": [
+            0.9936063015610104,
+            1.0
+          ],
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "ece": 0.05076698741721148,
+          "nll": 0.053254611790180206,
+          "per_class": {
+            "Anthracnose": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 73
+            },
+            "Bacterial Canker": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Cutting Weevil": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Die Back": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 74
+            },
+            "Gall Midge": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Healthy": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Powdery Mildew": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Sooty Mould": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            }
+          },
+          "confusion_matrix": [
+            [
+              73,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              75,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              75,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              74,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              75,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              75,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              75,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              75
+            ]
+          ]
+        },
+        "test": {
+          "n": 597,
+          "correct": 596,
+          "accuracy": 0.998324958123953,
+          "accuracy_ci95": [
+            0.9905733768675722,
+            0.9997042603666006
+          ],
+          "macro_precision": 0.9983552631578947,
+          "macro_recall": 0.9983333333333333,
+          "macro_f1": 0.9983332592559669,
+          "weighted_f1": 0.9983248836743385,
+          "ece": 0.048971654382383004,
+          "nll": 0.05295750871300697,
+          "per_class": {
+            "Anthracnose": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 73
+            },
+            "Bacterial Canker": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Cutting Weevil": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Die Back": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 74
+            },
+            "Gall Midge": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Healthy": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Powdery Mildew": {
+              "precision": 0.9868421052631579,
+              "recall": 1.0,
+              "f1": 0.9933774834437086,
+              "support": 75
+            },
+            "Sooty Mould": {
+              "precision": 1.0,
+              "recall": 0.9866666666666667,
+              "f1": 0.9932885906040269,
+              "support": 75
+            }
+          },
+          "confusion_matrix": [
+            [
+              73,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              75,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              75,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              74,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              75,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              75,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              75,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              74
+            ]
+          ]
+        }
+      },
+      "calibration": {
+        "temperature": 0.2,
+        "test_ece_before": 0.048971654382383004,
+        "test_ece_after": 0.0013613559093507291,
+        "test_nll_before": 0.05295750871300697,
+        "test_nll_after": 0.0022213750053197145
+      },
+      "epochs_run": 40,
+      "stage2_start_epoch": 16,
+      "selected_epoch": 37,
+      "near_twin_share": 0.10217755443886097,
+      "train_minutes": 6.3,
+      "fit_diagnosis": {
+        "train_acc": 1.0,
+        "val_acc": 1.0,
+        "test_acc": 0.998324958123953,
+        "gap_train_val_points": 0.0,
+        "gap_val_test_points": 0.16750418760469454,
+        "selected_epoch": 37,
+        "epochs_run": 40,
+        "val_loss_slope_last5_epochs": -5.154311656954841e-05,
+        "flags": [],
+        "verdict": "no overfitting or underfitting signs"
+      }
+    },
+    "A_group_split_seed2": {
+      "name": "A_group_split_seed2",
+      "seed": 2,
+      "split_type": "group",
+      "split_sizes": {
+        "train": 2730,
+        "val": 623,
+        "test": 626
+      },
+      "metrics": {
+        "train": {
+          "n": 2730,
+          "correct": 2729,
+          "accuracy": 0.9996336996336996,
+          "accuracy_ci95": [
+            0.9979278888763554,
+            0.9999353377275559
+          ],
+          "macro_precision": 0.9996345029239766,
+          "macro_recall": 0.999633431085044,
+          "macro_f1": 0.9996334302969322,
+          "weighted_f1": 0.9996336988461652,
+          "ece": 0.046685951598834645,
+          "nll": 0.048765648156404495,
+          "per_class": {
+            "Anthracnose": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 329
+            },
+            "Bacterial Canker": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 338
+            },
+            "Cutting Weevil": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 342
+            },
+            "Die Back": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 346
+            },
+            "Gall Midge": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 342
+            },
+            "Healthy": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 351
+            },
+            "Powdery Mildew": {
+              "precision": 0.9970760233918129,
+              "recall": 1.0,
+              "f1": 0.9985358711566618,
+              "support": 341
+            },
+            "Sooty Mould": {
+              "precision": 1.0,
+              "recall": 0.9970674486803519,
+              "f1": 0.9985315712187959,
+              "support": 341
+            }
+          },
+          "confusion_matrix": [
+            [
+              329,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              338,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              342,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              346,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              342,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              351,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              341,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              340
+            ]
+          ]
+        },
+        "val": {
+          "n": 623,
+          "correct": 618,
+          "accuracy": 0.9919743178170144,
+          "accuracy_ci95": [
+            0.9813512772405706,
+            0.9965672272109525
+          ],
+          "macro_precision": 0.9919028340080972,
+          "macro_recall": 0.9919912559618442,
+          "macro_f1": 0.9918080508065295,
+          "weighted_f1": 0.9919740061851939,
+          "ece": 0.06731781487862906,
+          "nll": 0.09143441170454025,
+          "per_class": {
+            "Anthracnose": {
+              "precision": 1.0,
+              "recall": 0.9594594594594594,
+              "f1": 0.9793103448275862,
+              "support": 74
+            },
+            "Bacterial Canker": {
+              "precision": 0.9615384615384616,
+              "recall": 1.0,
+              "f1": 0.9803921568627451,
+              "support": 75
+            },
+            "Cutting Weevil": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 76
+            },
+            "Die Back": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 74
+            },
+            "Gall Midge": {
+              "precision": 1.0,
+              "recall": 0.9764705882352941,
+              "f1": 0.9880952380952381,
+              "support": 85
+            },
+            "Healthy": {
+              "precision": 0.9736842105263158,
+              "recall": 1.0,
+              "f1": 0.9866666666666667,
+              "support": 74
+            },
+            "Powdery Mildew": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 78
+            },
+            "Sooty Mould": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 87
+            }
+          },
+          "confusion_matrix": [
+            [
+              71,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              75,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              76,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              74,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              83,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              74,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              78,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              87
+            ]
+          ]
+        },
+        "test": {
+          "n": 626,
+          "correct": 624,
+          "accuracy": 0.9968051118210862,
+          "accuracy_ci95": [
+            0.9884264584621888,
+            0.9991234270963388
+          ],
+          "macro_precision": 0.9966660739687055,
+          "macro_recall": 0.9965277777777778,
+          "macro_f1": 0.9965612819141274,
+          "weighted_f1": 0.9967933356418212,
+          "ece": 0.06402511161546737,
+          "nll": 0.07415756583213806,
+          "per_class": {
+            "Anthracnose": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 83
+            },
+            "Bacterial Canker": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 87
+            },
+            "Cutting Weevil": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 82
+            },
+            "Die Back": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 73
+            },
+            "Gall Midge": {
+              "precision": 0.9864864864864865,
+              "recall": 1.0,
+              "f1": 0.9931972789115646,
+              "support": 73
+            },
+            "Healthy": {
+              "precision": 0.9868421052631579,
+              "recall": 1.0,
+              "f1": 0.9933774834437086,
+              "support": 75
+            },
+            "Powdery Mildew": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 81
+            },
+            "Sooty Mould": {
+              "precision": 1.0,
+              "recall": 0.9722222222222222,
+              "f1": 0.9859154929577465,
+              "support": 72
+            }
+          },
+          "confusion_matrix": [
+            [
+              83,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              87,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              82,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              73,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              73,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              75,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              81,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              70
+            ]
+          ]
+        }
+      },
+      "calibration": {
+        "temperature": 0.34,
+        "test_ece_before": 0.06402511161546737,
+        "test_ece_after": 0.002811560996424276,
+        "test_nll_before": 0.07415756583213806,
+        "test_nll_after": 0.006020500790327787
+      },
+      "epochs_run": 34,
+      "stage2_start_epoch": 16,
+      "selected_epoch": 28,
+      "near_twin_share": 0.0,
+      "train_minutes": 5.3,
+      "fit_diagnosis": {
+        "train_acc": 0.9996336996336996,
+        "val_acc": 0.9919743178170144,
+        "test_acc": 0.9968051118210862,
+        "gap_train_val_points": 0.765938181668524,
+        "gap_val_test_points": -0.48307940040718256,
+        "selected_epoch": 28,
+        "epochs_run": 34,
+        "val_loss_slope_last5_epochs": -4.3728947639490166e-05,
+        "flags": [],
+        "verdict": "no overfitting or underfitting signs"
+      }
+    },
+    "B_random_split_seed2": {
+      "name": "B_random_split_seed2",
+      "seed": 2,
+      "split_type": "random",
+      "split_sizes": {
+        "train": 2785,
+        "val": 597,
+        "test": 597
+      },
+      "metrics": {
+        "train": {
+          "n": 2785,
+          "correct": 2785,
+          "accuracy": 1.0,
+          "accuracy_ci95": [
+            0.9986225105075887,
+            1.0000000000000002
+          ],
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "ece": 0.044993998567762664,
+          "nll": 0.04668862745165825,
+          "per_class": {
+            "Anthracnose": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 340
+            },
+            "Bacterial Canker": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 350
+            },
+            "Cutting Weevil": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 350
+            },
+            "Die Back": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 345
+            },
+            "Gall Midge": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 350
+            },
+            "Healthy": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 350
+            },
+            "Powdery Mildew": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 350
+            },
+            "Sooty Mould": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 350
+            }
+          },
+          "confusion_matrix": [
+            [
+              340,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              350,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              350,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              345,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              350,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              350,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              350,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              350
+            ]
+          ]
+        },
+        "val": {
+          "n": 597,
+          "correct": 597,
+          "accuracy": 1.0,
+          "accuracy_ci95": [
+            0.9936063015610104,
+            1.0
+          ],
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "ece": 0.04762249556019078,
+          "nll": 0.05029044300317764,
+          "per_class": {
+            "Anthracnose": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 73
+            },
+            "Bacterial Canker": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Cutting Weevil": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Die Back": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 74
+            },
+            "Gall Midge": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Healthy": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Powdery Mildew": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Sooty Mould": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            }
+          },
+          "confusion_matrix": [
+            [
+              73,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              75,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              75,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              74,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              75,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              75,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              75,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              75
+            ]
+          ]
+        },
+        "test": {
+          "n": 597,
+          "correct": 597,
+          "accuracy": 1.0,
+          "accuracy_ci95": [
+            0.9936063015610104,
+            1.0
+          ],
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "ece": 0.05161135659944671,
+          "nll": 0.05472787097096443,
+          "per_class": {
+            "Anthracnose": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 73
+            },
+            "Bacterial Canker": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Cutting Weevil": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Die Back": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 74
+            },
+            "Gall Midge": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Healthy": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Powdery Mildew": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "Sooty Mould": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 75
+            }
+          },
+          "confusion_matrix": [
+            [
+              73,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              75,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              75,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              74,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              75,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              75,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              75,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              75
+            ]
+          ]
+        }
+      },
+      "calibration": {
+        "temperature": 0.2,
+        "test_ece_before": 0.05161135659944671,
+        "test_ece_after": 3.0040740966796875e-05,
+        "test_nll_before": 0.05472787097096443,
+        "test_nll_after": 3.0068149499129504e-05
+      },
+      "epochs_run": 40,
+      "stage2_start_epoch": 16,
+      "selected_epoch": 39,
+      "near_twin_share": 0.09715242881072027,
+      "train_minutes": 6.2,
+      "fit_diagnosis": {
+        "train_acc": 1.0,
+        "val_acc": 1.0,
+        "test_acc": 1.0,
+        "gap_train_val_points": 0.0,
+        "gap_val_test_points": 0.0,
+        "selected_epoch": 39,
+        "epochs_run": 40,
+        "val_loss_slope_last5_epochs": -0.00026402473449708215,
+        "flags": [],
+        "verdict": "no overfitting or underfitting signs"
+      }
+    }
+  }
+}

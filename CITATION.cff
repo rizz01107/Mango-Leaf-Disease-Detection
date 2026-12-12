@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it together with the MangoLeafBD dataset paper."
+title: "MangoLeafScan AI: Mango Leaf Disease Detection"
+type: software
+authors:
+  - family-names: Rizwan
+    given-names: Muhammad
+    email: rizwan01107@gmail.com
+    website: "https://github.com/rizz01107"
+repository-code: "https://github.com/rizz01107/Mango-Leaf-Disease-Detection"
+url: "https://github.com/rizz01107/Mango-Leaf-Disease-Detection"
+license: MIT
+keywords:
+  - mango
+  - plant disease
+  - image classification
+  - computer vision
+  - data leakage
+abstract: "MobileNetV2 classifier and Flask web application for eight mango leaf classes (seven diseases or pests and healthy), with evaluation and data-leakage diagnostic scripts."
+references:
+  - type: article
+    title: "MangoLeafBD: A comprehensive image dataset to classify diseased and healthy mango leaves"
+    authors:
+      - family-names: Ahmed
+        given-names: Sarder Iftekhar
+      - family-names: Ibrahim
+        given-names: Muhammad
+      - family-names: Nadim
+        given-names: Md.
+      - family-names: Rahman
+        given-names: Md. Mizanur
+      - family-names: Shejunti
+        given-names: Maria Mehjabin
+      - family-names: Jabid
+        given-names: Taskeed
+      - family-names: Ali
+        given-names: Md. Sawkat
+    journal: "Data in Brief"
+    volume: 47
+    pages: "108941"
+    year: 2023
+    doi: "10.1016/j.dib.2023.108941"

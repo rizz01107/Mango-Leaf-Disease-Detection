@@ -1,0 +1,44 @@
+{
+  "A_group_split_seed1": {
+    "recomputed_accuracy": 1.0,
+    "reported_accuracy": 1.0,
+    "n": 615,
+    "same_test_files": true,
+    "prediction_agreement": 1.0
+  },
+  "A_group_split_seed2": {
+    "recomputed_accuracy": 0.9968051118210862,
+    "reported_accuracy": 0.9968051118210862,
+    "n": 626,
+    "same_test_files": true,
+    "prediction_agreement": 1.0
+  },
+  "A_group_split_seed42": {
+    "recomputed_accuracy": 0.9907407407407407,
+    "reported_accuracy": 0.9907407407407407,
+    "n": 648,
+    "same_test_files": true,
+    "prediction_agreement": 1.0
+  },
+  "B_random_split_seed1": {
+    "recomputed_accuracy": 0.998324958123953,
+    "reported_accuracy": 0.998324958123953,
+    "n": 597,
+    "same_test_files": true,
+    "prediction_agreement": 1.0
+  },
+  "B_random_split_seed2": {
+    "recomputed_accuracy": 1.0,
+    "reported_accuracy": 1.0,
+    "n": 597,
+    "same_test_files": true,
+    "prediction_agreement": 1.0
+  },
+  "B_random_split_seed42": {
+    "recomputed_accuracy": 1.0,
+    "reported_accuracy": 1.0,
+    "n": 597,
+    "same_test_files": true,
+    "prediction_agreement": 1.0
+  }
+}

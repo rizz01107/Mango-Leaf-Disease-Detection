@@ -1,0 +1,638 @@
+{% extends "base.html" %}
+
+{% block title %}About our AI Model - MangoLeafScan AI{% endblock %}
+
+{% block content %}
+<style>
+    /**************************************************************************
+     * PROJECT:         MangoLeafScan AI
+     * ARCHITECT:       Muhammad Rizwan
+     * VERSION:         research prototype
+     * BUILD:           research prototype
+     * * TECHNICAL ARCHITECTURE SPECIFICATIONS:
+     * --------------------------------------------------------------------------
+     * - Backend Framework: Flask (development server)
+     * - Model Architecture: MobileNetV2 (Transfer Learning Implementation)
+     * - Training Dataset: MangoLeafBD, 4,000 images, 8 classes (3,979 after de-duplication)
+     * - Loss Function: Categorical Cross-Entropy Optimization
+     * - Optimization Engine: Adam Optimizer (Adaptive Moment Estimation)
+     * - Front-end Stack: Bootstrap 5.3 + Custom CSS3 Motion Engine
+     * - Data Preprocessing: 224x224 RGB, scaling to [-1, 1] inside the model
+     * --------------------------------------------------------------------------
+     **************************************************************************/
+
+    :root {
+        --tech-green: #198754;
+        --tech-green-hover: #146c43;
+        --ai-blue: #0d6efd;
+        --deep-slate: #212529;
+        --soft-bg: #f8f9fa;
+        --accent-glow: rgba(25, 135, 84, 0.2);
+        --glass-effect: rgba(255, 255, 255, 0.9);
+        --card-bg: #ffffff;
+        --shadow-intensity: rgba(0, 0, 0, 0.1);
+        --transition-base: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* -----------------------------------------------------------
+       PROFESSIONAL TYPOGRAPHY & EFFECTS ENGINE
+    ----------------------------------------------------------- */
+    .tech-header {
+        background: linear-gradient(135deg, var(--tech-green), var(--ai-blue));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-weight: 800;
+        letter-spacing: -1.5px;
+        text-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    .main-card {
+        border-radius: 35px;
+        border: 1px solid rgba(0, 0, 0, 0.06);
+        overflow: hidden;
+        background: var(--card-bg);
+        transition: all var(--transition-base);
+        position: relative;
+    }
+
+    .main-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 30px 60px rgba(0, 0, 0, 0.1);
+    }
+
+    .info-badge {
+        background: rgba(25, 135, 84, 0.08);
+        color: var(--tech-green);
+        padding: 10px 25px;
+        border-radius: 100px;
+        font-weight: 700;
+        font-size: 0.85rem;
+        display: inline-block;
+        margin-bottom: 25px;
+        border: 1px solid var(--accent-glow);
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+    }
+
+    /* -----------------------------------------------------------
+       DEVELOPER PROFILE CARD ARCHITECTURE
+    ----------------------------------------------------------- */
+    .dev-card {
+        background: white;
+        border-radius: 45px;
+        border: 1px solid #f2f2f2;
+        overflow: hidden;
+        transition: var(--transition-base);
+        position: relative;
+        z-index: 1;
+    }
+
+    .dev-card:hover {
+        transform: translateY(-12px);
+        box-shadow: 0 40px 80px rgba(0, 0, 0, 0.15);
+    }
+
+    .dev-avatar {
+        width: 180px;
+        height: 180px;
+        background: linear-gradient(135deg, var(--tech-green), var(--ai-blue));
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 30px;
+        border: 8px solid #fff;
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+        position: relative;
+    }
+
+    .dev-avatar img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+    }
+
+    .dev-card:hover .dev-avatar img {
+        transform: scale(1.1);
+    }
+
+    .tech-pill {
+        background: #f8f9fa;
+        color: var(--deep-slate);
+        border: 1px solid #e9ecef;
+        padding: 8px 18px;
+        border-radius: 12px;
+        font-weight: 600;
+        font-size: 14px;
+        transition: 0.3s;
+    }
+
+    .tech-pill:hover {
+        background: var(--tech-green);
+        color: white;
+        border-color: var(--tech-green);
+    }
+
+    /* -----------------------------------------------------------
+       TIMELINE STYLING ENGINE
+    ----------------------------------------------------------- */
+    .timeline-container {
+        position: relative;
+        padding: 80px 0;
+    }
+
+    .timeline-line {
+        position: absolute;
+        left: 50%;
+        width: 3px;
+        height: 100%;
+        background: linear-gradient(to bottom, transparent, var(--tech-green), var(--ai-blue), transparent);
+        transform: translateX(-50%);
+    }
+
+    .timeline-item {
+        margin-bottom: 100px;
+        position: relative;
+        width: 50%;
+        transition: transform 0.4s ease;
+    }
+
+    .timeline-left {
+        float: left;
+        padding-right: 70px;
+        text-align: right;
+    }
+
+    .timeline-right {
+        float: right;
+        padding-left: 70px;
+        text-align: left;
+        margin-left: 50%;
+    }
+
+    .timeline-dot {
+        position: absolute;
+        width: 26px;
+        height: 26px;
+        background: white;
+        border: 4px solid var(--tech-green);
+        border-radius: 50%;
+        top: 0;
+        z-index: 10;
+        box-shadow: 0 0 20px rgba(25, 135, 84, 0.3);
+    }
+
+    .timeline-left .timeline-dot {
+        right: -13px;
+    }
+
+    .timeline-right .timeline-dot {
+        left: -13px;
+    }
+
+    /* -----------------------------------------------------------
+       VISUALIZATION BLOCK (DARK MODE UI)
+    ----------------------------------------------------------- */
+    .viz-container {
+        background: #0f172a;
+        border-radius: 30px;
+        padding: 40px;
+        color: #94a3b8;
+        font-family: 'JetBrains Mono', 'Fira Code', monospace;
+    }
+
+    .feature-map-box {
+        border: 1px solid #1e293b;
+        border-radius: 15px;
+        padding: 15px;
+        text-align: center;
+        background: #1e293b;
+        margin-bottom: 12px;
+        transition: 0.3s;
+        font-size: 0.8rem;
+    }
+
+    .feature-map-box:hover {
+        border-color: var(--tech-green);
+        color: white;
+    }
+
+    /* -----------------------------------------------------------
+       BENCHMARKING & PERFORMANCE TABLES
+    ----------------------------------------------------------- */
+    .comparison-wrapper {
+        border-radius: 35px;
+        overflow: hidden;
+        box-shadow: 0 30px 90px rgba(0, 0, 0, 0.1);
+    }
+
+    .table-custom thead {
+        background: var(--deep-slate);
+        color: white;
+        border: none;
+    }
+
+    .table-custom th {
+        padding: 30px !important;
+        text-transform: uppercase;
+        font-size: 0.85rem;
+        letter-spacing: 1px;
+    }
+
+    .table-custom td {
+        padding: 30px !important;
+        vertical-align: middle;
+        border-bottom: 1px solid #f8f9fa;
+    }
+
+    /* -----------------------------------------------------------
+       TECHNICAL FORMULA & METRIC CARDS
+    ----------------------------------------------------------- */
+    .formula-display {
+        font-family: 'JetBrains Mono', 'Fira Code', monospace;
+        background: rgba(25, 135, 84, 0.03);
+        padding: 30px;
+        border-radius: 25px;
+        color: var(--tech-green);
+        border: 1px dashed var(--tech-green);
+        margin: 35px 0;
+        font-size: 1.15rem;
+        position: relative;
+    }
+
+    .metric-card {
+        background: #fff;
+        border-radius: 25px;
+        padding: 35px;
+        border: 1px solid #f1f5f9;
+        text-align: center;
+        transition: 0.4s;
+        height: 100%;
+    }
+
+    .metric-card:hover {
+        border-color: var(--tech-green);
+        background: #fdfdfd;
+        transform: scale(1.02);
+    }
+
+    /* -----------------------------------------------------------
+       KEYFRAME MOTION SYSTEMS
+    ----------------------------------------------------------- */
+    @keyframes slideUp {
+        from {
+            opacity: 0;
+            transform: translateY(60px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes pulseGlow {
+        0% {
+            box-shadow: 0 0 0 0 rgba(25, 135, 84, 0.4);
+        }
+
+        70% {
+            box-shadow: 0 0 0 15px rgba(25, 135, 84, 0);
+        }
+
+        100% {
+            box-shadow: 0 0 0 0 rgba(25, 135, 84, 0);
+        }
+    }
+
+    .animate-up {
+        animation: slideUp 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .pulse-btn {
+        animation: pulseGlow 2s infinite;
+    }
+
+    .spacer-lg {
+        height: 80px;
+    }
+</style>
+
+<div class="container py-5">
+    <div class="row justify-content-center text-center mb-5 animate-up">
+        <div class="col-lg-10">
+            <span class="info-badge">Engineered by Muhammad Rizwan</span>
+            <h1 class="tech-header display-2 mb-4">The Future of <br> Agricultural Diagnostics</h1>
+            <p class="lead text-muted px-lg-5 fs-4">
+                <strong>MangoLeafScan AI</strong> is a web app that identifies mango leaf diseases from a photo, built on a
+                <strong>MobileNetV2 transfer-learning model</strong> fine-tuned on mango leaf images.
+            </p>
+        </div>
+    </div>
+
+    <div class="row justify-content-center mt-2 mb-5 animate-up" style="animation-delay: 0.1s;">
+        <div class="col-lg-10 text-center">
+            <h2 class="fw-bold mb-4">Lead Project Architect</h2>
+            <div class="dev-card p-5 shadow-lg">
+                <div class="dev-avatar">
+                    <img src="{{ url_for('static', filename='images/Rizwan.jpg') }}" alt="Muhammad Rizwan"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div
+                        style="display:none; width:100%; height:100%; align-items:center; justify-content:center; background:linear-gradient(45deg, #198754, #0d6efd); color:white; font-size:4rem; font-weight:800;">
+                        R
+                    </div>
+                </div>
+                <h3 class="fw-bold mb-1">Muhammad Rizwan</h3>
+                <p class="text-success fw-bold text-uppercase tracking-widest mb-4">Lead AI Engineer & Full-Stack
+                    Architect</p>
+
+                <p class="text-muted px-lg-5 fs-5 mb-5">
+                    "This system is not just code; it's a bridge between laboratory science and the farmer's hand. Every
+                    neural weight and every line of CSS was crafted to ensure that technology serves humanity's most
+                    fundamental need: food security."
+                </p>
+
+                <div class="d-flex justify-content-center gap-3 flex-wrap mb-5">
+                    <span class="tech-pill">Python 3</span>
+                    <span class="tech-pill">TensorFlow 2.x</span>
+                    <span class="tech-pill">Flask Framework</span>
+                    <span class="tech-pill">Keras API</span>
+                    <span class="tech-pill">MobileNetV2</span>
+                    <span class="tech-pill">Google Colab (training)</span>
+                </div>
+
+                <div class="d-flex justify-content-center gap-3">
+                    <a href="https://github.com/rizz01107" target="_blank"
+                        class="btn btn-dark rounded-pill px-5 py-3 fw-bold shadow">
+                        <i class="bi bi-github me-2"></i>GitHub Source
+                    </a>
+                    <a href="https://www.linkedin.com/in/rizz01107" target="_blank"
+                        class="btn btn-primary rounded-pill px-5 py-3 fw-bold shadow">
+                        <i class="bi bi-linkedin me-2"></i>LinkedIn Connect
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <hr class="my-5 opacity-0">
+
+    <div class="row g-5 mb-5 animate-up" style="animation-delay: 0.2s;">
+        <div class="col-lg-12">
+            <div class="card main-card shadow-lg p-4 p-lg-5">
+                <div class="row align-items-center">
+                    <div class="col-lg-7">
+                        <div class="d-flex align-items-center mb-4">
+                            <div class="bg-success text-white rounded-4 p-3 me-3">
+                                <i class="bi bi-cpu-fill fs-3"></i>
+                            </div>
+                            <h2 class="fw-bold text-dark m-0">MobileNetV2 Neural Engine</h2>
+                        </div>
+                        <p class="text-muted fs-5 mb-4">
+                            Our architecture utilizes <strong>Inverted Residual Bottlenecks</strong> to ensure
+                            deployment capability on low-resource devices. The model has been trained on a custom
+                            dataset of 3,979 images across 8 classes (7 diseases and healthy leaves), with flip, rotation, zoom, contrast and brightness augmentation.
+                        </p>
+
+                        <div class="row mt-4">
+                            <div class="col-md-6 mb-4">
+                                <div
+                                    class="d-flex align-items-center p-3 bg-light rounded-4 border-start border-success border-4">
+                                    <div class="bg-success text-white rounded-circle p-2 me-3"><i
+                                            class="bi bi-shield-check"></i></div>
+                                    <div>
+                                        <h6 class="fw-bold mb-0">99.07% Accuracy</h6>
+                                        <p class="small text-muted mb-0">648 held-out test images, this dataset only</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <div
+                                    class="d-flex align-items-center p-3 bg-light rounded-4 border-start border-primary border-4">
+                                    <div class="bg-primary text-white rounded-circle p-2 me-3"><i
+                                            class="bi bi-lightning-charge"></i></div>
+                                    <div>
+                                        <h6 class="fw-bold mb-0">8 Classes</h6>
+                                        <p class="small text-muted mb-0">7 diseases + healthy</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="formula-display shadow-sm">
+                            <div class="small text-uppercase fw-bold mb-2" style="letter-spacing:1px; color: #155724;">
+                                Cross-Entropy Optimization</div>
+                            $$L(\theta) = -\frac{1}{N} \sum_{i=1}^{N} \sum_{j=1}^{C} y_{ij} \log(p_{ij})$$
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="viz-container shadow-sm">
+                            <div class="small mb-4 text-success">// TOPOLOGY_VISUALIZER_v4.0</div>
+                            <div class="feature-map-box">INPUT_LAYER [224, 224, 3]</div>
+                            <div class="feature-map-box">3x3 DEPTHWISE_CONV [STRIDE 2]</div>
+                            <div class="feature-map-box">1x1 EXPANSION_LAYER (RELU6)</div>
+                            <div class="feature-map-box">RESIDUAL_SKIP_CONNECTION</div>
+                            <div class="feature-map-box">GLOBAL_AVG_POOLING</div>
+                            <div class="feature-map-box bg-success text-white">SOFTMAX_CLASSIFIER [8]</div>
+                            <hr class="border-secondary my-4">
+                            <div class="d-flex justify-content-between small">
+                                <span>Total Parameters:</span>
+                                <span class="text-white fw-bold">2.27M</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4 mb-5 animate-up" style="animation-delay: 0.3s;">
+        <div class="col-md-4">
+            <div class="metric-card shadow-sm">
+                <i class="bi bi-graph-up-arrow text-success fs-1 mb-3"></i>
+                <h5 class="fw-bold">Adam Optimizer</h5>
+                <p class="text-muted small">Adaptive moment estimation for fast convergence and minimized oscillations
+                    in complex loss landscapes.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="metric-card shadow-sm">
+                <i class="bi bi-layers-half text-primary fs-1 mb-3"></i>
+                <h5 class="fw-bold">Augmentation Engine</h5>
+                <p class="text-muted small">Random flips, rotations (up to about 54°), zoom, contrast and brightness
+                    changes during training.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="metric-card shadow-sm">
+                <i class="bi bi-hdd-network text-info fs-1 mb-3"></i>
+                <h5 class="fw-bold">Flask WSGI Stack</h5>
+                <p class="text-muted small">A Flask web application that classifies each upload during the request (the
+                    built-in server is for local use).</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="spacer-lg"></div>
+
+    <div class="text-center mt-5 animate-up">
+        <h2 class="fw-bold display-5">Development Lifecycle</h2>
+        <p class="text-muted fs-5">The engineering journey from raw data to a research prototype.</p>
+    </div>
+
+    <div class="row animate-up">
+        <div class="col-12 timeline-container clearfix">
+            <div class="timeline-line"></div>
+            <div class="timeline-item timeline-left">
+                <div class="timeline-dot"></div>
+                <h5 class="fw-bold text-success">Phase 1: Dataset Augmentation</h5>
+                <p class="text-muted">Random flips, rotation, zoom, contrast and brightness changes during training. 3,979 images after removing 21 exact
+                    duplicates, split 70/15/15 into train/validation/test with photos taken within 10 seconds of each other kept together (group-aware split, a proxy for leaf identity).</p>
+            </div>
+            <div class="timeline-item timeline-right">
+                <div class="timeline-dot"></div>
+                <h5 class="fw-bold text-primary">Phase 2: Hyperparameter Tuning</h5>
+                <p class="text-muted">Two-stage training: the classification head first (learning rate $10^{-3}$), then the last
+                    50 backbone layers fine-tuned at $10^{-5}$, with early stopping on validation accuracy.</p>
+            </div>
+            <div class="timeline-item timeline-left">
+                <div class="timeline-dot"></div>
+                <h5 class="fw-bold text-warning">Phase 3: Backend Integration</h5>
+                <p class="text-muted">A Flask backend that loads the trained model once at startup and serves predictions
+                    through an upload endpoint, with scan history stored in SQLite.</p>
+            </div>
+            <div class="timeline-item timeline-right">
+                <div class="timeline-dot"></div>
+                <h5 class="fw-bold text-dark">Phase 4: UI/UX Refinement</h5>
+                <p class="text-muted">Implementation of professional-grade CSS3 animations and responsive grid systems
+                    for accessibility.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="spacer-lg"></div>
+    <div class="row animate-up">
+        <div class="col-12 text-center mb-5">
+            <h2 class="fw-bold display-5">Model Validation Analytics</h2>
+            <p class="text-muted fs-5">Empirical evidence of model robustness and classification precision.</p>
+        </div>
+        <div class="col-md-6 mb-4">
+            <div class="main-card p-4 shadow-sm text-center border-0" style="background: #fcfdfc;">
+                <h5 class="fw-bold mb-4 text-success"><i class="bi bi-activity me-2"></i>Training Convergence</h5>
+
+                <img src="{{ url_for('static', filename='images/training_graph.png') }}" alt="Training Graph"
+                    class="img-fluid rounded-4 shadow-sm mb-3">
+
+                <p class="text-muted small mt-4 px-3">Accuracy (left) and loss (right) for training (blue) and validation (orange) over 40 epochs
+                    (15 head training + 25 fine-tuning; experiment A_group_split_seed42). The dashed line marks where fine-tuning starts and the red star the selected epoch.</p>
+            </div>
+        </div>
+        <div class="col-md-6 mb-4">
+            <div class="main-card p-4 shadow-sm text-center border-0" style="background: #fcfdfc;">
+                <h5 class="fw-bold mb-4 text-primary"><i class="bi bi-grid-3x3 me-2"></i>Confusion Matrix</h5>
+
+                <img src="{{ url_for('static', filename='images/confusion_matrix.png') }}" alt="Confusion Matrix"
+                    class="img-fluid rounded-4 shadow-sm mb-3">
+
+                <p class="text-muted small mt-4 px-3">Results on the 648 test images of experiment A_group_split_seed42 (99.07% accuracy). All 6 errors are Anthracnose
+                    leaves predicted as Bacterial Canker. Scores are for this dataset only.</p>
+            </div>
+        </div>
+    </div>
+    <div class="spacer-lg"></div>
+
+    <div class="mt-5 animate-up">
+        <h2 class="fw-bold text-center mb-5">System Performance Benchmarking</h2>
+        <div class="comparison-wrapper border bg-white">
+            <table class="table table-hover table-custom mb-0">
+                <thead>
+                    <tr>
+                        <th class="ps-5">Benchmark Category</th>
+                        <th>Traditional Agronomy</th>
+                        <th class="bg-success text-white">MangoLeafScan AI (v4.0.2)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="ps-5 fw-bold text-dark">Processing Speed</td>
+                        <td>48 - 72 Hours</td>
+                        <td class="text-success fw-bold"><i class="bi bi-lightning-fill me-1"></i> Within seconds</td>
+                    </tr>
+                    <tr>
+                        <td class="ps-5 fw-bold text-dark">Classification Accuracy</td>
+                        <td>Visual Inspection</td>
+                        <td class="text-success fw-bold">99.07% Test Accuracy (this dataset)</td>
+                    </tr>
+                    <tr>
+                        <td class="ps-5 fw-bold text-dark">Availability</td>
+                        <td>Business Hours</td>
+                        <td class="text-success fw-bold">Runs where you host it</td>
+                    </tr>
+                    <tr>
+                        <td class="ps-5 fw-bold text-dark">Security Layer</td>
+                        <td>Manual Filing</td>
+                        <td class="text-success fw-bold">TLS/SSL Encryption</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="row justify-content-center text-center mt-5 pt-5 pb-5 animate-up">
+        <div class="col-lg-8">
+            <div class="p-5 bg-dark text-white rounded-5 shadow-lg position-relative overflow-hidden">
+                <div
+                    style="position: absolute; top: -30px; left: -30px; font-size: 180px; opacity: 0.05; color: white;">
+                    <i class="bi bi-cpu"></i>
+                </div>
+                <h2 class="fw-bold mb-4">Try the Prototype</h2>
+                <a href="{{ url_for('dashboard') }}"
+                    class="btn btn-success btn-lg rounded-pill px-5 py-3 fw-bold shadow-lg pulse-btn">
+                    Launch AI Dashboard <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+            </div>
+            <div class="mt-5">
+                <hr class="w-25 mx-auto opacity-10">
+                                <p class="text-muted mt-2">Copyright © 2026 MangoLeafScan AI. Handcrafted by <strong>Muhammad
+                        Rizwan</strong>.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    /**
+     * MangoLeafScan AI System Initialization
+     * Developed by Muhammad Rizwan
+     */
+    document.addEventListener('DOMContentLoaded', () => {
+        const systemLog = [
+            "Initializing Neural Core...",
+            "Loading MobileNetV2 Weights...",
+            "Verifying Flask WSGI Connection...",
+            "System Ready - Build 4.0.2 Stable",
+            "Welcome, Architect Muhammad Rizwan"
+        ];
+
+        console.group("System Status - MangoLeafScan AI");
+        systemLog.forEach(log => console.log(`[SYS-LOG] ${log}`));
+        console.groupEnd();
+
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-up');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.main-card, .dev-card, .timeline-item, .metric-card, .animate-up').forEach(el => {
+            observer.observe(el);
+        });
+    });
+</script>
+{% endblock %}

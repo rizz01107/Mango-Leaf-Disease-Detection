@@ -1,0 +1,18 @@
+{
+  "classes_on_single_date": [
+    "Bacterial Canker",
+    "Cutting Weevil",
+    "Gall Midge",
+    "Healthy"
+  ],
+  "n_dates": 12,
+  "chance": 0.125,
+  "probe_test_accuracy": {
+    "whole-image colour statistics | random split": 0.9564489112227805,
+    "whole-image colour statistics | group split": 0.9012345679012346,
+    "border-frame colour statistics | random split": 0.8877721943048577,
+    "border-frame colour statistics | group split": 0.7638888888888888,
+    "image width/height only | random split": 0.32998324958123953,
+    "image width/height only | group split": 0.36574074074074076
+  }
+}

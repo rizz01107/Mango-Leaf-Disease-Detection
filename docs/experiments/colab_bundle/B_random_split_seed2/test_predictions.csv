@@ -1,0 +1,598 @@
+file,true_class,predicted_class,confidence,correct
+Anthracnose/20211008_124907 (Custom).jpg,Anthracnose,Anthracnose,0.9814,1
+Anthracnose/20211008_125016 (Custom).jpg,Anthracnose,Anthracnose,0.9590,1
+Anthracnose/20211008_125052 (Custom).jpg,Anthracnose,Anthracnose,0.8395,1
+Anthracnose/20211008_125112 (Custom).jpg,Anthracnose,Anthracnose,0.9127,1
+Anthracnose/20211008_125130 (Custom).jpg,Anthracnose,Anthracnose,0.9347,1
+Anthracnose/20211008_125152 (Custom).jpg,Anthracnose,Anthracnose,0.9516,1
+Anthracnose/20211011_133201 (Custom).jpg,Anthracnose,Anthracnose,0.9591,1
+Anthracnose/20211011_133205 (Custom).jpg,Anthracnose,Anthracnose,0.7261,1
+Anthracnose/20211011_133406 (Custom).jpg,Anthracnose,Anthracnose,0.9826,1
+Anthracnose/20211011_133423 (Custom).jpg,Anthracnose,Anthracnose,0.9063,1
+Anthracnose/20211011_133430 (Custom).jpg,Anthracnose,Anthracnose,0.9227,1
+Anthracnose/20211011_133431 (Custom).jpg,Anthracnose,Anthracnose,0.9371,1
+Anthracnose/20211011_133745 (Custom).jpg,Anthracnose,Anthracnose,0.9823,1
+Anthracnose/20211011_134025 (Custom).jpg,Anthracnose,Anthracnose,0.9743,1
+Anthracnose/20211011_134403 (Custom).jpg,Anthracnose,Anthracnose,0.9787,1
+Anthracnose/20211011_134413 (Custom).jpg,Anthracnose,Anthracnose,0.9521,1
+Anthracnose/20211011_134427 (Custom).jpg,Anthracnose,Anthracnose,0.9422,1
+Anthracnose/20211011_134624 (Custom).jpg,Anthracnose,Anthracnose,0.9796,1
+Anthracnose/20211011_134626 (Custom).jpg,Anthracnose,Anthracnose,0.9458,1
+Anthracnose/20211011_160143 (Custom).jpg,Anthracnose,Anthracnose,0.9717,1
+Anthracnose/20211011_160147 (Custom).jpg,Anthracnose,Anthracnose,0.9742,1
+Anthracnose/20211011_160149 (Custom).jpg,Anthracnose,Anthracnose,0.8930,1
+Anthracnose/20211011_165916 (Custom).jpg,Anthracnose,Anthracnose,0.9426,1
+Anthracnose/20211011_170702 (Custom).jpg,Anthracnose,Anthracnose,0.9484,1
+Anthracnose/20211011_170709 (Custom).jpg,Anthracnose,Anthracnose,0.9594,1
+Anthracnose/20211011_171159 - Copy - Copy - Copy (Custom).jpg,Anthracnose,Anthracnose,0.9485,1
+Anthracnose/IMG_20211011_134708 (Custom).jpg,Anthracnose,Anthracnose,0.8240,1
+Anthracnose/IMG_20211011_140327 (Custom).jpg,Anthracnose,Anthracnose,0.9735,1
+Anthracnose/IMG_20211011_140338 (Custom).jpg,Anthracnose,Anthracnose,0.9611,1
+Anthracnose/IMG_20211011_140521 (Custom).jpg,Anthracnose,Anthracnose,0.7238,1
+Anthracnose/IMG_20211011_140547 (Custom).jpg,Anthracnose,Anthracnose,0.9655,1
+Anthracnose/IMG_20211011_140557 (Custom).jpg,Anthracnose,Anthracnose,0.9660,1
+Anthracnose/IMG_20211011_140621 (Custom).jpg,Anthracnose,Anthracnose,0.9448,1
+Anthracnose/IMG_20211011_140624 (Custom).jpg,Anthracnose,Anthracnose,0.9430,1
+Anthracnose/IMG_20211011_152955 (Custom).jpg,Anthracnose,Anthracnose,0.9687,1
+Anthracnose/IMG_20211011_153027 (Custom).jpg,Anthracnose,Anthracnose,0.9664,1
+Anthracnose/IMG_20211011_153105 (Custom).jpg,Anthracnose,Anthracnose,0.9905,1
+Anthracnose/IMG_20211011_153120 (Custom).jpg,Anthracnose,Anthracnose,0.9800,1
+Anthracnose/IMG_20211011_153243 (Custom).jpg,Anthracnose,Anthracnose,0.9641,1
+Anthracnose/IMG_20211011_153316 (Custom).jpg,Anthracnose,Anthracnose,0.8290,1
+Anthracnose/IMG_20211011_153322 (Custom).jpg,Anthracnose,Anthracnose,0.9697,1
+Anthracnose/IMG_20211011_153324 (Custom).jpg,Anthracnose,Anthracnose,0.9845,1
+Anthracnose/IMG_20211011_153447 (Custom).jpg,Anthracnose,Anthracnose,0.9861,1
+Anthracnose/IMG_20211011_153551 (Custom).jpg,Anthracnose,Anthracnose,0.9142,1
+Anthracnose/IMG_20211011_153606 (Custom).jpg,Anthracnose,Anthracnose,0.9603,1
+Anthracnose/IMG_20211011_160523 (Custom).jpg,Anthracnose,Anthracnose,0.9552,1
+Anthracnose/IMG_20211011_161329 (Custom).jpg,Anthracnose,Anthracnose,0.9632,1
+Anthracnose/IMG_20211011_161655 (Custom).jpg,Anthracnose,Anthracnose,0.9556,1
+Anthracnose/IMG_20211011_162029 (Custom).jpg,Anthracnose,Anthracnose,0.9015,1
+Anthracnose/IMG_20211011_162031 (Custom).jpg,Anthracnose,Anthracnose,0.8904,1
+Anthracnose/IMG_20211011_162036 (Custom).jpg,Anthracnose,Anthracnose,0.9043,1
+Anthracnose/IMG_20211011_162046 (Custom).jpg,Anthracnose,Anthracnose,0.9000,1
+Anthracnose/IMG_20211011_162509 (Custom).jpg,Anthracnose,Anthracnose,0.9812,1
+Anthracnose/IMG_20211011_162620 (Custom).jpg,Anthracnose,Anthracnose,0.9800,1
+Anthracnose/IMG_20211011_162745 (Custom).jpg,Anthracnose,Anthracnose,0.9686,1
+Anthracnose/IMG_20211011_162809 (Custom).jpg,Anthracnose,Anthracnose,0.9659,1
+Anthracnose/IMG_20211011_164036 (Custom).jpg,Anthracnose,Anthracnose,0.9775,1
+Anthracnose/IMG_20211011_164049 (Custom).jpg,Anthracnose,Anthracnose,0.9685,1
+Anthracnose/IMG_20211011_164055 (Custom).jpg,Anthracnose,Anthracnose,0.9582,1
+Anthracnose/IMG_20211011_164132 (Custom).jpg,Anthracnose,Anthracnose,0.9779,1
+Anthracnose/IMG_20211011_164334 (Custom).jpg,Anthracnose,Anthracnose,0.9528,1
+Anthracnose/IMG_20211011_164341 (Custom).jpg,Anthracnose,Anthracnose,0.9810,1
+Anthracnose/IMG_20211011_164408 (Custom).jpg,Anthracnose,Anthracnose,0.9819,1
+Anthracnose/IMG_20211011_164422 (Custom).jpg,Anthracnose,Anthracnose,0.9460,1
+Anthracnose/IMG_20211011_164644 (Custom).jpg,Anthracnose,Anthracnose,0.7995,1
+Anthracnose/IMG_20211011_164659 (Custom).jpg,Anthracnose,Anthracnose,0.9884,1
+Anthracnose/IMG_20211011_164702 (Custom).jpg,Anthracnose,Anthracnose,0.9891,1
+Anthracnose/IMG_20211011_164706 (Custom).jpg,Anthracnose,Anthracnose,0.9942,1
+Anthracnose/IMG_20211011_164708 (Custom).jpg,Anthracnose,Anthracnose,0.9838,1
+Anthracnose/IMG_20211011_164850 (Custom).jpg,Anthracnose,Anthracnose,0.9197,1
+Anthracnose/IMG_20211011_164858 (Custom).jpg,Anthracnose,Anthracnose,0.9620,1
+Anthracnose/IMG_20211011_170212 (Custom).jpg,Anthracnose,Anthracnose,0.9719,1
+Anthracnose/IMG_20211011_170400 (Custom).jpg,Anthracnose,Anthracnose,0.9946,1
+Bacterial Canker/IMG_20211106_120815 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9358,1
+Bacterial Canker/IMG_20211106_120951 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9590,1
+Bacterial Canker/IMG_20211106_121224 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9674,1
+Bacterial Canker/IMG_20211106_121356 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9660,1
+Bacterial Canker/IMG_20211106_121401 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9631,1
+Bacterial Canker/IMG_20211106_134340 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9540,1
+Bacterial Canker/IMG_20211106_134352 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9386,1
+Bacterial Canker/IMG_20211106_134656 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9881,1
+Bacterial Canker/IMG_20211106_134704 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9838,1
+Bacterial Canker/IMG_20211106_134801 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9878,1
+Bacterial Canker/IMG_20211106_134927 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9871,1
+Bacterial Canker/IMG_20211106_135036 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9633,1
+Bacterial Canker/IMG_20211106_135053 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9724,1
+Bacterial Canker/IMG_20211106_135142 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9782,1
+Bacterial Canker/IMG_20211106_135144 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9782,1
+Bacterial Canker/IMG_20211106_135157 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9838,1
+Bacterial Canker/IMG_20211106_135207 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9831,1
+Bacterial Canker/IMG_20211106_135221 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9735,1
+Bacterial Canker/IMG_20211106_135248 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9037,1
+Bacterial Canker/IMG_20211106_135302 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9837,1
+Bacterial Canker/IMG_20211106_135325 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9736,1
+Bacterial Canker/IMG_20211106_135334 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9544,1
+Bacterial Canker/IMG_20211106_135400 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9618,1
+Bacterial Canker/IMG_20211106_135408 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9797,1
+Bacterial Canker/IMG_20211106_135454 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9618,1
+Bacterial Canker/IMG_20211106_135508 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9756,1
+Bacterial Canker/IMG_20211106_135515 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9772,1
+Bacterial Canker/IMG_20211106_135640 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9567,1
+Bacterial Canker/IMG_20211106_135644 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9698,1
+Bacterial Canker/IMG_20211106_135800 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9531,1
+Bacterial Canker/IMG_20211106_135834 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9880,1
+Bacterial Canker/IMG_20211106_135925 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9808,1
+Bacterial Canker/IMG_20211106_135955 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9679,1
+Bacterial Canker/IMG_20211106_140004 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9520,1
+Bacterial Canker/IMG_20211106_140346 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9756,1
+Bacterial Canker/IMG_20211106_140542 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9737,1
+Bacterial Canker/IMG_20211106_140547 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9527,1
+Bacterial Canker/IMG_20211106_140553 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9606,1
+Bacterial Canker/IMG_20211106_140554 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9766,1
+Bacterial Canker/IMG_20211106_140622 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9675,1
+Bacterial Canker/IMG_20211106_140941 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9733,1
+Bacterial Canker/IMG_20211106_141148 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9825,1
+Bacterial Canker/IMG_20211106_141239 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9305,1
+Bacterial Canker/IMG_20211106_141308 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9502,1
+Bacterial Canker/IMG_20211106_141521 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9108,1
+Bacterial Canker/IMG_20211106_141626 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9788,1
+Bacterial Canker/IMG_20211106_141707 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9800,1
+Bacterial Canker/IMG_20211106_141848 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9617,1
+Bacterial Canker/IMG_20211106_141929 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9833,1
+Bacterial Canker/IMG_20211106_142108 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9450,1
+Bacterial Canker/IMG_20211106_142613 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9475,1
+Bacterial Canker/IMG_20211106_142615 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9827,1
+Bacterial Canker/IMG_20211106_142630 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9686,1
+Bacterial Canker/IMG_20211106_142633 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9669,1
+Bacterial Canker/IMG_20211106_142659 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9734,1
+Bacterial Canker/IMG_20211106_142714 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9264,1
+Bacterial Canker/IMG_20211106_142747 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9751,1
+Bacterial Canker/IMG_20211106_142809 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9910,1
+Bacterial Canker/IMG_20211106_142811 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9657,1
+Bacterial Canker/IMG_20211106_142850 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9737,1
+Bacterial Canker/IMG_20211106_142856 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9612,1
+Bacterial Canker/IMG_20211106_142907 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9855,1
+Bacterial Canker/IMG_20211106_142941 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9817,1
+Bacterial Canker/IMG_20211106_142952 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9915,1
+Bacterial Canker/IMG_20211106_143027 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9794,1
+Bacterial Canker/IMG_20211106_143056 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9674,1
+Bacterial Canker/IMG_20211106_143103 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.8951,1
+Bacterial Canker/IMG_20211106_143106 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9622,1
+Bacterial Canker/IMG_20211106_143134 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9866,1
+Bacterial Canker/IMG_20211106_143139 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9809,1
+Bacterial Canker/IMG_20211106_143143 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9749,1
+Bacterial Canker/IMG_20211106_143145 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9906,1
+Bacterial Canker/IMG_20211106_143240 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9785,1
+Bacterial Canker/IMG_20211106_143310 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9733,1
+Bacterial Canker/IMG_20211106_143401 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9785,1
+Cutting Weevil/20211011_160612 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9048,1
+Cutting Weevil/20211011_160831 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9821,1
+Cutting Weevil/20211011_160853 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9402,1
+Cutting Weevil/20211011_160903(0) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9398,1
+Cutting Weevil/20211011_160904 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9308,1
+Cutting Weevil/20211011_160915 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9628,1
+Cutting Weevil/20211011_160942 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9464,1
+Cutting Weevil/20211011_161140 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9426,1
+Cutting Weevil/20211011_161145(0) (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9673,1
+Cutting Weevil/20211011_161147 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9668,1
+Cutting Weevil/20211011_161205 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9438,1
+Cutting Weevil/20211011_161210(0) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9534,1
+Cutting Weevil/20211011_161242 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9569,1
+Cutting Weevil/20211011_161243(0) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9389,1
+Cutting Weevil/20211011_161244 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9396,1
+Cutting Weevil/20211011_161245(0) (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9667,1
+Cutting Weevil/20211011_161245(0) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9659,1
+Cutting Weevil/20211011_161410 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9593,1
+Cutting Weevil/20211011_161412 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9588,1
+Cutting Weevil/20211011_161418 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9470,1
+Cutting Weevil/20211011_161500 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.8957,1
+Cutting Weevil/20211011_161559 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9357,1
+Cutting Weevil/20211011_161609 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9546,1
+Cutting Weevil/20211011_161614 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9408,1
+Cutting Weevil/20211011_161616 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9571,1
+Cutting Weevil/20211011_161623 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9831,1
+Cutting Weevil/20211011_161625 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9373,1
+Cutting Weevil/20211011_161642 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9506,1
+Cutting Weevil/20211011_161642 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9509,1
+Cutting Weevil/20211011_161657 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9553,1
+Cutting Weevil/20211011_161657(0) (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9225,1
+Cutting Weevil/20211011_161735 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9616,1
+Cutting Weevil/20211011_161833 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9487,1
+Cutting Weevil/20211011_161859 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9577,1
+Cutting Weevil/20211011_161913(0) (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9761,1
+Cutting Weevil/20211011_161916 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9814,1
+Cutting Weevil/20211011_161931 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9591,1
+Cutting Weevil/20211011_161934 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9597,1
+Cutting Weevil/20211011_161956 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9588,1
+Cutting Weevil/20211011_161957 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9186,1
+Cutting Weevil/20211011_162016 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9560,1
+Cutting Weevil/20211011_162021 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9317,1
+Cutting Weevil/20211011_162026(0) (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9703,1
+Cutting Weevil/20211011_162049 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9413,1
+Cutting Weevil/20211011_162101 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9486,1
+Cutting Weevil/20211011_162110 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9417,1
+Cutting Weevil/20211011_162115 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9533,1
+Cutting Weevil/20211011_162125(0) (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9526,1
+Cutting Weevil/20211011_162131(0) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.8434,1
+Cutting Weevil/20211011_162132 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9704,1
+Cutting Weevil/20211011_162155 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.8713,1
+Cutting Weevil/20211011_162221 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9703,1
+Cutting Weevil/20211011_162355 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9668,1
+Cutting Weevil/20211011_162404 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9563,1
+Cutting Weevil/20211011_162413 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9500,1
+Cutting Weevil/20211011_162425 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9635,1
+Cutting Weevil/20211011_162432 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9612,1
+Cutting Weevil/20211011_162433(0) (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9563,1
+Cutting Weevil/20211011_162434(0) (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9725,1
+Cutting Weevil/20211011_162434(0) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9741,1
+Cutting Weevil/20211011_162437 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9685,1
+Cutting Weevil/20211011_162503(0) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9478,1
+Cutting Weevil/20211011_162516 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9599,1
+Cutting Weevil/20211011_162519 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9628,1
+Cutting Weevil/20211011_162521 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9501,1
+Cutting Weevil/20211011_162524 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9783,1
+Cutting Weevil/20211011_162527 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9646,1
+Cutting Weevil/20211011_162528 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9680,1
+Cutting Weevil/20211011_162625(0) (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9561,1
+Cutting Weevil/20211011_170108 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9629,1
+Cutting Weevil/20211011_170138 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9447,1
+Cutting Weevil/20211011_170139 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9484,1
+Cutting Weevil/20211011_170153 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9543,1
+Cutting Weevil/20211011_170533 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9480,1
+Cutting Weevil/IMG_20211011_140211 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9246,1
+Die Back/20211129_160428 (Custom).jpg,Die Back,Die Back,0.9660,1
+Die Back/20211129_160510 (Custom).jpg,Die Back,Die Back,0.9816,1
+Die Back/20211129_160516 (Custom).jpg,Die Back,Die Back,0.9764,1
+Die Back/20211129_160532 (Custom).jpg,Die Back,Die Back,0.8901,1
+Die Back/20211129_160624 (Custom).jpg,Die Back,Die Back,0.9557,1
+Die Back/20211129_160724 (Custom).jpg,Die Back,Die Back,0.9589,1
+Die Back/20211129_160727 (Custom).jpg,Die Back,Die Back,0.9687,1
+Die Back/20211129_160801 (Custom).jpg,Die Back,Die Back,0.9413,1
+Die Back/20211129_160923 (Custom).jpg,Die Back,Die Back,0.9694,1
+Die Back/20211129_161520 (Custom).jpg,Die Back,Die Back,0.9577,1
+Die Back/20211129_161524 (Custom).jpg,Die Back,Die Back,0.9816,1
+Die Back/20211129_161533 (Custom).jpg,Die Back,Die Back,0.9523,1
+Die Back/20211129_161539 (Custom).jpg,Die Back,Die Back,0.9619,1
+Die Back/20211129_161600 (Custom)(1).jpg,Die Back,Die Back,0.9635,1
+Die Back/20211129_161620 (Custom)(1).jpg,Die Back,Die Back,0.9732,1
+Die Back/20211129_161637 (Custom).jpg,Die Back,Die Back,0.9710,1
+Die Back/20211129_161720 (Custom).jpg,Die Back,Die Back,0.9563,1
+Die Back/20211129_161747 (Custom).jpg,Die Back,Die Back,0.9467,1
+Die Back/20211129_161751 (Custom).jpg,Die Back,Die Back,0.8392,1
+Die Back/20211129_161817 (Custom).jpg,Die Back,Die Back,0.9560,1
+Die Back/20211129_162034 (Custom).jpg,Die Back,Die Back,0.9194,1
+Die Back/20211129_162102 (Custom).jpg,Die Back,Die Back,0.9780,1
+Die Back/20211129_162241 (Custom).jpg,Die Back,Die Back,0.9622,1
+Die Back/20211129_162302 (Custom).jpg,Die Back,Die Back,0.9707,1
+Die Back/20211129_162341 (Custom).jpg,Die Back,Die Back,0.9614,1
+Die Back/20211129_162441 (Custom).jpg,Die Back,Die Back,0.9449,1
+Die Back/20211129_162607 (Custom).jpg,Die Back,Die Back,0.9633,1
+Die Back/20211129_162736 (Custom).jpg,Die Back,Die Back,0.9705,1
+Die Back/20211129_162758 (Custom).jpg,Die Back,Die Back,0.9481,1
+Die Back/20211129_162835 (Custom).jpg,Die Back,Die Back,0.9845,1
+Die Back/20211129_162838 (Custom).jpg,Die Back,Die Back,0.9776,1
+Die Back/20211129_162952 (Custom).jpg,Die Back,Die Back,0.9279,1
+Die Back/20211129_163006 (Custom).jpg,Die Back,Die Back,0.8977,1
+Die Back/20211129_163718 (Custom).jpg,Die Back,Die Back,0.9795,1
+Die Back/20211129_163744 (Custom).jpg,Die Back,Die Back,0.9597,1
+Die Back/20211129_163751 (Custom).jpg,Die Back,Die Back,0.9393,1
+Die Back/20211129_163852 (Custom).jpg,Die Back,Die Back,0.9744,1
+Die Back/20211129_163930 (Custom).jpg,Die Back,Die Back,0.9840,1
+Die Back/20211129_164020 (Custom).jpg,Die Back,Die Back,0.9640,1
+Die Back/20211129_164023 (Custom).jpg,Die Back,Die Back,0.9493,1
+Die Back/20211129_164026 (Custom).jpg,Die Back,Die Back,0.9685,1
+Die Back/20211129_164034 (Custom).jpg,Die Back,Die Back,0.9495,1
+Die Back/20211129_164054 (Custom).jpg,Die Back,Die Back,0.9590,1
+Die Back/20211129_164111 (Custom).jpg,Die Back,Die Back,0.9489,1
+Die Back/20211129_164113 (Custom).jpg,Die Back,Die Back,0.9589,1
+Die Back/20211129_164117 (Custom).jpg,Die Back,Die Back,0.9712,1
+Die Back/20211129_164123 (Custom).jpg,Die Back,Die Back,0.9498,1
+Die Back/20211129_164131 (Custom).jpg,Die Back,Die Back,0.9836,1
+Die Back/20211129_164137 (Custom).jpg,Die Back,Die Back,0.9465,1
+Die Back/20211129_164258 (Custom).jpg,Die Back,Die Back,0.8703,1
+Die Back/20211129_164300 (Custom).jpg,Die Back,Die Back,0.9386,1
+Die Back/20211129_164303 (Custom).jpg,Die Back,Die Back,0.9194,1
+Die Back/20211129_164359 (Custom).jpg,Die Back,Die Back,0.9737,1
+Die Back/20211129_164422 (Custom).jpg,Die Back,Die Back,0.9734,1
+Die Back/20211129_164519 (Custom).jpg,Die Back,Die Back,0.9589,1
+Die Back/IMG_20211027_182159 (Custom).jpg,Die Back,Die Back,0.9670,1
+Die Back/IMG_20211027_182209 (Custom).jpg,Die Back,Die Back,0.9196,1
+Die Back/IMG_20211027_182214 (Custom).jpg,Die Back,Die Back,0.9278,1
+Die Back/IMG_20211027_183316 (Custom).jpg,Die Back,Die Back,0.9758,1
+Die Back/IMG_20211027_185920 (Custom).jpg,Die Back,Die Back,0.9872,1
+Die Back/IMG_20211027_185924 (Custom).jpg,Die Back,Die Back,0.9738,1
+Die Back/IMG_20211027_190345 (Custom).jpg,Die Back,Die Back,0.9920,1
+Die Back/IMG_20211027_193515 (Custom).jpg,Die Back,Die Back,0.9769,1
+Die Back/IMG_20211027_193732 (Custom).jpg,Die Back,Die Back,0.9819,1
+Die Back/IMG_20211027_230010 (Custom).jpg,Die Back,Die Back,0.9539,1
+Die Back/IMG_20211028_002119 (Custom).jpg,Die Back,Die Back,0.9660,1
+Die Back/IMG_20211028_002138 (Custom).jpg,Die Back,Die Back,0.9813,1
+Die Back/IMG_20211028_002316 (Custom).jpg,Die Back,Die Back,0.9418,1
+Die Back/IMG_20211028_002641 (Custom).jpg,Die Back,Die Back,0.9839,1
+Die Back/IMG_20211028_002804 (Custom).jpg,Die Back,Die Back,0.9790,1
+Die Back/IMG_20211028_002845 (Custom).jpg,Die Back,Die Back,0.8339,1
+Die Back/IMG_20211028_002906 (Custom).jpg,Die Back,Die Back,0.9776,1
+Die Back/IMG_20211028_003123 (Custom).jpg,Die Back,Die Back,0.9588,1
+Die Back/IMG_20211028_003836 (Custom).jpg,Die Back,Die Back,0.9874,1
+Gall Midge/IMG_20211106_161113 (Custom).jpg,Gall Midge,Gall Midge,0.8487,1
+Gall Midge/IMG_20211106_161116 (Custom).jpg,Gall Midge,Gall Midge,0.9470,1
+Gall Midge/IMG_20211106_161118 (Custom).jpg,Gall Midge,Gall Midge,0.9909,1
+Gall Midge/IMG_20211106_161121 (Custom).jpg,Gall Midge,Gall Midge,0.9785,1
+Gall Midge/IMG_20211106_161212 (Custom).jpg,Gall Midge,Gall Midge,0.9683,1
+Gall Midge/IMG_20211106_161400 (Custom).jpg,Gall Midge,Gall Midge,0.9782,1
+Gall Midge/IMG_20211106_161455 (Custom).jpg,Gall Midge,Gall Midge,0.6470,1
+Gall Midge/IMG_20211106_161458 (Custom).jpg,Gall Midge,Gall Midge,0.7587,1
+Gall Midge/IMG_20211106_161604 (Custom).jpg,Gall Midge,Gall Midge,0.7519,1
+Gall Midge/IMG_20211106_161631 (Custom).jpg,Gall Midge,Gall Midge,0.9422,1
+Gall Midge/IMG_20211106_161634 (Custom).jpg,Gall Midge,Gall Midge,0.9613,1
+Gall Midge/IMG_20211106_162030 (Custom).jpg,Gall Midge,Gall Midge,0.9237,1
+Gall Midge/IMG_20211106_162239 (Custom).jpg,Gall Midge,Gall Midge,0.9704,1
+Gall Midge/IMG_20211106_162245 (Custom).jpg,Gall Midge,Gall Midge,0.9638,1
+Gall Midge/IMG_20211106_162357 (Custom).jpg,Gall Midge,Gall Midge,0.9694,1
+Gall Midge/IMG_20211106_162512 (Custom).jpg,Gall Midge,Gall Midge,0.9527,1
+Gall Midge/IMG_20211106_162516 (Custom).jpg,Gall Midge,Gall Midge,0.7082,1
+Gall Midge/IMG_20211106_162617 (Custom).jpg,Gall Midge,Gall Midge,0.6594,1
+Gall Midge/IMG_20211106_162618 (Custom).jpg,Gall Midge,Gall Midge,0.8489,1
+Gall Midge/IMG_20211106_162622 (Custom).jpg,Gall Midge,Gall Midge,0.9370,1
+Gall Midge/IMG_20211106_162625 (Custom).jpg,Gall Midge,Gall Midge,0.9629,1
+Gall Midge/IMG_20211106_162647 (Custom).jpg,Gall Midge,Gall Midge,0.9776,1
+Gall Midge/IMG_20211106_162737 (Custom).jpg,Gall Midge,Gall Midge,0.9853,1
+Gall Midge/IMG_20211106_162837 (Custom).jpg,Gall Midge,Gall Midge,0.9814,1
+Gall Midge/IMG_20211106_162838 (Custom).jpg,Gall Midge,Gall Midge,0.9521,1
+Gall Midge/IMG_20211106_162840 (Custom).jpg,Gall Midge,Gall Midge,0.9534,1
+Gall Midge/IMG_20211106_163002 (Custom).jpg,Gall Midge,Gall Midge,0.9750,1
+Gall Midge/IMG_20211106_163005 (Custom).jpg,Gall Midge,Gall Midge,0.9757,1
+Gall Midge/IMG_20211106_163020 (Custom).jpg,Gall Midge,Gall Midge,0.9763,1
+Gall Midge/IMG_20211106_163126 (Custom).jpg,Gall Midge,Gall Midge,0.9728,1
+Gall Midge/IMG_20211106_163132 (Custom).jpg,Gall Midge,Gall Midge,0.9853,1
+Gall Midge/IMG_20211106_163138 (Custom).jpg,Gall Midge,Gall Midge,0.9760,1
+Gall Midge/IMG_20211106_163140 (Custom).jpg,Gall Midge,Gall Midge,0.9691,1
+Gall Midge/IMG_20211106_163143 (Custom).jpg,Gall Midge,Gall Midge,0.9703,1
+Gall Midge/IMG_20211106_163250 (Custom).jpg,Gall Midge,Gall Midge,0.6576,1
+Gall Midge/IMG_20211106_163252 (Custom).jpg,Gall Midge,Gall Midge,0.9195,1
+Gall Midge/IMG_20211106_163620 (Custom).jpg,Gall Midge,Gall Midge,0.9043,1
+Gall Midge/IMG_20211106_163630 (Custom).jpg,Gall Midge,Gall Midge,0.8635,1
+Gall Midge/IMG_20211106_163729 (Custom).jpg,Gall Midge,Gall Midge,0.9488,1
+Gall Midge/IMG_20211106_163806 (Custom).jpg,Gall Midge,Gall Midge,0.9395,1
+Gall Midge/IMG_20211106_163815 (Custom).jpg,Gall Midge,Gall Midge,0.9081,1
+Gall Midge/IMG_20211106_163828 (Custom).jpg,Gall Midge,Gall Midge,0.9812,1
+Gall Midge/IMG_20211106_163831 (Custom).jpg,Gall Midge,Gall Midge,0.8806,1
+Gall Midge/IMG_20211106_163837 (Custom).jpg,Gall Midge,Gall Midge,0.9052,1
+Gall Midge/IMG_20211106_163840 (Custom).jpg,Gall Midge,Gall Midge,0.8220,1
+Gall Midge/IMG_20211106_163849 (Custom).jpg,Gall Midge,Gall Midge,0.9726,1
+Gall Midge/IMG_20211106_164010 (Custom).jpg,Gall Midge,Gall Midge,0.9567,1
+Gall Midge/IMG_20211106_164122 (Custom).jpg,Gall Midge,Gall Midge,0.9849,1
+Gall Midge/IMG_20211106_164139 (Custom).jpg,Gall Midge,Gall Midge,0.9794,1
+Gall Midge/IMG_20211106_164142 (Custom).jpg,Gall Midge,Gall Midge,0.9816,1
+Gall Midge/IMG_20211106_164200 (Custom).jpg,Gall Midge,Gall Midge,0.9864,1
+Gall Midge/IMG_20211106_164218 (Custom).jpg,Gall Midge,Gall Midge,0.9611,1
+Gall Midge/IMG_20211106_164323 (Custom).jpg,Gall Midge,Gall Midge,0.9161,1
+Gall Midge/IMG_20211106_164406 (Custom).jpg,Gall Midge,Gall Midge,0.9740,1
+Gall Midge/IMG_20211106_164443 (Custom).jpg,Gall Midge,Gall Midge,0.9827,1
+Gall Midge/IMG_20211106_164449 (Custom).jpg,Gall Midge,Gall Midge,0.9513,1
+Gall Midge/IMG_20211106_164538 (Custom).jpg,Gall Midge,Gall Midge,0.9809,1
+Gall Midge/IMG_20211106_165446 (Custom).jpg,Gall Midge,Gall Midge,0.9858,1
+Gall Midge/IMG_20211106_165644 (Custom).jpg,Gall Midge,Gall Midge,0.9647,1
+Gall Midge/IMG_20211106_165826 (Custom).jpg,Gall Midge,Gall Midge,0.9814,1
+Gall Midge/IMG_20211106_165837 (Custom).jpg,Gall Midge,Gall Midge,0.9212,1
+Gall Midge/IMG_20211106_165846 (Custom).jpg,Gall Midge,Gall Midge,0.9680,1
+Gall Midge/IMG_20211106_165854 (Custom).jpg,Gall Midge,Gall Midge,0.9806,1
+Gall Midge/IMG_20211106_170006 (Custom).jpg,Gall Midge,Gall Midge,0.9568,1
+Gall Midge/IMG_20211106_170036 (Custom).jpg,Gall Midge,Gall Midge,0.7982,1
+Gall Midge/IMG_20211106_170050 (Custom).jpg,Gall Midge,Gall Midge,0.8590,1
+Gall Midge/IMG_20211106_170135 (Custom).jpg,Gall Midge,Gall Midge,0.9729,1
+Gall Midge/IMG_20211106_170146 (Custom).jpg,Gall Midge,Gall Midge,0.9631,1
+Gall Midge/IMG_20211106_170202 (Custom).jpg,Gall Midge,Gall Midge,0.8074,1
+Gall Midge/IMG_20211106_170203 (Custom).jpg,Gall Midge,Gall Midge,0.8434,1
+Gall Midge/IMG_20211106_170211 (Custom).jpg,Gall Midge,Gall Midge,0.9563,1
+Gall Midge/IMG_20211106_170216 (Custom).jpg,Gall Midge,Gall Midge,0.9432,1
+Gall Midge/IMG_20211106_170241 (Custom).jpg,Gall Midge,Gall Midge,0.9413,1
+Gall Midge/IMG_20211106_170304 (Custom).jpg,Gall Midge,Gall Midge,0.9912,1
+Gall Midge/IMG_20211106_170314 (Custom).jpg,Gall Midge,Gall Midge,0.9589,1
+Healthy/20211231_123253 (Custom).jpg,Healthy,Healthy,0.8681,1
+Healthy/20211231_123331 (Custom).jpg,Healthy,Healthy,0.9123,1
+Healthy/20211231_123338 (Custom).jpg,Healthy,Healthy,0.9525,1
+Healthy/20211231_123529 (Custom).jpg,Healthy,Healthy,0.9496,1
+Healthy/20211231_123639 (Custom).jpg,Healthy,Healthy,0.9621,1
+Healthy/20211231_123710 (Custom).jpg,Healthy,Healthy,0.9541,1
+Healthy/20211231_123721 (Custom).jpg,Healthy,Healthy,0.9763,1
+Healthy/20211231_124017 (Custom).jpg,Healthy,Healthy,0.9672,1
+Healthy/20211231_124136 (Custom).jpg,Healthy,Healthy,0.9455,1
+Healthy/20211231_124228 (Custom).jpg,Healthy,Healthy,0.7259,1
+Healthy/20211231_124247 (Custom).jpg,Healthy,Healthy,0.9698,1
+Healthy/20211231_124401 (Custom).jpg,Healthy,Healthy,0.9762,1
+Healthy/20211231_124546 (Custom).jpg,Healthy,Healthy,0.9587,1
+Healthy/20211231_124624 (Custom).jpg,Healthy,Healthy,0.9740,1
+Healthy/20211231_124922 (Custom).jpg,Healthy,Healthy,0.9137,1
+Healthy/20211231_125003 (Custom).jpg,Healthy,Healthy,0.9597,1
+Healthy/20211231_125011 (Custom).jpg,Healthy,Healthy,0.9680,1
+Healthy/20211231_125108 (Custom).jpg,Healthy,Healthy,0.8986,1
+Healthy/20211231_125312 (Custom).jpg,Healthy,Healthy,0.9654,1
+Healthy/20211231_125522 (Custom).jpg,Healthy,Healthy,0.9502,1
+Healthy/20211231_125945 (Custom).jpg,Healthy,Healthy,0.9749,1
+Healthy/20211231_130051 (Custom).jpg,Healthy,Healthy,0.8724,1
+Healthy/20211231_130100 (Custom).jpg,Healthy,Healthy,0.9819,1
+Healthy/20211231_130132 (Custom).jpg,Healthy,Healthy,0.9458,1
+Healthy/20211231_130152 (Custom).jpg,Healthy,Healthy,0.9494,1
+Healthy/20211231_130337 (Custom).jpg,Healthy,Healthy,0.9480,1
+Healthy/20211231_154732 (Custom).jpg,Healthy,Healthy,0.9704,1
+Healthy/20211231_154928 (Custom).jpg,Healthy,Healthy,0.9488,1
+Healthy/20211231_154948 (Custom).jpg,Healthy,Healthy,0.9506,1
+Healthy/20211231_155045 (Custom).jpg,Healthy,Healthy,0.9794,1
+Healthy/20211231_155058 (Custom).jpg,Healthy,Healthy,0.9675,1
+Healthy/20211231_155218 (Custom).jpg,Healthy,Healthy,0.9750,1
+Healthy/20211231_155326 (Custom).jpg,Healthy,Healthy,0.9646,1
+Healthy/20211231_155427 (Custom).jpg,Healthy,Healthy,0.9646,1
+Healthy/20211231_155437 (Custom).jpg,Healthy,Healthy,0.9694,1
+Healthy/20211231_155455 (Custom).jpg,Healthy,Healthy,0.9332,1
+Healthy/20211231_155509 (Custom).jpg,Healthy,Healthy,0.9770,1
+Healthy/20211231_155606 (Custom).jpg,Healthy,Healthy,0.9812,1
+Healthy/20211231_155615 (Custom).jpg,Healthy,Healthy,0.9766,1
+Healthy/20211231_155737 (Custom).jpg,Healthy,Healthy,0.9663,1
+Healthy/20211231_155753 (Custom).jpg,Healthy,Healthy,0.9758,1
+Healthy/20211231_160000 (Custom).jpg,Healthy,Healthy,0.9235,1
+Healthy/20211231_160030 (Custom).jpg,Healthy,Healthy,0.9498,1
+Healthy/20211231_160343 (Custom).jpg,Healthy,Healthy,0.9791,1
+Healthy/20211231_160359 (Custom).jpg,Healthy,Healthy,0.9483,1
+Healthy/20211231_160434 (Custom).jpg,Healthy,Healthy,0.9761,1
+Healthy/20211231_160444 (Custom).jpg,Healthy,Healthy,0.9332,1
+Healthy/20211231_160520 (Custom).jpg,Healthy,Healthy,0.9661,1
+Healthy/20211231_160557 (Custom).jpg,Healthy,Healthy,0.9580,1
+Healthy/20211231_160601 (Custom).jpg,Healthy,Healthy,0.9756,1
+Healthy/20211231_160650 (Custom).jpg,Healthy,Healthy,0.9518,1
+Healthy/20211231_160705 (Custom).jpg,Healthy,Healthy,0.9636,1
+Healthy/20211231_160729 (Custom).jpg,Healthy,Healthy,0.9673,1
+Healthy/20211231_160758 (Custom).jpg,Healthy,Healthy,0.9787,1
+Healthy/20211231_160823 (Custom).jpg,Healthy,Healthy,0.9783,1
+Healthy/20211231_160913 (Custom).jpg,Healthy,Healthy,0.9462,1
+Healthy/20211231_160949 (Custom).jpg,Healthy,Healthy,0.9749,1
+Healthy/20211231_160957 (Custom).jpg,Healthy,Healthy,0.9656,1
+Healthy/20211231_161137 (Custom).jpg,Healthy,Healthy,0.9666,1
+Healthy/20211231_161244 (Custom).jpg,Healthy,Healthy,0.9754,1
+Healthy/20211231_161403 (Custom).jpg,Healthy,Healthy,0.9072,1
+Healthy/20211231_161436 (Custom).jpg,Healthy,Healthy,0.9608,1
+Healthy/20211231_161454 (Custom).jpg,Healthy,Healthy,0.9521,1
+Healthy/20211231_161523 (Custom).jpg,Healthy,Healthy,0.9211,1
+Healthy/20211231_161648 (Custom).jpg,Healthy,Healthy,0.9234,1
+Healthy/20211231_161744 (Custom).jpg,Healthy,Healthy,0.9848,1
+Healthy/20211231_161913 (Custom).jpg,Healthy,Healthy,0.9708,1
+Healthy/20211231_161949 (Custom).jpg,Healthy,Healthy,0.9553,1
+Healthy/20211231_162040 (Custom).jpg,Healthy,Healthy,0.9863,1
+Healthy/20211231_162151 (Custom).jpg,Healthy,Healthy,0.9590,1
+Healthy/20211231_162154 (Custom).jpg,Healthy,Healthy,0.9198,1
+Healthy/20211231_162219 (Custom).jpg,Healthy,Healthy,0.9568,1
+Healthy/20211231_162243 (Custom).jpg,Healthy,Healthy,0.9649,1
+Healthy/20211231_162315 (Custom).jpg,Healthy,Healthy,0.9644,1
+Healthy/20211231_162334 (Custom).jpg,Healthy,Healthy,0.9296,1
+Powdery Mildew/20211109_121307 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9491,1
+Powdery Mildew/20211109_121314 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9769,1
+Powdery Mildew/20211109_121407 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.8000,1
+Powdery Mildew/20211109_121425 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9034,1
+Powdery Mildew/20211109_121458 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9815,1
+Powdery Mildew/20211109_121545 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.7563,1
+Powdery Mildew/20211109_121648 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.8128,1
+Powdery Mildew/20211109_121702 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9219,1
+Powdery Mildew/20211109_121723 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9664,1
+Powdery Mildew/20211109_121744 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9777,1
+Powdery Mildew/20211109_121751 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9854,1
+Powdery Mildew/20211109_121757 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9877,1
+Powdery Mildew/20211109_121758 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9708,1
+Powdery Mildew/20211109_121820 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9673,1
+Powdery Mildew/20211109_121839 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9468,1
+Powdery Mildew/20211109_121948 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9515,1
+Powdery Mildew/20211109_122000 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9727,1
+Powdery Mildew/20211109_122021 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9380,1
+Powdery Mildew/20211109_122148 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9522,1
+Powdery Mildew/20211109_122201 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9564,1
+Powdery Mildew/20211109_122241 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9566,1
+Powdery Mildew/20211109_122304 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9599,1
+Powdery Mildew/20211109_122343 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9717,1
+Powdery Mildew/IMG_20211107_115151 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.8361,1
+Powdery Mildew/IMG_20211107_115453 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9648,1
+Powdery Mildew/IMG_20211107_115456 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9863,1
+Powdery Mildew/IMG_20211107_115501 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9138,1
+Powdery Mildew/IMG_20211107_115658 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.6317,1
+Powdery Mildew/IMG_20211107_120151 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9482,1
+Powdery Mildew/IMG_20211107_120339 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9184,1
+Powdery Mildew/IMG_20211107_120354 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.8918,1
+Powdery Mildew/IMG_20211107_121310 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9849,1
+Powdery Mildew/IMG_20211107_121336 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9724,1
+Powdery Mildew/IMG_20211107_122219 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9702,1
+Powdery Mildew/IMG_20211107_122238 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9692,1
+Powdery Mildew/IMG_20211107_122251 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9112,1
+Powdery Mildew/IMG_20211107_122358 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9681,1
+Powdery Mildew/IMG_20211107_122523 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.7209,1
+Powdery Mildew/IMG_20211107_123130 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9795,1
+Powdery Mildew/IMG_20211107_123139 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9865,1
+Powdery Mildew/IMG_20211107_123502 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9663,1
+Powdery Mildew/IMG_20211107_123623 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9673,1
+Powdery Mildew/IMG_20211107_123629 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9347,1
+Powdery Mildew/IMG_20211107_123704 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9332,1
+Powdery Mildew/IMG_20211107_123816 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9711,1
+Powdery Mildew/IMG_20211107_123913 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9696,1
+Powdery Mildew/IMG_20211107_123926 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9629,1
+Powdery Mildew/IMG_20211107_124006 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9722,1
+Powdery Mildew/IMG_20211107_124041 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9881,1
+Powdery Mildew/IMG_20211107_124058 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9776,1
+Powdery Mildew/IMG_20211107_124431 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9284,1
+Powdery Mildew/IMG_20211107_124623 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9662,1
+Powdery Mildew/IMG_20211107_124645 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9622,1
+Powdery Mildew/IMG_20211107_124700 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9658,1
+Powdery Mildew/IMG_20211107_124906 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9689,1
+Powdery Mildew/IMG_20211107_124927 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9160,1
+Powdery Mildew/IMG_20211107_124933 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9115,1
+Powdery Mildew/IMG_20211107_125005 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9489,1
+Powdery Mildew/IMG_20211107_125050 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9800,1
+Powdery Mildew/IMG_20211107_125059 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9401,1
+Powdery Mildew/IMG_20211107_125107 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.8866,1
+Powdery Mildew/IMG_20211107_125147 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9698,1
+Powdery Mildew/IMG_20211107_125213 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9760,1
+Powdery Mildew/IMG_20211107_125339 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9623,1
+Powdery Mildew/IMG_20211107_125438 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9785,1
+Powdery Mildew/IMG_20211107_125457 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9408,1
+Powdery Mildew/IMG_20211107_125753 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9481,1
+Powdery Mildew/IMG_20211107_125842 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9696,1
+Powdery Mildew/IMG_20211107_125945 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9670,1
+Powdery Mildew/IMG_20211107_130000 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9752,1
+Powdery Mildew/IMG_20211107_130003 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9582,1
+Powdery Mildew/IMG_20211107_130023 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9665,1
+Powdery Mildew/IMG_20211107_130050 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9773,1
+Powdery Mildew/IMG_20211107_130218 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9693,1
+Powdery Mildew/IMG_20211107_143723 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9667,1
+Sooty Mould/IMG_20211108_120228 (Custom).jpg,Sooty Mould,Sooty Mould,0.9652,1
+Sooty Mould/IMG_20211108_120859 (Custom).jpg,Sooty Mould,Sooty Mould,0.9430,1
+Sooty Mould/IMG_20211108_120937 (Custom).jpg,Sooty Mould,Sooty Mould,0.9566,1
+Sooty Mould/IMG_20211108_120952 (Custom).jpg,Sooty Mould,Sooty Mould,0.9868,1
+Sooty Mould/IMG_20211108_121238 (Custom).jpg,Sooty Mould,Sooty Mould,0.9441,1
+Sooty Mould/IMG_20211108_121550 (Custom).jpg,Sooty Mould,Sooty Mould,0.9842,1
+Sooty Mould/IMG_20211108_121621 (Custom).jpg,Sooty Mould,Sooty Mould,0.9828,1
+Sooty Mould/IMG_20211108_121628 (Custom).jpg,Sooty Mould,Sooty Mould,0.9390,1
+Sooty Mould/IMG_20211108_121655 (Custom).jpg,Sooty Mould,Sooty Mould,0.9769,1
+Sooty Mould/IMG_20211108_121851 (Custom).jpg,Sooty Mould,Sooty Mould,0.9872,1
+Sooty Mould/IMG_20211108_121929 (Custom).jpg,Sooty Mould,Sooty Mould,0.9773,1
+Sooty Mould/IMG_20211108_121959 (Custom).jpg,Sooty Mould,Sooty Mould,0.9615,1
+Sooty Mould/IMG_20211108_122009 (Custom).jpg,Sooty Mould,Sooty Mould,0.9723,1
+Sooty Mould/IMG_20211108_122023 (Custom).jpg,Sooty Mould,Sooty Mould,0.9690,1
+Sooty Mould/IMG_20211108_122048 (Custom).jpg,Sooty Mould,Sooty Mould,0.9633,1
+Sooty Mould/IMG_20211108_122052 (Custom).jpg,Sooty Mould,Sooty Mould,0.9409,1
+Sooty Mould/IMG_20211108_122252 (Custom).jpg,Sooty Mould,Sooty Mould,0.9840,1
+Sooty Mould/IMG_20211108_122318 (Custom).jpg,Sooty Mould,Sooty Mould,0.9671,1
+Sooty Mould/IMG_20211108_122458 (Custom).jpg,Sooty Mould,Sooty Mould,0.9621,1
+Sooty Mould/IMG_20211108_122504 (Custom).jpg,Sooty Mould,Sooty Mould,0.9599,1
+Sooty Mould/IMG_20211108_122512 (Custom).jpg,Sooty Mould,Sooty Mould,0.9784,1
+Sooty Mould/IMG_20211108_122519 (Custom).jpg,Sooty Mould,Sooty Mould,0.9338,1
+Sooty Mould/IMG_20211108_122530 (Custom).jpg,Sooty Mould,Sooty Mould,0.9562,1
+Sooty Mould/IMG_20211108_122532 (Custom).jpg,Sooty Mould,Sooty Mould,0.9722,1
+Sooty Mould/IMG_20211108_122702 (Custom).jpg,Sooty Mould,Sooty Mould,0.9746,1
+Sooty Mould/IMG_20211108_122743 (Custom).jpg,Sooty Mould,Sooty Mould,0.9790,1
+Sooty Mould/IMG_20211108_122748 (Custom).jpg,Sooty Mould,Sooty Mould,0.9810,1
+Sooty Mould/IMG_20211108_122750 (Custom).jpg,Sooty Mould,Sooty Mould,0.9740,1
+Sooty Mould/IMG_20211108_122930 (Custom).jpg,Sooty Mould,Sooty Mould,0.9864,1
+Sooty Mould/IMG_20211108_122943 (Custom).jpg,Sooty Mould,Sooty Mould,0.9795,1
+Sooty Mould/IMG_20211108_123057 (Custom).jpg,Sooty Mould,Sooty Mould,0.9730,1
+Sooty Mould/IMG_20211108_123059 (Custom).jpg,Sooty Mould,Sooty Mould,0.9604,1
+Sooty Mould/IMG_20211108_123113 (Custom).jpg,Sooty Mould,Sooty Mould,0.9794,1
+Sooty Mould/IMG_20211108_123119 (Custom).jpg,Sooty Mould,Sooty Mould,0.9755,1
+Sooty Mould/IMG_20211108_123124 (Custom).jpg,Sooty Mould,Sooty Mould,0.9757,1
+Sooty Mould/IMG_20211108_123141 (Custom).jpg,Sooty Mould,Sooty Mould,0.9636,1
+Sooty Mould/IMG_20211108_123209 (Custom).jpg,Sooty Mould,Sooty Mould,0.9661,1
+Sooty Mould/IMG_20211108_123224 (Custom).jpg,Sooty Mould,Sooty Mould,0.9780,1
+Sooty Mould/IMG_20211108_123227 (Custom).jpg,Sooty Mould,Sooty Mould,0.9816,1
+Sooty Mould/IMG_20211108_123233 (Custom).jpg,Sooty Mould,Sooty Mould,0.9641,1
+Sooty Mould/IMG_20211108_123236 (Custom).jpg,Sooty Mould,Sooty Mould,0.9570,1
+Sooty Mould/IMG_20211108_123257 (Custom).jpg,Sooty Mould,Sooty Mould,0.9328,1
+Sooty Mould/IMG_20211108_123259 (Custom).jpg,Sooty Mould,Sooty Mould,0.9698,1
+Sooty Mould/IMG_20211108_123501 (Custom).jpg,Sooty Mould,Sooty Mould,0.9696,1
+Sooty Mould/IMG_20211108_123504 (Custom).jpg,Sooty Mould,Sooty Mould,0.9737,1
+Sooty Mould/IMG_20211108_123509 (Custom).jpg,Sooty Mould,Sooty Mould,0.9840,1
+Sooty Mould/IMG_20211108_123537 (Custom).jpg,Sooty Mould,Sooty Mould,0.9610,1
+Sooty Mould/IMG_20211108_123545 (Custom).jpg,Sooty Mould,Sooty Mould,0.9673,1
+Sooty Mould/IMG_20211108_123548 (Custom).jpg,Sooty Mould,Sooty Mould,0.9760,1
+Sooty Mould/IMG_20211211_154230 (Custom).jpg,Sooty Mould,Sooty Mould,0.9548,1
+Sooty Mould/IMG_20211211_154410 (Custom).jpg,Sooty Mould,Sooty Mould,0.9819,1
+Sooty Mould/IMG_20211211_154416 (Custom).jpg,Sooty Mould,Sooty Mould,0.9351,1
+Sooty Mould/IMG_20211211_154424 (Custom).jpg,Sooty Mould,Sooty Mould,0.9280,1
+Sooty Mould/IMG_20211211_154428 (Custom).jpg,Sooty Mould,Sooty Mould,0.9802,1
+Sooty Mould/IMG_20211211_154819 (Custom).jpg,Sooty Mould,Sooty Mould,0.9606,1
+Sooty Mould/IMG_20211211_154853_1 (Custom).jpg,Sooty Mould,Sooty Mould,0.9314,1
+Sooty Mould/IMG_20211211_154927 (Custom).jpg,Sooty Mould,Sooty Mould,0.9854,1
+Sooty Mould/IMG_20211211_155021 (Custom).jpg,Sooty Mould,Sooty Mould,0.9835,1
+Sooty Mould/IMG_20211211_155357 (Custom).jpg,Sooty Mould,Sooty Mould,0.9351,1
+Sooty Mould/IMG_20211211_155513 (Custom).jpg,Sooty Mould,Sooty Mould,0.9533,1
+Sooty Mould/IMG_20211211_155518 (Custom).jpg,Sooty Mould,Sooty Mould,0.9481,1
+Sooty Mould/IMG_20211212_142921 (Custom).jpg,Sooty Mould,Sooty Mould,0.9405,1
+Sooty Mould/IMG_20211212_143133 (Custom).jpg,Sooty Mould,Sooty Mould,0.9642,1
+Sooty Mould/IMG_20211212_143213 (Custom).jpg,Sooty Mould,Sooty Mould,0.5714,1
+Sooty Mould/IMG_20211212_143311 (Custom).jpg,Sooty Mould,Sooty Mould,0.8224,1
+Sooty Mould/IMG_20211212_144903 (Custom).jpg,Sooty Mould,Sooty Mould,0.8671,1
+Sooty Mould/IMG_20211212_145144 (Custom).jpg,Sooty Mould,Sooty Mould,0.7386,1
+Sooty Mould/IMG_20211212_145152 (Custom).jpg,Sooty Mould,Sooty Mould,0.9205,1
+Sooty Mould/IMG_20211212_145336 (Custom).jpg,Sooty Mould,Sooty Mould,0.8291,1
+Sooty Mould/IMG_20211212_145356 (Custom).jpg,Sooty Mould,Sooty Mould,0.7693,1
+Sooty Mould/IMG_20211212_150341 (Custom).jpg,Sooty Mould,Sooty Mould,0.8948,1
+Sooty Mould/IMG_20211212_150350 (Custom).jpg,Sooty Mould,Sooty Mould,0.9122,1
+Sooty Mould/IMG_20211212_150408 (Custom).jpg,Sooty Mould,Sooty Mould,0.9763,1
+Sooty Mould/IMG_20211212_150513 (Custom).jpg,Sooty Mould,Sooty Mould,0.9373,1
+Sooty Mould/IMG_20211212_150519 (Custom).jpg,Sooty Mould,Sooty Mould,0.9675,1

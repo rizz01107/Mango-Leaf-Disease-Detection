@@ -1,0 +1,598 @@
+file,true_class,predicted_class,confidence,correct
+Healthy/20211231_161054 (Custom).jpg,Healthy,Healthy,0.9957,1
+Cutting Weevil/20211011_162454 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9908,1
+Anthracnose/20211011_171136 - Copy - Copy - Copy (Custom).jpg,Anthracnose,Anthracnose,0.9054,1
+Powdery Mildew/IMG_20211107_123453 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.7412,1
+Healthy/20211231_155022 (Custom).jpg,Healthy,Healthy,0.9997,1
+Gall Midge/IMG_20211106_163051 (Custom).jpg,Gall Midge,Gall Midge,0.9996,1
+Anthracnose/20211011_170712 (Custom).jpg,Anthracnose,Anthracnose,0.8444,1
+Powdery Mildew/20211109_121702 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9774,1
+Sooty Mould/IMG_20211108_123138 (Custom).jpg,Sooty Mould,Sooty Mould,0.9792,1
+Bacterial Canker/IMG_20211106_143349 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9919,1
+Healthy/20211231_125206 (Custom).jpg,Healthy,Healthy,0.9966,1
+Sooty Mould/IMG_20211108_123541 (Custom).jpg,Sooty Mould,Sooty Mould,0.9887,1
+Bacterial Canker/IMG_20211106_143027 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9959,1
+Anthracnose/IMG_20211011_164910 (Custom).jpg,Anthracnose,Anthracnose,0.9650,1
+Bacterial Canker/IMG_20211106_142638 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9286,1
+Healthy/20211231_162123 (Custom).jpg,Healthy,Healthy,0.9951,1
+Sooty Mould/IMG_20211212_145129 (Custom).jpg,Sooty Mould,Sooty Mould,0.8207,1
+Powdery Mildew/IMG_20211107_125040 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9364,1
+Die Back/IMG_20211028_002052 (Custom).jpg,Die Back,Die Back,0.9986,1
+Die Back/IMG_20211028_003845 (Custom).jpg,Die Back,Die Back,0.9871,1
+Powdery Mildew/IMG_20211107_115520 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9760,1
+Cutting Weevil/20211011_161744 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9934,1
+Die Back/20211129_162358 (Custom).jpg,Die Back,Die Back,0.9962,1
+Bacterial Canker/IMG_20211106_121144 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9870,1
+Powdery Mildew/IMG_20211107_124953 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9876,1
+Sooty Mould/IMG_20211212_150352 (Custom).jpg,Sooty Mould,Sooty Mould,0.9739,1
+Sooty Mould/IMG_20211108_122617 (Custom).jpg,Sooty Mould,Sooty Mould,0.9778,1
+Sooty Mould/IMG_20211211_155021 (Custom).jpg,Sooty Mould,Sooty Mould,0.8496,1
+Anthracnose/20211011_133207 (Custom).jpg,Anthracnose,Healthy,0.7910,0
+Anthracnose/20211011_134641 (Custom).jpg,Anthracnose,Anthracnose,0.8123,1
+Sooty Mould/IMG_20211108_122400 (Custom).jpg,Sooty Mould,Sooty Mould,0.9600,1
+Healthy/20211231_123346 (Custom).jpg,Healthy,Healthy,0.9786,1
+Gall Midge/IMG_20211106_163954 (Custom).jpg,Gall Midge,Gall Midge,0.7043,1
+Die Back/20211129_163646 (Custom).jpg,Die Back,Die Back,0.9898,1
+Powdery Mildew/IMG_20211107_124107 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9910,1
+Powdery Mildew/IMG_20211107_130129 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9925,1
+Gall Midge/IMG_20211106_163717 (Custom).jpg,Gall Midge,Gall Midge,0.8060,1
+Die Back/IMG_20211027_194742 (Custom).jpg,Die Back,Die Back,0.9916,1
+Sooty Mould/IMG_20211212_145117 (Custom).jpg,Sooty Mould,Sooty Mould,0.8578,1
+Bacterial Canker/IMG_20211106_134356 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9915,1
+Anthracnose/IMG_20211011_140445 (Custom).jpg,Anthracnose,Anthracnose,0.9929,1
+Anthracnose/20211008_125110 (Custom).jpg,Anthracnose,Anthracnose,0.9471,1
+Die Back/IMG_20211028_002841 (Custom).jpg,Die Back,Die Back,0.9670,1
+Healthy/20211231_123258 (Custom).jpg,Healthy,Healthy,0.7198,1
+Healthy/20211231_160646 (Custom).jpg,Healthy,Healthy,0.9564,1
+Anthracnose/20211011_133201 (Custom).jpg,Anthracnose,Anthracnose,0.9075,1
+Gall Midge/IMG_20211106_162400 (Custom).jpg,Gall Midge,Gall Midge,0.9835,1
+Powdery Mildew/IMG_20211107_125115 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9679,1
+Bacterial Canker/IMG_20211106_142934 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9979,1
+Anthracnose/IMG_20211011_161321 (Custom).jpg,Anthracnose,Anthracnose,0.8075,1
+Cutting Weevil/20211011_162115 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9802,1
+Die Back/20211129_163945 (Custom).jpg,Die Back,Die Back,0.9981,1
+Bacterial Canker/IMG_20211106_142540 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9944,1
+Anthracnose/20211011_165916 (Custom).jpg,Anthracnose,Anthracnose,0.9681,1
+Healthy/20211231_162319 (Custom).jpg,Healthy,Healthy,0.9877,1
+Sooty Mould/IMG_20211108_123556 (Custom).jpg,Sooty Mould,Sooty Mould,0.9452,1
+Healthy/20211231_123933 (Custom).jpg,Healthy,Healthy,0.9957,1
+Healthy/20211231_162347 (Custom).jpg,Healthy,Healthy,0.9941,1
+Sooty Mould/IMG_20211212_143042 (Custom).jpg,Sooty Mould,Sooty Mould,0.7449,1
+Cutting Weevil/20211011_162058 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9531,1
+Powdery Mildew/IMG_20211107_122502 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9778,1
+Bacterial Canker/IMG_20211106_134716 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9913,1
+Anthracnose/IMG_20211011_164132 (Custom).jpg,Anthracnose,Anthracnose,0.9424,1
+Anthracnose/20211011_134558 (Custom).jpg,Anthracnose,Anthracnose,0.8938,1
+Bacterial Canker/IMG_20211106_135248 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9863,1
+Sooty Mould/IMG_20211212_143311 (Custom).jpg,Sooty Mould,Sooty Mould,0.7536,1
+Anthracnose/IMG_20211011_153226 (Custom).jpg,Anthracnose,Anthracnose,0.9979,1
+Sooty Mould/IMG_20211108_123215 (Custom).jpg,Sooty Mould,Sooty Mould,0.8732,1
+Powdery Mildew/20211109_122309 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9950,1
+Cutting Weevil/20211011_162436 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9965,1
+Bacterial Canker/IMG_20211106_121138 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9987,1
+Bacterial Canker/IMG_20211106_134909 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9911,1
+Bacterial Canker/IMG_20211106_121200 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9882,1
+Sooty Mould/IMG_20211211_154220 (Custom).jpg,Sooty Mould,Sooty Mould,0.9482,1
+Bacterial Canker/IMG_20211106_140006 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9727,1
+Gall Midge/IMG_20211106_164514 (Custom).jpg,Gall Midge,Gall Midge,0.9373,1
+Healthy/20211231_125024 (Custom).jpg,Healthy,Healthy,0.9763,1
+Powdery Mildew/IMG_20211107_143723 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9737,1
+Cutting Weevil/20211011_161243 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9961,1
+Powdery Mildew/IMG_20211107_124041 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9885,1
+Gall Midge/IMG_20211106_163908 (Custom).jpg,Gall Midge,Gall Midge,0.8030,1
+Bacterial Canker/IMG_20211106_121300 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9855,1
+Cutting Weevil/20211011_161934 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9872,1
+Bacterial Canker/IMG_20211106_143103 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9491,1
+Healthy/20211231_160810 (Custom).jpg,Healthy,Healthy,0.9977,1
+Sooty Mould/IMG_20211108_123516 (Custom).jpg,Sooty Mould,Sooty Mould,0.9837,1
+Anthracnose/IMG_20211011_164630 (Custom).jpg,Anthracnose,Anthracnose,0.9369,1
+Bacterial Canker/IMG_20211106_142959 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9923,1
+Powdery Mildew/IMG_20211107_123643 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.8571,1
+Die Back/IMG_20211027_184024 (Custom).jpg,Die Back,Die Back,0.9903,1
+Healthy/20211231_130300 (Custom).jpg,Healthy,Healthy,0.9974,1
+Bacterial Canker/IMG_20211106_142820 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9832,1
+Powdery Mildew/IMG_20211107_124933 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9672,1
+Sooty Mould/IMG_20211211_154927 (Custom).jpg,Sooty Mould,Sooty Mould,0.6824,1
+Anthracnose/IMG_20211011_153001 (Custom).jpg,Anthracnose,Anthracnose,0.9076,1
+Sooty Mould/IMG_20211211_154834 (Custom).jpg,Sooty Mould,Sooty Mould,0.9338,1
+Sooty Mould/IMG_20211211_155342 (Custom).jpg,Sooty Mould,Sooty Mould,0.4355,1
+Healthy/20211231_155218 (Custom).jpg,Healthy,Healthy,0.9997,1
+Anthracnose/IMG_20211011_140614 (Custom).jpg,Anthracnose,Anthracnose,0.9855,1
+Die Back/20211129_163933 (Custom).jpg,Die Back,Die Back,0.9740,1
+Healthy/20211231_155330 (Custom).jpg,Healthy,Healthy,0.9824,1
+Healthy/20211231_162105 (Custom).jpg,Healthy,Healthy,0.9985,1
+Powdery Mildew/20211109_121506 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9958,1
+Bacterial Canker/IMG_20211106_121405 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9730,1
+Anthracnose/IMG_20211011_161659 (Custom).jpg,Anthracnose,Anthracnose,0.9930,1
+Gall Midge/IMG_20211106_164445 (Custom).jpg,Gall Midge,Gall Midge,0.9988,1
+Cutting Weevil/20211011_162133 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9906,1
+Bacterial Canker/IMG_20211106_134822 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9994,1
+Sooty Mould/IMG_20211211_160015 (Custom).jpg,Sooty Mould,Sooty Mould,0.9502,1
+Cutting Weevil/20211011_162519 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9941,1
+Bacterial Canker/IMG_20211106_134850 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9959,1
+Cutting Weevil/20211011_161605 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9920,1
+Die Back/20211129_164017 (Custom).jpg,Die Back,Die Back,0.9783,1
+Bacterial Canker/IMG_20211106_142659 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9761,1
+Sooty Mould/IMG_20211211_154845 (Custom).jpg,Sooty Mould,Sooty Mould,0.8657,1
+Cutting Weevil/20211011_161952 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9862,1
+Healthy/20211231_130132 (Custom).jpg,Healthy,Healthy,0.9960,1
+Die Back/20211129_164530 (Custom).jpg,Die Back,Die Back,0.9955,1
+Cutting Weevil/20211011_161956 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9881,1
+Gall Midge/IMG_20211106_163849 (Custom).jpg,Gall Midge,Gall Midge,0.9730,1
+Sooty Mould/IMG_20211108_121949 (Custom).jpg,Sooty Mould,Sooty Mould,0.9947,1
+Powdery Mildew/IMG_20211107_115652 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.8976,1
+Sooty Mould/IMG_20211212_145339 (Custom).jpg,Sooty Mould,Sooty Mould,0.9677,1
+Anthracnose/IMG_20211011_133637 (Custom).jpg,Anthracnose,Anthracnose,0.9294,1
+Gall Midge/IMG_20211106_170155 (Custom).jpg,Gall Midge,Gall Midge,0.9909,1
+Anthracnose/20211011_133430 (Custom).jpg,Anthracnose,Anthracnose,0.9725,1
+Powdery Mildew/IMG_20211107_123704 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9922,1
+Anthracnose/IMG_20211011_165854 (Custom).jpg,Anthracnose,Anthracnose,0.9829,1
+Sooty Mould/IMG_20211108_122225 (Custom).jpg,Sooty Mould,Sooty Mould,0.9737,1
+Gall Midge/IMG_20211106_163956 (Custom).jpg,Gall Midge,Gall Midge,0.9310,1
+Sooty Mould/IMG_20211211_154853 (Custom).jpg,Sooty Mould,Sooty Mould,0.5312,1
+Healthy/20211231_124913 (Custom).jpg,Healthy,Healthy,0.9842,1
+Gall Midge/IMG_20211106_165343 (Custom).jpg,Gall Midge,Gall Midge,0.9765,1
+Healthy/20211231_125951 (Custom).jpg,Healthy,Healthy,0.9619,1
+Healthy/20211231_123958 (Custom).jpg,Healthy,Healthy,0.9788,1
+Powdery Mildew/20211109_121729 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9920,1
+Cutting Weevil/20211011_162553 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9828,1
+Bacterial Canker/IMG_20211106_135148 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9928,1
+Bacterial Canker/IMG_20211106_142734 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9847,1
+Bacterial Canker/IMG_20211106_121224 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9971,1
+Anthracnose/IMG_20211011_162752 (Custom).jpg,Anthracnose,Anthracnose,0.9897,1
+Cutting Weevil/20211011_161828 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9703,1
+Sooty Mould/IMG_20211108_122517 (Custom).jpg,Sooty Mould,Sooty Mould,0.9381,1
+Cutting Weevil/20211011_161425 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9699,1
+Bacterial Canker/IMG_20211106_134336 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9969,1
+Cutting Weevil/20211011_161458 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9797,1
+Healthy/20211231_125054 (Custom).jpg,Healthy,Healthy,0.9954,1
+Healthy/20211231_155028 (Custom).jpg,Healthy,Healthy,0.9959,1
+Sooty Mould/IMG_20211212_145402 (Custom).jpg,Sooty Mould,Sooty Mould,0.9448,1
+Cutting Weevil/20211011_162150 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9891,1
+Gall Midge/IMG_20211106_162357 (Custom).jpg,Gall Midge,Gall Midge,0.9979,1
+Powdery Mildew/IMG_20211107_125438 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9200,1
+Anthracnose/IMG_20211011_153216 (Custom).jpg,Anthracnose,Anthracnose,0.9798,1
+Gall Midge/IMG_20211106_162512 (Custom).jpg,Gall Midge,Gall Midge,0.9343,1
+Anthracnose/20211011_133409 (Custom).jpg,Anthracnose,Anthracnose,0.5458,1
+Gall Midge/IMG_20211106_170146 (Custom).jpg,Gall Midge,Gall Midge,0.8792,1
+Powdery Mildew/20211109_122229 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9743,1
+Healthy/20211231_161448 (Custom).jpg,Healthy,Healthy,0.9984,1
+Die Back/20211129_164547 (Custom).jpg,Die Back,Die Back,0.9748,1
+Healthy/20211231_162219 (Custom).jpg,Healthy,Healthy,0.9980,1
+Bacterial Canker/IMG_20211106_141614 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9898,1
+Anthracnose/IMG_20211011_164055 (Custom).jpg,Anthracnose,Anthracnose,0.9921,1
+Gall Midge/IMG_20211106_163744 (Custom).jpg,Gall Midge,Gall Midge,0.8348,1
+Healthy/20211231_162425 (Custom).jpg,Healthy,Healthy,0.9993,1
+Cutting Weevil/20211011_162423 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9895,1
+Healthy/20211231_123247 (Custom).jpg,Healthy,Healthy,0.9987,1
+Cutting Weevil/20211011_170546 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9614,1
+Cutting Weevil/20211011_160614 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9733,1
+Healthy/20211231_155427 (Custom).jpg,Healthy,Healthy,0.9987,1
+Sooty Mould/IMG_20211108_121632 (Custom).jpg,Sooty Mould,Sooty Mould,0.9475,1
+Anthracnose/IMG_20211011_140440 (Custom).jpg,Anthracnose,Anthracnose,0.9874,1
+Healthy/20211231_123737 (Custom).jpg,Healthy,Healthy,0.9584,1
+Powdery Mildew/20211109_121946 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9983,1
+Cutting Weevil/20211011_162013 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9957,1
+Die Back/20211129_164524 (Custom).jpg,Die Back,Die Back,0.9975,1
+Healthy/20211231_155606 (Custom).jpg,Healthy,Healthy,0.9999,1
+Die Back/IMG_20211028_003123 (Custom).jpg,Die Back,Die Back,0.9822,1
+Die Back/IMG_20211027_194852 (Custom).jpg,Die Back,Die Back,0.9985,1
+Healthy/20211231_162154 (Custom).jpg,Healthy,Healthy,0.9917,1
+Healthy/20211231_162330 (Custom).jpg,Healthy,Healthy,0.9870,1
+Healthy/20211231_162059 (Custom).jpg,Healthy,Healthy,0.9997,1
+Powdery Mildew/IMG_20211107_121305 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.7049,1
+Die Back/20211129_163852 (Custom).jpg,Die Back,Die Back,0.9767,1
+Healthy/20211231_130100 (Custom).jpg,Healthy,Healthy,0.9983,1
+Anthracnose/20211011_171138 - Copy - Copy - Copy (Custom).jpg,Anthracnose,Anthracnose,0.9653,1
+Powdery Mildew/IMG_20211107_125342 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.8539,1
+Anthracnose/IMG_20211011_140350 (Custom).jpg,Anthracnose,Anthracnose,0.8709,1
+Bacterial Canker/IMG_20211106_140702 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9253,1
+Cutting Weevil/20211011_161859(0) (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9923,1
+Die Back/20211129_162341 (Custom).jpg,Die Back,Die Back,0.9829,1
+Gall Midge/IMG_20211106_163250 (Custom).jpg,Gall Midge,Gall Midge,0.5868,1
+Bacterial Canker/IMG_20211106_134938 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9978,1
+Die Back/20211129_162758 (Custom).jpg,Die Back,Die Back,0.9980,1
+Bacterial Canker/IMG_20211106_140547 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9937,1
+Die Back/IMG_20211027_182234 (Custom).jpg,Die Back,Die Back,0.9707,1
+Bacterial Canker/IMG_20211106_140846 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9158,1
+Die Back/20211129_160528 (Custom).jpg,Die Back,Die Back,0.7976,1
+Anthracnose/IMG_20211011_153447 (Custom).jpg,Anthracnose,Anthracnose,0.9504,1
+Cutting Weevil/20211011_162432 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9926,1
+Sooty Mould/IMG_20211108_121901 (Custom).jpg,Sooty Mould,Sooty Mould,0.9094,1
+Die Back/IMG_20211027_185924 (Custom).jpg,Die Back,Die Back,0.9890,1
+Die Back/IMG_20211027_190349 (Custom).jpg,Die Back,Die Back,0.9762,1
+Anthracnose/IMG_20211011_165125 (Custom).jpg,Anthracnose,Anthracnose,0.9959,1
+Cutting Weevil/20211011_161609 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9923,1
+Sooty Mould/IMG_20211108_122451 (Custom).jpg,Sooty Mould,Sooty Mould,0.9946,1
+Sooty Mould/IMG_20211211_154421 (Custom).jpg,Sooty Mould,Sooty Mould,0.9647,1
+Gall Midge/IMG_20211106_162802 (Custom).jpg,Gall Midge,Gall Midge,0.5891,1
+Die Back/20211129_162047 (Custom).jpg,Die Back,Die Back,0.9921,1
+Powdery Mildew/IMG_20211107_122241 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9932,1
+Die Back/20211129_162553 (Custom).jpg,Die Back,Die Back,0.9872,1
+Anthracnose/IMG_20211011_161539 (Custom).jpg,Anthracnose,Anthracnose,0.8696,1
+Anthracnose/IMG_20211011_160525 (Custom).jpg,Anthracnose,Anthracnose,0.9910,1
+Sooty Mould/IMG_20211212_143329 (Custom).jpg,Sooty Mould,Sooty Mould,0.6631,1
+Gall Midge/IMG_20211106_163002 (Custom).jpg,Gall Midge,Gall Midge,0.9996,1
+Sooty Mould/IMG_20211211_155412 (Custom).jpg,Sooty Mould,Powdery Mildew,0.7798,0
+Powdery Mildew/IMG_20211107_122238 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9803,1
+Powdery Mildew/IMG_20211107_122406 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.7558,1
+Die Back/20211129_162037 (Custom).jpg,Die Back,Die Back,0.9915,1
+Gall Midge/IMG_20211106_161614 (Custom).jpg,Gall Midge,Gall Midge,0.9834,1
+Healthy/20211231_123801 (Custom).jpg,Healthy,Healthy,0.9984,1
+Sooty Mould/IMG_20211108_122239 (Custom).jpg,Sooty Mould,Sooty Mould,0.9963,1
+Bacterial Canker/IMG_20211106_141741 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9987,1
+Cutting Weevil/20211011_162612 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9906,1
+Bacterial Canker/IMG_20211106_140604 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9518,1
+Anthracnose/IMG_20211011_153243 (Custom).jpg,Anthracnose,Anthracnose,0.9362,1
+Cutting Weevil/20211011_162457 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9906,1
+Gall Midge/IMG_20211106_161108 (Custom).jpg,Gall Midge,Gall Midge,0.9991,1
+Sooty Mould/IMG_20211108_123227 (Custom).jpg,Sooty Mould,Sooty Mould,0.9998,1
+Sooty Mould/IMG_20211108_122737 (Custom).jpg,Sooty Mould,Sooty Mould,0.9878,1
+Healthy/20211231_130152 (Custom).jpg,Healthy,Healthy,0.9893,1
+Anthracnose/IMG_20211011_153352 (Custom).jpg,Anthracnose,Anthracnose,0.9982,1
+Powdery Mildew/IMG_20211107_125059 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.8750,1
+Cutting Weevil/20211011_162432 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9932,1
+Cutting Weevil/20211011_161855 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9976,1
+Cutting Weevil/20211011_161614 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9956,1
+Healthy/20211231_130002 (Custom).jpg,Healthy,Healthy,0.9997,1
+Healthy/20211231_155850 (Custom).jpg,Healthy,Healthy,0.9990,1
+Die Back/20211129_162645 (Custom).jpg,Die Back,Die Back,0.9993,1
+Die Back/20211129_162740 (Custom).jpg,Die Back,Die Back,0.9979,1
+Die Back/20211129_160611 (Custom).jpg,Die Back,Die Back,0.9965,1
+Powdery Mildew/20211109_122307 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9726,1
+Powdery Mildew/IMG_20211107_123511 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9864,1
+Healthy/20211231_124143 (Custom).jpg,Healthy,Healthy,0.9990,1
+Healthy/20211231_161719 (Custom).jpg,Healthy,Healthy,0.9892,1
+Cutting Weevil/20211011_170538 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9615,1
+Die Back/20211129_160946 (Custom).jpg,Die Back,Die Back,0.9876,1
+Die Back/20211129_162841 (Custom).jpg,Die Back,Die Back,0.9765,1
+Powdery Mildew/20211109_122128 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9973,1
+Healthy/20211231_161545 (Custom).jpg,Healthy,Healthy,0.9647,1
+Healthy/20211231_155339 (Custom).jpg,Healthy,Healthy,0.9991,1
+Gall Midge/IMG_20211106_164120 (Custom).jpg,Gall Midge,Gall Midge,0.9970,1
+Cutting Weevil/20211011_162503 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9788,1
+Cutting Weevil/20211011_161519 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9862,1
+Anthracnose/IMG_20211011_140557 (Custom).jpg,Anthracnose,Anthracnose,0.9898,1
+Sooty Mould/IMG_20211108_122509 (Custom).jpg,Sooty Mould,Sooty Mould,0.9960,1
+Gall Midge/IMG_20211106_163047 (Custom).jpg,Gall Midge,Gall Midge,0.9999,1
+Die Back/20211129_164137 (Custom).jpg,Die Back,Die Back,0.9689,1
+Anthracnose/IMG_20211011_162046 (Custom).jpg,Anthracnose,Anthracnose,0.9380,1
+Anthracnose/IMG_20211011_140521 (Custom).jpg,Anthracnose,Anthracnose,0.9219,1
+Gall Midge/IMG_20211106_170247 (Custom).jpg,Gall Midge,Gall Midge,0.9984,1
+Anthracnose/20211011_170725 (Custom).jpg,Anthracnose,Anthracnose,0.9670,1
+Sooty Mould/IMG_20211211_154919 (Custom).jpg,Sooty Mould,Sooty Mould,0.9898,1
+Sooty Mould/IMG_20211108_123243 (Custom).jpg,Sooty Mould,Sooty Mould,0.9935,1
+Anthracnose/IMG_20211011_165844 (Custom).jpg,Anthracnose,Anthracnose,0.7625,1
+Cutting Weevil/20211011_162410 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9588,1
+Bacterial Canker/IMG_20211106_141652 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9971,1
+Sooty Mould/IMG_20211212_145215 (Custom).jpg,Sooty Mould,Sooty Mould,0.9323,1
+Powdery Mildew/20211109_122218 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9631,1
+Anthracnose/20211011_170717 (Custom).jpg,Anthracnose,Anthracnose,0.9205,1
+Healthy/20211231_124136 (Custom).jpg,Healthy,Healthy,0.9962,1
+Healthy/20211231_124922 (Custom).jpg,Healthy,Healthy,0.9855,1
+Cutting Weevil/20211011_162553 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9856,1
+Powdery Mildew/20211109_122317 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9852,1
+Gall Midge/IMG_20211106_163910 (Custom).jpg,Gall Midge,Gall Midge,0.7740,1
+Anthracnose/20211011_134610 (Custom).jpg,Anthracnose,Anthracnose,0.9261,1
+Cutting Weevil/20211011_161643 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9855,1
+Cutting Weevil/20211011_162355 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9960,1
+Powdery Mildew/20211109_122142 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9922,1
+Sooty Mould/IMG_20211108_122310 (Custom).jpg,Sooty Mould,Sooty Mould,0.9963,1
+Anthracnose/IMG_20211011_164356 (Custom).jpg,Anthracnose,Anthracnose,0.9522,1
+Die Back/20211129_160754 (Custom).jpg,Die Back,Die Back,0.9839,1
+Anthracnose/IMG_20211011_140610 (Custom).jpg,Anthracnose,Anthracnose,0.6937,1
+Gall Midge/IMG_20211106_164030 (Custom).jpg,Gall Midge,Gall Midge,0.9903,1
+Healthy/20211231_161945 (Custom).jpg,Healthy,Healthy,0.9994,1
+Bacterial Canker/IMG_20211106_140516 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9828,1
+Powdery Mildew/20211109_121906 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9847,1
+Die Back/20211129_163050 (Custom).jpg,Die Back,Die Back,0.9975,1
+Healthy/20211231_160857 (Custom).jpg,Healthy,Healthy,0.9975,1
+Healthy/20211231_155725 (Custom).jpg,Healthy,Healthy,0.9997,1
+Gall Midge/IMG_20211106_170259 (Custom).jpg,Gall Midge,Gall Midge,0.9937,1
+Sooty Mould/IMG_20211108_122750 (Custom).jpg,Sooty Mould,Sooty Mould,0.9529,1
+Bacterial Canker/IMG_20211106_135454 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9492,1
+Cutting Weevil/20211011_161830 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9599,1
+Bacterial Canker/IMG_20211106_135414 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9978,1
+Bacterial Canker/IMG_20211106_142707 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9918,1
+Sooty Mould/IMG_20211108_121854 (Custom).jpg,Sooty Mould,Sooty Mould,0.9981,1
+Healthy/20211231_155418 (Custom).jpg,Healthy,Healthy,0.9962,1
+Powdery Mildew/20211109_122124 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9689,1
+Die Back/20211129_161714 (Custom).jpg,Die Back,Die Back,0.9742,1
+Healthy/20211231_155920 (Custom).jpg,Healthy,Healthy,0.9971,1
+Anthracnose/20211011_133203 (Custom).jpg,Anthracnose,Healthy,0.6900,0
+Anthracnose/IMG_20211011_161710 (Custom).jpg,Anthracnose,Anthracnose,0.9815,1
+Healthy/20211231_124707 (Custom).jpg,Healthy,Healthy,0.9979,1
+Die Back/20211129_164020 (Custom).jpg,Die Back,Die Back,0.9791,1
+Bacterial Canker/IMG_20211106_140205 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9956,1
+Die Back/20211129_161507 (Custom).jpg,Die Back,Die Back,0.9983,1
+Gall Midge/IMG_20211106_163236 (Custom).jpg,Gall Midge,Gall Midge,0.7623,1
+Anthracnose/IMG_20211011_164657 (Custom).jpg,Anthracnose,Anthracnose,0.8483,1
+Cutting Weevil/20211011_162055 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9830,1
+Die Back/20211129_164544 (Custom).jpg,Die Back,Die Back,0.9926,1
+Die Back/IMG_20211027_194802 (Custom).jpg,Die Back,Die Back,0.9803,1
+Bacterial Canker/IMG_20211106_135243 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9810,1
+Gall Midge/IMG_20211106_164555 (Custom).jpg,Gall Midge,Gall Midge,0.9848,1
+Healthy/20211231_162248 (Custom).jpg,Healthy,Healthy,0.9901,1
+Powdery Mildew/IMG_20211107_121341 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9938,1
+Sooty Mould/IMG_20211108_122425 (Custom).jpg,Sooty Mould,Sooty Mould,0.9984,1
+Healthy/20211231_160748 (Custom).jpg,Healthy,Healthy,0.9994,1
+Anthracnose/IMG_20211011_161610 (Custom).jpg,Anthracnose,Anthracnose,0.9769,1
+Die Back/IMG_20211027_193735 (Custom).jpg,Die Back,Die Back,0.9632,1
+Die Back/20211129_162016 (Custom).jpg,Die Back,Die Back,0.9960,1
+Gall Midge/IMG_20211106_162808 (Custom).jpg,Gall Midge,Gall Midge,0.8561,1
+Powdery Mildew/IMG_20211107_125157 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9466,1
+Healthy/20211231_123815 (Custom).jpg,Healthy,Healthy,0.9990,1
+Powdery Mildew/20211109_122243 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9089,1
+Healthy/20211231_162151 (Custom).jpg,Healthy,Healthy,0.9983,1
+Cutting Weevil/20211011_162132 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9879,1
+Cutting Weevil/20211011_161147 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9979,1
+Cutting Weevil/20211011_161505 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9779,1
+Sooty Mould/IMG_20211108_123150 (Custom).jpg,Sooty Mould,Sooty Mould,0.9831,1
+Sooty Mould/IMG_20211212_143049 (Custom).jpg,Sooty Mould,Sooty Mould,0.8648,1
+Powdery Mildew/IMG_20211107_125301 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9470,1
+Powdery Mildew/20211109_121744 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9984,1
+Bacterial Canker/IMG_20211106_134516 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9824,1
+Anthracnose/IMG_20211011_165907 (Custom).jpg,Anthracnose,Anthracnose,0.7208,1
+Die Back/20211129_161909 (Custom).jpg,Die Back,Die Back,0.9810,1
+Gall Midge/IMG_20211106_162615 (Custom).jpg,Gall Midge,Gall Midge,0.9761,1
+Bacterial Canker/IMG_20211106_143226 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9820,1
+Die Back/20211129_164329 (Custom).jpg,Die Back,Die Back,0.9539,1
+Gall Midge/IMG_20211106_162855 (Custom).jpg,Gall Midge,Gall Midge,0.9804,1
+Die Back/20211129_162330 (Custom).jpg,Die Back,Die Back,0.9972,1
+Die Back/20211129_163006 (Custom).jpg,Die Back,Die Back,0.9955,1
+Powdery Mildew/IMG_20211107_130101 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9977,1
+Powdery Mildew/IMG_20211107_125753 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9865,1
+Gall Midge/IMG_20211106_164012 (Custom).jpg,Gall Midge,Gall Midge,0.9657,1
+Gall Midge/IMG_20211106_165903 (Custom).jpg,Gall Midge,Gall Midge,0.9961,1
+Cutting Weevil/20211011_162456 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9889,1
+Healthy/20211231_161403 (Custom).jpg,Healthy,Healthy,0.9905,1
+Anthracnose/IMG_20211011_153404 (Custom).jpg,Anthracnose,Anthracnose,0.9882,1
+Bacterial Canker/IMG_20211106_142828 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9755,1
+Cutting Weevil/20211011_140220 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9844,1
+Sooty Mould/IMG_20211108_121341 (Custom).jpg,Sooty Mould,Sooty Mould,0.9797,1
+Gall Midge/IMG_20211106_164318 (Custom).jpg,Gall Midge,Gall Midge,0.9831,1
+Gall Midge/IMG_20211106_163843 (Custom).jpg,Gall Midge,Gall Midge,0.9729,1
+Healthy/20211231_160344 (Custom).jpg,Healthy,Healthy,0.9912,1
+Gall Midge/IMG_20211106_164214 (Custom).jpg,Gall Midge,Gall Midge,0.9917,1
+Gall Midge/IMG_20211106_164254 (Custom).jpg,Gall Midge,Gall Midge,0.9949,1
+Die Back/IMG_20211028_002858 (Custom).jpg,Die Back,Die Back,0.9948,1
+Bacterial Canker/IMG_20211106_135334 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9904,1
+Anthracnose/IMG_20211011_153429 (Custom).jpg,Anthracnose,Anthracnose,0.9397,1
+Gall Midge/IMG_20211106_161552 (Custom).jpg,Gall Midge,Gall Midge,0.9098,1
+Bacterial Canker/IMG_20211106_135534 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9877,1
+Bacterial Canker/IMG_20211106_142914 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9603,1
+Bacterial Canker/IMG_20211106_140253 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.8560,1
+Gall Midge/IMG_20211106_164032 (Custom).jpg,Gall Midge,Gall Midge,0.9921,1
+Sooty Mould/IMG_20211211_154853_1 (Custom).jpg,Sooty Mould,Sooty Mould,0.5592,1
+Bacterial Canker/IMG_20211106_143236 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9405,1
+Powdery Mildew/IMG_20211107_130036 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9971,1
+Powdery Mildew/IMG_20211107_125219 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.7857,1
+Die Back/20211129_161600 (Custom)(1).jpg,Die Back,Die Back,0.9915,1
+Cutting Weevil/20211011_161502 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9573,1
+Bacterial Canker/IMG_20211106_142758 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9876,1
+Cutting Weevil/20211011_160831 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9911,1
+Powdery Mildew/20211109_121425 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9954,1
+Anthracnose/IMG_20211008_113736 (Custom).jpg,Anthracnose,Anthracnose,0.8637,1
+Anthracnose/IMG_20211011_165137 (Custom).jpg,Anthracnose,Anthracnose,0.8536,1
+Cutting Weevil/20211011_162455 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9971,1
+Cutting Weevil/20211011_161412 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9905,1
+Bacterial Canker/IMG_20211106_142747 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9924,1
+Powdery Mildew/IMG_20211107_123502 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9949,1
+Anthracnose/IMG_20211011_170400 (Custom).jpg,Anthracnose,Anthracnose,0.9945,1
+Gall Midge/IMG_20211106_161625 (Custom).jpg,Gall Midge,Gall Midge,0.9885,1
+Anthracnose/IMG_20211011_140600 (Custom).jpg,Anthracnose,Anthracnose,0.9279,1
+Bacterial Canker/IMG_20211106_140926 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9638,1
+Powdery Mildew/20211109_122116 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9392,1
+Sooty Mould/IMG_20211211_154942 (Custom).jpg,Sooty Mould,Gall Midge,0.7287,0
+Powdery Mildew/IMG_20211107_115512 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9772,1
+Die Back/20211129_162545 (Custom).jpg,Die Back,Die Back,0.9540,1
+Gall Midge/IMG_20211106_163948 (Custom).jpg,Gall Midge,Gall Midge,0.9671,1
+Gall Midge/IMG_20211106_164312 (Custom).jpg,Gall Midge,Gall Midge,0.9491,1
+Gall Midge/IMG_20211106_163952 (Custom).jpg,Gall Midge,Gall Midge,0.9453,1
+Bacterial Canker/IMG_20211106_135637 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9821,1
+Gall Midge/IMG_20211106_163656 (Custom).jpg,Gall Midge,Gall Midge,0.9646,1
+Die Back/IMG_20211028_003454 (Custom).jpg,Die Back,Die Back,0.9986,1
+Powdery Mildew/IMG_20211107_124033 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9973,1
+Bacterial Canker/IMG_20211106_135958_1 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9797,1
+Anthracnose/IMG_20211011_164906 (Custom).jpg,Anthracnose,Anthracnose,0.9953,1
+Powdery Mildew/20211109_121919 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9696,1
+Bacterial Canker/IMG_20211106_134812 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9950,1
+Cutting Weevil/20211011_161150 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9863,1
+Powdery Mildew/20211109_121737 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9967,1
+Gall Midge/IMG_20211106_163041 (Custom).jpg,Gall Midge,Gall Midge,0.9968,1
+Cutting Weevil/20211011_161323 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9857,1
+Die Back/20211129_161833 (Custom).jpg,Die Back,Die Back,0.9902,1
+Powdery Mildew/IMG_20211107_115212 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9744,1
+Bacterial Canker/IMG_20211106_135518 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9874,1
+Anthracnose/IMG_20211011_140342 (Custom).jpg,Anthracnose,Anthracnose,0.9941,1
+Gall Midge/IMG_20211106_161118 (Custom).jpg,Gall Midge,Gall Midge,0.9977,1
+Sooty Mould/IMG_20211108_122126 (Custom).jpg,Sooty Mould,Sooty Mould,0.9905,1
+Cutting Weevil/20211011_161413 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9935,1
+Powdery Mildew/IMG_20211107_123520 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9937,1
+Bacterial Canker/IMG_20211106_141055 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.8927,1
+Gall Midge/IMG_20211106_161221 (Custom).jpg,Gall Midge,Gall Midge,0.9970,1
+Anthracnose/20211011_134556 (Custom).jpg,Anthracnose,Anthracnose,0.9767,1
+Sooty Mould/IMG_20211211_154139 (Custom).jpg,Sooty Mould,Sooty Mould,0.9637,1
+Healthy/20211231_155147 (Custom).jpg,Healthy,Healthy,0.9995,1
+Die Back/20211129_160432 (Custom).jpg,Die Back,Die Back,0.9417,1
+Gall Midge/IMG_20211106_163726 (Custom).jpg,Gall Midge,Gall Midge,0.9439,1
+Gall Midge/IMG_20211106_170224 (Custom).jpg,Gall Midge,Gall Midge,0.9840,1
+Powdery Mildew/IMG_20211107_125741 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9901,1
+Healthy/20211231_160338 (Custom).jpg,Healthy,Healthy,0.9997,1
+Healthy/20211231_125051 (Custom).jpg,Healthy,Healthy,0.9974,1
+Cutting Weevil/20211011_161904 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9914,1
+Gall Midge/IMG_20211106_164148 (Custom).jpg,Gall Midge,Gall Midge,0.9849,1
+Die Back/IMG_20211027_193637 (Custom).jpg,Die Back,Die Back,0.9857,1
+Powdery Mildew/IMG_20211107_122505 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9851,1
+Cutting Weevil/20211011_162049 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9891,1
+Healthy/20211231_154816 (Custom).jpg,Healthy,Healthy,0.9950,1
+Cutting Weevil/20211011_162130 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.8660,1
+Cutting Weevil/20211011_161418(0) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9739,1
+Anthracnose/IMG_20211011_152923 (Custom).jpg,Anthracnose,Anthracnose,0.7052,1
+Cutting Weevil/20211011_161245 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9920,1
+Powdery Mildew/20211109_121410 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9891,1
+Gall Midge/IMG_20211106_162844 (Custom).jpg,Gall Midge,Gall Midge,0.9898,1
+Cutting Weevil/20211011_162433 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9954,1
+Bacterial Canker/IMG_20211106_141937 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9971,1
+Gall Midge/IMG_20211106_170145 (Custom).jpg,Gall Midge,Gall Midge,0.8036,1
+Powdery Mildew/IMG_20211107_123629 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.8833,1
+Cutting Weevil/IMG_20211011_140211 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.8948,1
+Die Back/IMG_20211027_182142 (Custom).jpg,Die Back,Die Back,0.9882,1
+Cutting Weevil/20211011_161959 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9891,1
+Powdery Mildew/IMG_20211107_123922 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9933,1
+Sooty Mould/IMG_20211108_120942 (Custom).jpg,Sooty Mould,Sooty Mould,0.9373,1
+Cutting Weevil/20211011_161453 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9869,1
+Cutting Weevil/20211011_161908(0) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9844,1
+Cutting Weevil/20211011_161625 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9897,1
+Gall Midge/IMG_20211106_164406 (Custom).jpg,Gall Midge,Gall Midge,0.9914,1
+Sooty Mould/IMG_20211108_122953 (Custom).jpg,Sooty Mould,Sooty Mould,0.9965,1
+Die Back/20211129_162835 (Custom).jpg,Die Back,Die Back,0.9888,1
+Cutting Weevil/20211011_131101 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9568,1
+Sooty Mould/IMG_20211108_122704 (Custom).jpg,Sooty Mould,Sooty Mould,0.9986,1
+Bacterial Canker/IMG_20211106_134420 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9849,1
+Powdery Mildew/IMG_20211107_121310 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9899,1
+Die Back/IMG_20211028_003033 (Custom).jpg,Die Back,Die Back,0.9721,1
+Die Back/20211129_162127 (Custom).jpg,Die Back,Die Back,0.9941,1
+Anthracnose/20211011_133205 (Custom).jpg,Anthracnose,Healthy,0.7000,0
+Sooty Mould/IMG_20211108_123241 (Custom).jpg,Sooty Mould,Sooty Mould,0.9597,1
+Powdery Mildew/IMG_20211107_124711 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9964,1
+Powdery Mildew/20211109_121436 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9792,1
+Sooty Mould/IMG_20211211_154210 (Custom).jpg,Sooty Mould,Sooty Mould,0.9801,1
+Gall Midge/IMG_20211106_164512 (Custom).jpg,Gall Midge,Gall Midge,0.7215,1
+Sooty Mould/IMG_20211108_123612 (Custom).jpg,Sooty Mould,Sooty Mould,0.9959,1
+Sooty Mould/IMG_20211108_122941 (Custom).jpg,Sooty Mould,Sooty Mould,0.9963,1
+Sooty Mould/IMG_20211211_160011 (Custom).jpg,Sooty Mould,Powdery Mildew,0.6479,0
+Bacterial Canker/IMG_20211106_141649 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9862,1
+Sooty Mould/IMG_20211211_160005 (Custom).jpg,Sooty Mould,Sooty Mould,0.7598,1
+Sooty Mould/IMG_20211212_150513 (Custom).jpg,Sooty Mould,Sooty Mould,0.8242,1
+Gall Midge/IMG_20211106_163132 (Custom).jpg,Gall Midge,Gall Midge,0.9974,1
+Cutting Weevil/20211011_162501(0) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9819,1
+Sooty Mould/IMG_20211108_122121 (Custom).jpg,Sooty Mould,Sooty Mould,0.9981,1
+Anthracnose/IMG_20211011_160609 (Custom).jpg,Anthracnose,Anthracnose,0.9969,1
+Bacterial Canker/IMG_20211106_140551 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9408,1
+Gall Midge/IMG_20211106_163300 (Custom).jpg,Gall Midge,Gall Midge,0.9972,1
+Cutting Weevil/20211011_162505 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9941,1
+Cutting Weevil/20211011_161505 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9794,1
+Cutting Weevil/20211011_161452 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9647,1
+Healthy/20211231_162322 (Custom).jpg,Healthy,Healthy,0.9067,1
+Bacterial Canker/IMG_20211106_121322 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9756,1
+Bacterial Canker/IMG_20211106_143247 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9199,1
+Die Back/20211129_160453 (Custom).jpg,Die Back,Die Back,0.9744,1
+Powdery Mildew/IMG_20211107_124440 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9645,1
+Healthy/20211231_161254 (Custom).jpg,Healthy,Healthy,0.9969,1
+Anthracnose/IMG_20211011_140344 (Custom).jpg,Anthracnose,Anthracnose,0.9639,1
+Gall Midge/IMG_20211106_170317 (Custom).jpg,Gall Midge,Gall Midge,0.9990,1
+Anthracnose/IMG_20211011_164854 (Custom).jpg,Anthracnose,Anthracnose,0.9839,1
+Powdery Mildew/20211109_122004 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9915,1
+Cutting Weevil/20211011_162055 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9838,1
+Die Back/20211129_164131 (Custom).jpg,Die Back,Die Back,0.9893,1
+Die Back/20211129_164303 (Custom).jpg,Die Back,Die Back,0.9600,1
+Bacterial Canker/IMG_20211106_140029 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.8810,1
+Die Back/20211129_163014 (Custom).jpg,Die Back,Die Back,0.9719,1
+Gall Midge/IMG_20211106_161136 (Custom).jpg,Gall Midge,Gall Midge,0.9995,1
+Gall Midge/IMG_20211106_164432 (Custom).jpg,Gall Midge,Gall Midge,0.9845,1
+Sooty Mould/IMG_20211108_121851 (Custom).jpg,Sooty Mould,Sooty Mould,0.9847,1
+Die Back/20211129_161846 (Custom).jpg,Die Back,Die Back,0.9984,1
+Sooty Mould/IMG_20211211_155530 (Custom).jpg,Sooty Mould,Sooty Mould,0.9541,1
+Powdery Mildew/IMG_20211107_143731 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9632,1
+Bacterial Canker/IMG_20211106_120925 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9957,1
+Die Back/20211129_160931 (Custom).jpg,Die Back,Die Back,0.9889,1
+Bacterial Canker/IMG_20211106_143413 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.5248,1
+Cutting Weevil/20211011_162424 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9947,1
+Anthracnose/IMG_20211011_160605 (Custom).jpg,Anthracnose,Anthracnose,0.9784,1
+Healthy/20211231_155515 (Custom).jpg,Healthy,Healthy,0.9968,1
+Die Back/20211129_161012 (Custom).jpg,Die Back,Die Back,0.9979,1
+Gall Midge/IMG_20211106_161648 (Custom).jpg,Gall Midge,Gall Midge,0.9115,1
+Healthy/20211231_123542 (Custom).jpg,Healthy,Healthy,0.9965,1
+Sooty Mould/IMG_20211108_122009 (Custom).jpg,Sooty Mould,Sooty Mould,0.9976,1
+Cutting Weevil/20211011_170139 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9895,1
+Healthy/20211231_162135 (Custom).jpg,Healthy,Healthy,0.9983,1
+Powdery Mildew/IMG_20211107_123650 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.6811,1
+Healthy/20211231_161115 (Custom).jpg,Healthy,Healthy,0.9983,1
+Powdery Mildew/IMG_20211107_125132 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9810,1
+Powdery Mildew/20211109_121811 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9812,1
+Die Back/20211129_162541 (Custom).jpg,Die Back,Die Back,0.9958,1
+Die Back/20211129_160910 (Custom).jpg,Die Back,Die Back,0.9830,1
+Cutting Weevil/20211011_161127 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9949,1
+Anthracnose/IMG_20211011_153134 (Custom).jpg,Anthracnose,Anthracnose,0.9934,1
+Anthracnose/20211011_160143 (Custom).jpg,Anthracnose,Anthracnose,0.8965,1
+Bacterial Canker/IMG_20211106_135548 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9696,1
+Bacterial Canker/IMG_20211106_143041 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9948,1
+Sooty Mould/IMG_20211211_154205 (Custom).jpg,Sooty Mould,Sooty Mould,0.9346,1
+Die Back/IMG_20211027_193553 (Custom).jpg,Die Back,Die Back,0.9671,1
+Powdery Mildew/IMG_20211107_121329 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9554,1
+Sooty Mould/IMG_20211212_150341 (Custom).jpg,Sooty Mould,Sooty Mould,0.7446,1
+Healthy/20211231_161057 (Custom).jpg,Healthy,Healthy,0.9982,1
+Powdery Mildew/IMG_20211107_125417 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9831,1
+Sooty Mould/IMG_20211108_123457 (Custom).jpg,Sooty Mould,Sooty Mould,0.9975,1
+Die Back/20211129_162815 (Custom).jpg,Die Back,Die Back,0.9984,1
+Healthy/20211231_162026 (Custom).jpg,Healthy,Healthy,0.9973,1
+Anthracnose/IMG_20211011_164408 (Custom).jpg,Anthracnose,Anthracnose,0.9971,1
+Gall Midge/IMG_20211106_165826 (Custom).jpg,Gall Midge,Gall Midge,0.9994,1
+Sooty Mould/IMG_20211108_122458 (Custom).jpg,Sooty Mould,Sooty Mould,0.9914,1
+Gall Midge/IMG_20211106_162445 (Custom).jpg,Gall Midge,Gall Midge,0.7702,1
+Powdery Mildew/20211109_121825 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9942,1
+Bacterial Canker/IMG_20211106_141717 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9950,1
+Powdery Mildew/IMG_20211107_125336 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.8891,1
+Anthracnose/IMG_20211011_153223 (Custom).jpg,Anthracnose,Anthracnose,0.9970,1
+Sooty Mould/IMG_20211211_154247 (Custom).jpg,Sooty Mould,Sooty Mould,0.8710,1
+Die Back/20211129_162302 (Custom).jpg,Die Back,Die Back,0.9928,1
+Die Back/IMG_20211028_002906 (Custom).jpg,Die Back,Die Back,0.9959,1
+Die Back/IMG_20211028_002648 (Custom).jpg,Die Back,Die Back,0.9275,1
+Cutting Weevil/20211011_162155 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9535,1
+Gall Midge/IMG_20211106_162352 (Custom).jpg,Gall Midge,Gall Midge,0.9905,1
+Die Back/20211129_161533 (Custom).jpg,Die Back,Die Back,0.9944,1
+Healthy/20211231_161339 (Custom).jpg,Healthy,Healthy,0.9973,1
+Gall Midge/IMG_20211106_162208 (Custom).jpg,Gall Midge,Gall Midge,0.9261,1
+Powdery Mildew/IMG_20211107_115649 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9753,1
+Bacterial Canker/IMG_20211106_134750 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9849,1
+Die Back/IMG_20211027_194857 (Custom).jpg,Die Back,Die Back,0.9892,1
+Healthy/20211231_125032 (Custom).jpg,Healthy,Healthy,0.9098,1
+Cutting Weevil/20211011_162445 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9889,1
+Sooty Mould/IMG_20211212_150345 (Custom).jpg,Sooty Mould,Sooty Mould,0.9532,1
+Healthy/20211231_123937 (Custom).jpg,Healthy,Healthy,0.9936,1
+Gall Midge/IMG_20211106_170241 (Custom).jpg,Gall Midge,Gall Midge,0.9962,1
+Powdery Mildew/IMG_20211107_125948 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9816,1
+Healthy/20211231_161506 (Custom).jpg,Healthy,Healthy,0.9990,1
+Anthracnose/20211011_165847 (Custom).jpg,Anthracnose,Anthracnose,0.9724,1
+Cutting Weevil/20211011_161339 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9970,1
+Gall Midge/IMG_20211106_164122 (Custom).jpg,Gall Midge,Gall Midge,0.9990,1
+Gall Midge/IMG_20211106_161158 (Custom).jpg,Gall Midge,Gall Midge,0.9964,1
+Cutting Weevil/20211011_161309 (Custom) (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9792,1
+Bacterial Canker/IMG_20211106_142756 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9604,1
+Healthy/20211231_162415 (Custom).jpg,Healthy,Healthy,0.9981,1
+Anthracnose/IMG_20211011_162830 (Custom).jpg,Anthracnose,Anthracnose,0.9820,1
+Anthracnose/IMG_20211011_140606 (Custom).jpg,Anthracnose,Anthracnose,0.9947,1
+Gall Midge/IMG_20211106_163630 (Custom).jpg,Gall Midge,Gall Midge,0.8640,1
+Gall Midge/IMG_20211106_165546 (Custom).jpg,Gall Midge,Gall Midge,0.9982,1
+Sooty Mould/IMG_20211108_123551 (Custom).jpg,Sooty Mould,Sooty Mould,0.9379,1
+Gall Midge/IMG_20211106_161231 (Custom).jpg,Gall Midge,Gall Midge,0.9217,1
+Die Back/20211129_160923 (Custom).jpg,Die Back,Die Back,0.9954,1
+Gall Midge/IMG_20211106_162650 (Custom).jpg,Gall Midge,Gall Midge,0.9910,1
+Gall Midge/IMG_20211106_163128 (Custom).jpg,Gall Midge,Gall Midge,0.9979,1
+Sooty Mould/IMG_20211108_123543 (Custom).jpg,Sooty Mould,Sooty Mould,0.9685,1
+Bacterial Canker/IMG_20211106_142941 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9937,1
+Bacterial Canker/IMG_20211106_120947 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9521,1
+Die Back/20211129_164034 (Custom).jpg,Die Back,Die Back,0.9989,1
+Gall Midge/IMG_20211106_162741 (Custom).jpg,Gall Midge,Gall Midge,0.9818,1
+Sooty Mould/IMG_20211108_122231 (Custom).jpg,Sooty Mould,Sooty Mould,0.8871,1
+Sooty Mould/IMG_20211212_145406 (Custom).jpg,Sooty Mould,Sooty Mould,0.8904,1
+Bacterial Canker/IMG_20211106_143043 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9611,1
+Anthracnose/IMG_20211011_140510 (Custom).jpg,Anthracnose,Anthracnose,0.8354,1
+Anthracnose/20211008_124345 (Custom).jpg,Anthracnose,Anthracnose,0.9934,1
+Bacterial Canker/IMG_20211106_140321 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9865,1
+Powdery Mildew/IMG_20211107_130050 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9512,1
+Healthy/20211231_160817 (Custom).jpg,Healthy,Healthy,0.9997,1
+Anthracnose/20211011_133412 (Custom).jpg,Anthracnose,Anthracnose,0.7679,1
+Gall Midge/IMG_20211106_162454 (Custom).jpg,Gall Midge,Gall Midge,0.6425,1
+Healthy/20211231_162005 (Custom).jpg,Healthy,Healthy,0.9985,1
+Cutting Weevil/20211011_162502 (Custom).jpg,Cutting Weevil,Cutting Weevil,0.9817,1
+Sooty Mould/IMG_20211212_144925 (Custom).jpg,Sooty Mould,Healthy,0.5732,0
+Powdery Mildew/20211109_122032 (Custom).jpg,Powdery Mildew,Powdery Mildew,0.9059,1
+Anthracnose/20211011_165905 (Custom).jpg,Anthracnose,Anthracnose,0.9853,1
+Healthy/20211231_161533 (Custom).jpg,Healthy,Healthy,0.9994,1
+Die Back/20211129_160721 (Custom).jpg,Die Back,Die Back,0.9814,1
+Bacterial Canker/IMG_20211106_142545 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9940,1
+Sooty Mould/IMG_20211108_123608 (Custom).jpg,Sooty Mould,Sooty Mould,0.9788,1
+Bacterial Canker/IMG_20211106_135023 (Custom).jpg,Bacterial Canker,Bacterial Canker,0.9955,1
+Gall Midge/IMG_20211106_164142 (Custom).jpg,Gall Midge,Gall Midge,0.9997,1

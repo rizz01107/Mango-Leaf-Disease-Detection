@@ -1,0 +1,286 @@
+{% extends "base.html" %}
+{% block title %}Join MangoLeafScan AI - Register{% endblock %}
+
+{% block content %}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.css" />
+
+<style>
+    :root {
+        --mango-dark: #064e3b;
+        --mango-green: #198754;
+    }
+
+    .auth-card {
+        border: none;
+        border-radius: 25px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1) !important;
+        background: #ffffff;
+    }
+
+    .form-control {
+        border-radius: 12px;
+        padding: 12px 15px;
+        border: 1.5px solid #edf2f7;
+        transition: 0.3s;
+    }
+
+    .form-control:focus {
+        border-color: var(--mango-green);
+        box-shadow: 0 0 0 3px rgba(25, 135, 84, 0.1);
+    }
+
+    .btn-auth {
+        background-color: var(--mango-green) !important;
+        border: none;
+        border-radius: 50px;
+        padding: 14px;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+        transition: 0.3s;
+    }
+
+    .btn-auth:hover:not(:disabled) {
+        background-color: var(--mango-dark) !important;
+        transform: translateY(-2px);
+    }
+
+    .btn-auth:disabled {
+        background-color: #a0aec0 !important;
+        cursor: not-allowed;
+    }
+
+    .auth-title {
+        color: var(--mango-dark);
+        font-weight: 800;
+    }
+
+    .input-group-text {
+        background-color: transparent;
+        border: 1.5px solid #edf2f7;
+        border-right: none;
+        border-radius: 12px 0 0 12px;
+        color: var(--mango-green);
+    }
+
+    .form-control-with-icon {
+        border-left: none;
+        border-radius: 0 12px 12px 0;
+    }
+
+    .form-check-input:checked {
+        background-color: var(--mango-green);
+        border-color: var(--mango-green);
+    }
+
+    /* New styles for Password Eye and Validation */
+    .password-toggle {
+        cursor: pointer;
+        background: transparent;
+        border: 1.5px solid #edf2f7;
+        border-left: none;
+        border-radius: 0 12px 12px 0;
+        color: var(--mango-green);
+        display: flex;
+        align-items: center;
+        padding: 0 15px;
+    }
+
+    .form-control-password {
+        border-right: none;
+        border-radius: 0;
+    }
+
+    .validation-text {
+        font-size: 0.75rem;
+        margin-top: 4px;
+        display: block;
+    }
+
+    .iti {
+        width: 100%;
+    }
+
+    .iti__control {
+        border-radius: 12px;
+    }
+</style>
+
+<div class="row justify-content-center align-items-center py-5" style="min-height: 80vh;">
+    <div class="col-md-5">
+        <div class="card auth-card p-4 p-lg-5">
+            <div class="text-center mb-4">
+                <div class="mb-3">
+                    <i class="bi bi-person-plus-fill display-4 text-success"></i>
+                </div>
+                <h2 class="auth-title">Create Account</h2>
+                <p class="text-muted">Join MangoLeafScan AI</p>
+            </div>
+
+            <form method="POST" id="registerForm">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                <div class="mb-3">
+                    <label class="form-label fw-bold small text-muted text-uppercase">Username</label>
+                    <div class="input-group">
+                        <span class="input-group-text"><i class="bi bi-person"></i></span>
+                        <input type="text" class="form-control form-control-with-icon" name="username"
+                            placeholder="Choose a username" required>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-bold small text-muted text-uppercase">Email Address</label>
+                    <div class="input-group">
+                        <span class="input-group-text"><i class="bi bi-envelope"></i></span>
+                        <input type="email" class="form-control form-control-with-icon" name="email"
+                            placeholder="name@example.com" required>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-bold small text-muted text-uppercase">Phone Number</label>
+                    <div class="input-group">
+                        <input type="tel" id="phone" class="form-control" style="border-radius: 12px;" required>
+                        <input type="hidden" name="phone" id="full_phone">
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-bold small text-muted text-uppercase">Password</label>
+                    <div class="input-group">
+                        <span class="input-group-text"><i class="bi bi-lock"></i></span>
+                        <input type="password" id="password" class="form-control form-control-password" name="password"
+                            placeholder="Create Password" required>
+                        <span class="password-toggle" id="togglePass">
+                            <i class="bi bi-eye-slash" id="eyeIcon"></i>
+                        </span>
+                    </div>
+                    <div class="p-2 mt-2 rounded bg-light border">
+                        <small id="lenRule" class="text-danger validation-text"><i class="bi bi-x-circle-fill me-1"></i>
+                            8+ Characters</small>
+                        <small id="specRule" class="text-danger validation-text"><i
+                                class="bi bi-x-circle-fill me-1"></i> At least 1 Special Symbol (@#$%)</small>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-bold small text-muted text-uppercase">Confirm Password</label>
+                    <div class="input-group">
+                        <span class="input-group-text"><i class="bi bi-shield-lock"></i></span>
+                        <input type="password" id="confirm_password" class="form-control form-control-with-icon"
+                            name="confirm_password" placeholder="Repeat your password" required>
+                    </div>
+                    <small id="matchRule" class="text-danger validation-text d-none"><i
+                            class="bi bi-x-circle-fill me-1"></i> Passwords do not match!</small>
+                </div>
+
+                <div class="mb-4 form-check">
+                    <input type="checkbox" class="form-check-input" id="termsCheck">
+                    <label class="form-check-label small text-muted" for="termsCheck">
+                        I agree to the <a href="{{ url_for('terms') }}" target="_blank"
+                            class="text-success fw-bold text-decoration-none">Terms of Use & Privacy Policy</a>
+                    </label>
+                </div>
+
+                <button type="submit" id="registerBtn" class="btn btn-success btn-auth w-100 shadow-sm mb-3" disabled>
+                    REGISTER NOW <i class="bi bi-arrow-right ms-2"></i>
+                </button>
+            </form>
+
+            <div class="text-center mt-3">
+                <p class="text-muted mb-0">Already have an account?
+                    <a href="{{ url_for('login') }}" class="text-success fw-bold text-decoration-none">Login Here</a>
+                </p>
+            </div>
+        </div>
+
+        <div class="text-center mt-4">
+            <small class="text-muted">MangoLeafScan AI (research prototype)</small>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+<script>
+    // Initialize International Phone Input
+    const phoneInputField = document.querySelector("#phone");
+    const phoneInput = window.intlTelInput(phoneInputField, {
+        initialCountry: "pk",
+        utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js",
+    });
+
+    // Password Visibility Toggle
+    const togglePass = document.getElementById('togglePass');
+    const passwordInput = document.getElementById('password');
+    const confirmPasswordInput = document.getElementById('confirm_password');
+    const eyeIcon = document.getElementById('eyeIcon');
+
+    togglePass.addEventListener('click', function () {
+        const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
+        passwordInput.setAttribute('type', type);
+        confirmPasswordInput.setAttribute('type', type);
+        eyeIcon.classList.toggle('bi-eye');
+        eyeIcon.classList.toggle('bi-eye-slash');
+    });
+
+    // Real-time Validation Logic
+    const checkbox = document.getElementById('termsCheck');
+    const registerBtn = document.getElementById('registerBtn');
+    const lenRule = document.getElementById('lenRule');
+    const specRule = document.getElementById('specRule');
+    const matchRule = document.getElementById('matchRule');
+
+    function validate() {
+        const passVal = passwordInput.value;
+        const confirmVal = confirmPasswordInput.value;
+
+        const isLenValid = passVal.length >= 8;
+        const isSpecValid = /[!@#$%^&*(),.?":{}|<>]/.test(passVal);
+        const isMatch = passVal === confirmVal && passVal !== "";
+        const isTermsChecked = checkbox.checked;
+
+        // Update UI for Length
+        if (isLenValid) {
+            lenRule.classList.replace('text-danger', 'text-success');
+            lenRule.querySelector('i').classList.replace('bi-x-circle-fill', 'bi-check-circle-fill');
+        } else {
+            lenRule.classList.replace('text-success', 'text-danger');
+            lenRule.querySelector('i').classList.replace('bi-check-circle-fill', 'bi-x-circle-fill');
+        }
+
+        // Update UI for Special Char
+        if (isSpecValid) {
+            specRule.classList.replace('text-danger', 'text-success');
+            specRule.querySelector('i').classList.replace('bi-x-circle-fill', 'bi-check-circle-fill');
+        } else {
+            specRule.classList.replace('text-success', 'text-danger');
+            specRule.querySelector('i').classList.replace('bi-check-circle-fill', 'bi-x-circle-fill');
+        }
+
+        // Update UI for Match
+        if (confirmVal !== "") {
+            matchRule.classList.remove('d-none');
+            if (isMatch) {
+                matchRule.classList.replace('text-danger', 'text-success');
+                matchRule.innerHTML = '<i class="bi bi-check-circle-fill me-1"></i> Passwords match!';
+            } else {
+                matchRule.classList.replace('text-success', 'text-danger');
+                matchRule.innerHTML = '<i class="bi bi-x-circle-fill me-1"></i> Passwords do not match!';
+            }
+        } else {
+            matchRule.classList.add('d-none');
+        }
+
+        registerBtn.disabled = !(isLenValid && isSpecValid && isMatch && isTermsChecked);
+    }
+
+    passwordInput.addEventListener('input', validate);
+    confirmPasswordInput.addEventListener('input', validate);
+    checkbox.addEventListener('change', validate);
+
+    // Capture Full International Number on Submit
+    const registerForm = document.getElementById('registerForm');
+    registerForm.onsubmit = function () {
+        document.querySelector("#full_phone").value = phoneInput.getNumber();
+    };
+</script>
+{% endblock %}

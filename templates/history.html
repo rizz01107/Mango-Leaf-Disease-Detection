@@ -1,0 +1,214 @@
+{% extends "base.html" %}
+{% block title %}MangoLeafScan AI - Scan History{% endblock %}
+
+{% block content %}
+<style>
+    :root {
+        --mango-dark: #064e3b;
+        --mango-green: #198754;
+    }
+
+    .history-card {
+        border: none;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        overflow: hidden;
+    }
+
+    .table thead {
+        background-color: #f8fafc;
+    }
+
+    .table thead th {
+        color: var(--mango-dark);
+        font-weight: 700;
+        text-transform: uppercase;
+        font-size: 0.8rem;
+        letter-spacing: 0.5px;
+        border-bottom: 2px solid #edf2f7;
+        padding: 15px;
+    }
+
+    .table tbody td {
+        padding: 15px;
+        vertical-align: middle;
+        color: #4a5568;
+    }
+
+    .img-history {
+        width: 55px;
+        height: 55px;
+        object-fit: cover;
+        border-radius: 12px;
+        border: 2px solid #f1f5f9;
+    }
+
+    .btn-action {
+        border-radius: 10px;
+        transition: 0.3s;
+    }
+
+    .badge-custom {
+        padding: 8px 12px;
+        border-radius: 8px;
+        font-weight: 600;
+        font-size: 0.85rem;
+    }
+
+    .btn-download {
+        background-color: transparent;
+        color: var(--mango-green);
+        border: 1.5px solid var(--mango-green);
+        border-radius: 50px;
+        font-weight: 600;
+    }
+
+    .btn-download:hover {
+        background-color: var(--mango-green);
+        color: white;
+    }
+
+    .btn-clear {
+        border-radius: 50px;
+        font-weight: 600;
+    }
+</style>
+
+<div class="container py-4">
+    <div class="card history-card p-4" id="exportArea">
+        <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-3">
+            <div>
+                <h3 class="fw-bold mb-0" style="color: var(--mango-dark);">AI Analysis History</h3>
+                <p class="text-muted small mb-0">Chronological records of predictions and general guidance.
+                </p>
+            </div>
+
+            <div class="d-flex gap-2 align-items-center">
+                {% if predictions %}
+                <div class="dropdown">
+                    <button class="btn btn-download btn-sm px-3 py-2 dropdown-toggle" type="button"
+                        data-bs-toggle="dropdown">
+                        <i class="bi bi-download me-1"></i> Export Reports
+                    </button>
+                    <ul class="dropdown-menu shadow border-0">
+                        <li><a class="dropdown-item" href="{{ url_for('download_history') }}"><i
+                                    class="bi bi-filetype-csv me-2 text-success"></i>Export CSV Data</a></li>
+                        <li><a class="dropdown-item" href="#" onclick="exportToPDF()"><i
+                                    class="bi bi-filetype-pdf me-2 text-danger"></i>Download PDF Report</a></li>
+                        <li><a class="dropdown-item" href="#" onclick="exportToImage()"><i
+                                    class="bi bi-image me-2 text-primary"></i>Save as Image</a></li>
+                    </ul>
+                </div>
+
+                <form action="{{ url_for('clear_all_history') }}" method="POST"
+                    onsubmit="return confirm('Are you sure you want to delete ALL history? This action cannot be undone.');">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <button type="submit" class="btn btn-outline-danger btn-clear btn-sm px-3 py-2">
+                        <i class="bi bi-trash3 me-1"></i> Clear Database
+                    </button>
+                </form>
+                {% endif %}
+            </div>
+        </div>
+
+        <div class="table-responsive">
+            <table class="table align-middle table-hover" id="historyTable">
+                <thead>
+                    <tr>
+                        <th>Leaf Image</th>
+                        <th>Prediction</th>
+                        <th>AI Confidence</th>
+                        <th>Analysis Timestamp</th>
+                        <th class="text-end no-export">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for p in predictions %}
+                    <tr>
+                        <td>
+                            <img src="{{ url_for('static', filename=p.image_path) }}" class="img-history shadow-sm"
+                                alt="Scanned Mango Leaf">
+                        </td>
+                        <td>
+                            <span
+                                class="badge-custom {{ 'bg-success text-white' if p.prediction_result == 'Healthy' else 'bg-danger text-white' if ('Invalid' not in p.prediction_result and p.prediction_result != 'Other') else 'bg-warning text-dark' }}">
+                                <i
+                                    class="bi {{ 'bi-check-circle-fill' if p.prediction_result == 'Healthy' else 'bi-exclamation-triangle-fill' }} me-1"></i>
+                                {{ p.prediction_result }}
+                            </span>
+                        </td>
+                        <td class="fw-bold text-dark">
+                            <i class="bi bi-graph-up-arrow text-success me-1"></i>{{ (p.confidence * 100)|round(1) }}%
+                        </td>
+                        <td class="text-muted">
+                            <i class="bi bi-calendar3 me-1"></i> {{ p.created_at.strftime('%d %b, %Y') }} <br>
+                            <small><i class="bi bi-clock me-1"></i> {{ p.created_at.strftime('%H:%M') }}</small>
+                        </td>
+                        <td class="text-end no-export">
+                            <form action="{{ url_for('delete_history', id=p.id) }}" method="POST" class="d-inline">
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                                <button type="submit" class="btn btn-sm btn-outline-danger btn-action p-2"
+                                    title="Delete Record">
+                                    <i class="bi bi-trash"></i>
+                                </button>
+                            </form>
+                        </td>
+                    </tr>
+                    {% endfor %}
+
+                    {% if not predictions %}
+                    <tr>
+                        <td colspan="5" class="text-center text-muted py-5">
+                            <i class="bi bi-file-earmark-x display-4 d-block mb-3"></i>
+                            <p class="mb-0">Your AI Analysis vault is empty. Scan a leaf to begin!</p>
+                            <a href="{{ url_for('dashboard') }}"
+                                class="btn btn-success btn-sm mt-3 rounded-pill px-4">Launch AI Scanner</a>
+                        </td>
+                    </tr>
+                    {% endif %}
+                </tbody>
+            </table>
+        </div>
+        <p class="text-center text-muted mt-3 small"><i>Note: All treatments are generated via MangoLeafScan NLP
+                Analysis.</i></p>
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+<script>
+    function exportToPDF() {
+        const element = document.getElementById('exportArea');
+        const noExport = document.querySelectorAll('.no-export, .dropdown, .btn-clear');
+        noExport.forEach(el => el.style.display = 'none');
+
+        const opt = {
+            margin: 0.5,
+            filename: 'MangoLeafScan_History_Report.pdf',
+            image: { type: 'jpeg', quality: 0.98 },
+            html2canvas: { scale: 2 },
+            jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+        };
+
+        html2pdf().set(opt).from(element).save().then(() => {
+            noExport.forEach(el => el.style.display = '');
+        });
+    }
+
+    function exportToImage() {
+        const element = document.getElementById('exportArea');
+        const noExport = document.querySelectorAll('.no-export, .dropdown, .btn-clear');
+        noExport.forEach(el => el.style.display = 'none');
+
+        html2canvas(element).then(canvas => {
+            let link = document.createElement('a');
+            link.download = 'MangoLeafScan_History.png';
+            link.href = canvas.toDataURL();
+            link.click();
+
+            noExport.forEach(el => el.style.display = '');
+        });
+    }
+</script>
+{% endblock %}
